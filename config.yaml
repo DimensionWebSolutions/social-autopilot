@@ -6,7 +6,7 @@ timezone: Asia/Kolkata
 # Live posting has three locks, and all three must be open before anything is
 # published: this setting, the AUTOPILOT_LIVE secret set to "yes", and the
 # --live flag the scheduled runner passes. Until then every run is a dry run.
-live_posting: false
+live_posting: true
 
 # Who approves each week's posts before they can go out.
 #   manual: you approve the week (Actions tab > "Approve week", or tell Claude).
