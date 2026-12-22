@@ -1,0 +1,75 @@
+{
+  "id": "07-headers",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2026-12-30T10:00:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "headers",
+  "title": "Security headers are missing on most AI-built apps.",
+  "caption": "76% of the AI-built apps we checked sent no security headers. 🛡️\n\nSecurity headers are a few lines your host sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks.\n\nThey're easy to forget, because nothing breaks without them.\n\nWhen Launchpad deploys your app, HTTPS and security headers are on from the first deploy.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#websecurity",
+    "#appsecurity",
+    "#webdev",
+    "#vercel",
+    "#netlify",
+    "#lovable",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.headers",
+    "general.headers",
+    "deploy.https"
+  ],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "Launchpad study · Dec 2026",
+      "big": "76%",
+      "label": "sent no [[security headers.]]",
+      "note": "Nothing breaks without them. That's why they get missed."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:37.981276+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.110804+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.561293+05:30"
+  },
+  "publish": {
+    "at": "2026-12-30T10:00:00+05:30",
+    "media_id": "SIM-07-headers",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 386,
+    "views": 492,
+    "likes": 22,
+    "comments": 2,
+    "saved": 6,
+    "shares": 3,
+    "simulated": true,
+    "score": 13.73,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

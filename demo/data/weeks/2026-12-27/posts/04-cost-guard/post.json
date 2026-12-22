@@ -1,0 +1,72 @@
+{
+  "id": "04-cost-guard",
+  "week": "2026-12-27",
+  "n": 4,
+  "when": "2026-12-28T20:30:00+05:30",
+  "format": "single",
+  "pillar": "relatable",
+  "topic": "cost-guard",
+  "title": "The free tier ended. Nobody told you.",
+  "caption": "\"Why is my bill so high this month?\" 😅\n\nFree tiers end quietly. A busy week, a growing database, and suddenly you're paying.\n\nLaunchpad's cost guard warns you before a provider's free tier runs out, so you decide what happens next.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#cloudcosts",
+    "#saas",
+    "#indiehacker",
+    "#solofounder",
+    "#startup",
+    "#devlife",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "monitor.cost",
+    "deploy.nomarkup"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Relatable",
+      "title": "The free tier ended. [[Nobody told you.]]",
+      "sub": "Launchpad's cost guard warns you before a provider's free tier runs out."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:36.392430+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.107195+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.559897+05:30"
+  },
+  "publish": {
+    "at": "2026-12-28T20:30:00+05:30",
+    "media_id": "SIM-04-cost-guard",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 318,
+    "views": 386,
+    "likes": 11,
+    "comments": 0,
+    "saved": 3,
+    "shares": 1,
+    "simulated": true,
+    "score": 7.23,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

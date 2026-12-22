@@ -1,0 +1,100 @@
+[
+  {
+    "week": "2026-12-27",
+    "post": "01-study-2026-12",
+    "topic": "study-2026-12",
+    "pillar": "proof",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "02-reel-checks",
+    "topic": "reel-checks",
+    "pillar": "education",
+    "format": "reel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "03-uptime",
+    "topic": "uptime",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "04-cost-guard",
+    "topic": "cost-guard",
+    "pillar": "relatable",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "05-new-prices",
+    "topic": "new-prices",
+    "pillar": "product",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "06-cli-check",
+    "topic": "cli-check",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "07-headers",
+    "topic": "headers",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "08-checklist",
+    "topic": "checklist",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "09-reel-study",
+    "topic": "reel-study",
+    "pillar": "proof",
+    "format": "reel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "10-env-myth",
+    "topic": "env-myth",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "11-three-steps",
+    "topic": "three-steps",
+    "pillar": "product",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "12-eight-services",
+    "topic": "eight-services",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "13-own-accounts-myth",
+    "topic": "own-accounts-myth",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "14-python-docker",
+    "topic": "python-docker",
+    "pillar": "product",
+    "format": "single"
+  }
+]

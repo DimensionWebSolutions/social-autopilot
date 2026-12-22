@@ -1,0 +1,78 @@
+# Social Autopilot settings. Safe to edit. No keys or passwords go in this file:
+# those live in GitHub Secrets (see README, step 4).
+
+timezone: Asia/Kolkata
+
+# Live posting has three locks, and all three must be open before anything is
+# published: this setting, the AUTOPILOT_LIVE secret set to "yes", and the
+# --live flag the scheduled runner passes. Until then every run is a dry run.
+live_posting: false
+
+# Who approves each week's posts before they can go out.
+#   manual: you approve the week (Actions tab > "Approve week", or tell Claude).
+#   auto:   the reviewer agent's pass is enough. Only switch once you trust it.
+approval: manual
+
+brand:
+  facts_file: brand/facts.yaml
+  library_file: brand/library.yaml
+  voice: >-
+    Friendly, plain-spoken founder voice for people who build apps with AI tools
+    (Lovable, Bolt, v0, Cursor, Claude Code). Short sentences. One emoji at most
+    per paragraph. Never hype, never fear-mongering. Every claim must come from
+    the facts file. End with the call to action.
+  facts_max_age_days: 30
+  # Phrases the reviewer blocks outright (for unreleased features, old prices, etc.).
+  blocked_phrases:
+    - "$20 a month"
+    - "$79 a month"
+    - "215 public apps"
+  # Links allowed in captions (Instagram doesn't make caption links clickable anyway).
+  allowed_domains:
+    - launchpad.axonscape.com
+
+platforms:
+  instagram:
+    enabled: true
+    account: axonscape
+    api_version: v27.0
+    # Public web address where rendered images and videos are served from.
+    # Instagram downloads each file from here when publishing.
+    # With GitHub Pages this is https://<your-github-name>.github.io/<repo-name>/
+    media_base_url: "https://dimensionwebsolutions.github.io/social-autopilot/"
+    max_hashtags: 18
+
+schedule:
+  # Two posts a day, matching week 1. 8:30 PM IST = 10:00 AM US Eastern.
+  slots: ["10:00", "20:30"]
+  week_starts: sunday
+  # How the 14 weekly posts are split by format.
+  formats: {single: 8, carousel: 4, reel: 2}
+  # Starting weights for content pillars. The analyst agent adjusts these each
+  # week from real results (learnings.json), within the limits below.
+  pillars: {education: 0.35, proof: 0.25, product: 0.30, relatable: 0.10}
+  pillar_weight_min: 0.05
+  pillar_weight_max: 0.6
+  # Don't repeat a library topic within this many weeks.
+  repeat_after_weeks: 3
+
+ai:
+  # Used only when an Anthropic key is set. Without one the agents use the
+  # offline content bank, which is how dry runs work.
+  provider: anthropic
+  model: claude-opus-5-6
+  effort: medium
+  max_tokens: 16000
+
+voice:
+  # Reel voiceover through ElevenLabs, only when ELEVENLABS_API_KEY is set.
+  # Without it Reels are made with music-free silent audio.
+  elevenlabs_voice_id: ""
+  elevenlabs_model: eleven_multilingual_v2
+
+research:
+  # Public pages the research agent reads each week to refresh facts.yaml.
+  sources:
+    - https://launchpad.axonscape.com/pricing
+    - https://launchpad.axonscape.com/report
+    - https://launchpad.axonscape.com/changelog

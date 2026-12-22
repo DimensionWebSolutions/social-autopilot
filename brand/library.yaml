@@ -1,0 +1,364 @@
+# Offline content bank.
+# The creator agent uses these when no AI key is set (dry runs, tests), and as
+# style examples for the AI writer when a key is set. Every figure must exist in
+# facts.yaml; list the fact ids each post relies on under `facts`.
+#
+# Slide templates: hook, stat, myth, tip, rows, cta (see autopilot/render/templates.py).
+# Title text may use [[...]] to mark the words drawn in the brand gradient.
+
+posts:
+  - id: study-2026-12
+    pillar: proof
+    format: carousel
+    title: We checked 222 AI-built apps before launch.
+    facts: [study.method, study.mustfix, study.policies, study.health, study.headers, study.bots, study.caveat, check.free]
+    hashtags: ["#lovable", "#boltnew", "#v0", "#supabase", "#appsecurity", "#startup", "#saas"]
+    caption: |-
+      More than 1 in 5 AI-built apps had something to fix before launch. 👀
+
+      In December, Launchpad ran its launch check on 222 public apps built with AI tools (updated since 20 October 2026):
+
+      • 22% had at least one must-fix issue
+      • 18% had database policies that let anyone change data
+      • 85% had no health check URL
+      • 76% had no security headers
+      • 62% had forms with no bot check
+
+      Fair note: a public repo isn't always a launched app, and the check reads code only. The full study is on the site.
+
+      Want to know where your app lands? Free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "Launchpad study · Dec 2026", title: "We checked [[222 AI-built apps]] before launch.", sub: "Public apps built with AI tools. Here's what turned up.", footer: "Swipe for the results →"}
+      - {t: stat, eyebrow: "Must fix before launch", big: "22%", label: "had at least one thing to fix [[before launch.]]"}
+      - {t: stat, eyebrow: "Database", big: "18%", label: "had policies that let [[anyone change data.]]", note: "The app keeps working, so nobody notices."}
+      - {t: rows, eyebrow: "Worth fixing", title: "The quiet gaps", rows: [["85%", "No health check URL"], ["76%", "No security headers"], ["62%", "Forms with no bot check"]], note: "Study of 222 public apps, ran 19 Dec 2026. A public repo isn't always a launched app."}
+      - {t: cta, title: "Is your app in the [[22%?]]", lines: ["Free, no account", "A fix for every finding", "One request to paste into your AI tool"]}
+
+  - id: new-prices
+    pillar: product
+    format: carousel
+    title: Launchpad now starts at $6 a month.
+    facts: [changelog.dec21, pricing.plans, pricing.refund, deploy.nomarkup, check.free]
+    hashtags: ["#saas", "#pricing", "#deployment", "#lovable", "#boltnew", "#startup"]
+    caption: |-
+      We lowered our prices. 🎉
+
+      Since 21 December:
+      • Hobby: free for one project
+      • Starter: $6 a month (₹299 in India)
+      • Builder: $15 a month (₹799)
+      • Studio: $45 a month (₹2,499)
+
+      Providers still bill you directly at their own prices. Launchpad adds no markup.
+
+      Payments made before 1 February 2027 are refundable within 14 days for any reason.
+
+      Start with the free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "New prices", title: "Launchpad now starts at [[$6 a month.]]", sub: "Lower prices since 21 December. Hobby stays free.", footer: "Swipe for the plans →"}
+      - {t: rows, eyebrow: "Plans", title: "Pick what you're shipping", rows: [["Free", "Hobby · one project"], ["$6", "Starter · ₹299 in India"], ["$15", "Builder · ₹799 in India"], ["$45", "Studio · ₹2,499 in India"]], note: "Per month. Providers bill you directly, with no markup from Launchpad."}
+      - {t: cta, title: "Try it with [[no risk.]]", lines: ["Refundable within 14 days", "For payments before 1 February 2027", "The launch check is always free"]}
+
+  - id: checklist
+    pillar: education
+    format: carousel
+    title: 5 things to check before your AI-built app goes live
+    facts: [check.flags, check.fixes, check.free, general.git, general.spa, general.case]
+    hashtags: ["#launchchecklist", "#supabase", "#lovable", "#cursor", "#appsecurity", "#codingtips"]
+    caption: |-
+      Save this for launch day. 📌
+
+      1. Database policies don't let anyone change data
+      2. No secret keys in the repo, or in its history
+      3. No AI API keys in browser code
+      4. Pages don't 404 when someone refreshes
+      5. Imports match file names, capital letters included
+
+      Don't want to check by hand? The free launch check looks for all five, with a fix for each and one request to paste into your AI tool.
+
+      Tag a friend who's shipping this week 👇
+    slides:
+      - {t: hook, eyebrow: "Save for launch day", title: "5 things to check before your AI-built app [[goes live]]", footer: "Swipe →"}
+      - {t: tip, eyebrow: "Check 1", num: "01", title: "Database rules", body: "Make sure no policy lets anyone read or change every row."}
+      - {t: tip, eyebrow: "Check 2", num: "02", title: "Secret keys", body: "No keys in the code, and none in the git history. Deleted isn't gone."}
+      - {t: tip, eyebrow: "Check 3", num: "03", title: "AI keys in the browser", body: "Call AI APIs from a server or function, never from the page."}
+      - {t: tip, eyebrow: "Check 4", num: "04", title: "Refresh 404s", body: "Send every path to index.html so /dashboard loads on refresh."}
+      - {t: tip, eyebrow: "Check 5", num: "05", title: "Capital letters", body: "Navbar.tsx isn't navbar. Build servers notice, laptops don't."}
+      - {t: cta, title: "Check all five [[for free.]]", lines: ["No account", "A fix for each finding", "One request for your AI tool"]}
+
+  - id: three-steps
+    pillar: product
+    format: carousel
+    title: From AI export to live app in 3 steps
+    facts: [deploy.tools, deploy.plan, deploy.https, monitor.uptime, deploy.own]
+    hashtags: ["#deployment", "#lovable", "#replit", "#claudecode", "#cursor", "#launch"]
+    caption: |-
+      You built it with AI. Here's how it goes live. 🚀
+
+      01 Bring your app: from Lovable, Bolt, v0, Replit or Cursor, or deploy from Claude Code through MCP.
+      02 Preview the plan: launchpad plan lists every service it will create, and on which of your accounts, before anything changes.
+      03 Ship: launchpad up creates it. HTTPS and security headers are on from the first deploy, and uptime checks run every 5 minutes.
+
+      It all runs on your own accounts, so leaving Launchpad doesn't stop your app.
+
+      Start with the free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "How it works", title: "From AI export to live app in [[3 steps]]", footer: "Swipe →"}
+      - {t: tip, eyebrow: "Step 1", num: "01", title: "Bring your app", body: "From Lovable, Bolt, v0, Replit or Cursor. Or deploy from Claude Code through MCP."}
+      - {t: tip, eyebrow: "Step 2", num: "02", title: "Preview the plan", body: "See every service and account before anything changes.", code: [[["$ ", "grad"], ["launchpad plan", "b"]]]}
+      - {t: tip, eyebrow: "Step 3", num: "03", title: "Ship it", body: "HTTPS and security headers from the first deploy. Uptime checks every 5 minutes.", code: [[["$ ", "grad"], ["launchpad up", "b"]]]}
+      - {t: cta, title: "Your accounts. [[Your app.]]", lines: ["Leaving Launchpad doesn't stop your app", "No markup on provider bills", "Free for one project"]}
+
+  - id: rls-myth
+    pillar: education
+    format: single
+    title: "Myth: my app works, so my database is safe."
+    facts: [study.policies, study.rls, check.free]
+    hashtags: ["#supabase", "#rowlevelsecurity", "#postgres", "#lovable", "#appsecurity", "#database"]
+    caption: |-
+      The scariest bugs don't look like bugs. 👀
+
+      With Row Level Security off, or a policy that lets everyone through, the public key in your app can read or change every row. And the app keeps working, so nobody notices.
+
+      In Launchpad's December study of 222 public AI-built apps, 18% had policies that let anyone change data, and 7% had tables with no Row Level Security.
+
+      Check yours for free: link in bio
+    slides:
+      - {t: myth, myth: "My app works, so my database is safe.", fact: "In our study, [[18% of apps]] had policies that let anyone change data. They all still worked."}
+
+  - id: cli-check
+    pillar: product
+    format: single
+    title: Check your app without uploading it.
+    facts: [check.cli, check.fixes, check.example]
+    hashtags: ["#cli", "#terminal", "#npm", "#developertools", "#claudecode", "#cursor"]
+    caption: |-
+      One command. Runs on your computer. Uploads nothing. 🖥️
+
+      npx @axonscape/launchpad launch-check
+
+      Run it in your app's folder and you get a launch score, the findings, a fix for each, and one request to paste into your AI tool.
+
+      Our example app scored 35/100, with 3 things to fix before launch. What does yours score?
+
+      You can also check a GitHub repo or a zip on the site: link in bio
+    slides:
+      - {t: tip, eyebrow: "Free · runs locally", num: "", title: "Check your app [[without uploading it.]]", body: "One command in your app's folder. Nothing leaves your computer.", code: [[["$ ", "grad"], ["npx @axonscape/launchpad launch-check", "b"]], [["Launch score  ", [170,166,158]], ["35/100", [255,120,110]]], [["Fix before launch  ", [170,166,158]], ["3", [255,120,110]]]]}
+
+  - id: health-check
+    pillar: education
+    format: single
+    title: 85% of the apps we checked had no health check URL.
+    facts: [study.health, general.health, monitor.uptime]
+    hashtags: ["#devops", "#uptime", "#monitoring", "#webdev", "#lovable", "#boltnew"]
+    caption: |-
+      If your app went down at 3 AM, how would you know? ⏰
+
+      A health check URL is a tiny page that answers OK while your app runs. Uptime monitors call it, and when it stops answering, you get told before your users tell you.
+
+      In Launchpad's December study, 85% of 222 public AI-built apps had none.
+
+      Launchpad runs uptime checks every 5 minutes, with alerts by email, Slack or Discord.
+
+      Free launch check: link in bio
+    slides:
+      - {t: stat, eyebrow: "Launchpad study · Dec 2026", big: "85%", label: "of apps had no [[health check URL.]]", note: "So nothing tells you when the app goes down. Your users do."}
+
+  - id: headers
+    pillar: education
+    format: single
+    title: Security headers are missing on most AI-built apps.
+    facts: [study.headers, general.headers, deploy.https]
+    hashtags: ["#websecurity", "#appsecurity", "#webdev", "#vercel", "#netlify", "#lovable"]
+    caption: |-
+      76% of the AI-built apps we checked sent no security headers. 🛡️
+
+      Security headers are a few lines your host sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks.
+
+      They're easy to forget, because nothing breaks without them.
+
+      When Launchpad deploys your app, HTTPS and security headers are on from the first deploy.
+
+      Free launch check: link in bio
+    slides:
+      - {t: stat, eyebrow: "Launchpad study · Dec 2026", big: "76%", label: "sent no [[security headers.]]", note: "Nothing breaks without them. That's why they get missed."}
+
+  - id: bots
+    pillar: education
+    format: single
+    title: Your sign-up form is open to bots.
+    facts: [study.bots, deploy.services]
+    hashtags: ["#bots", "#spam", "#cloudflare", "#webdev", "#saas", "#startup"]
+    caption: |-
+      62% of the AI-built apps in our December study had forms with no bot check. 🤖
+
+      An open sign-up or contact form is an invitation for fake accounts and spam, and every fake sign-up can cost you an email send.
+
+      Launchpad sets up bot protection along with hosting, a database, sign-in and email, on accounts you own.
+
+      Free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "Launchpad study · Dec 2026", title: "Your sign-up form is [[open to bots.]]", items: [["x", "62% of apps had forms with no bot check"], ["x", "Fake sign-ups cost you email sends"], ["check", "A bot check stops them at the door"]], chip: "Check yours free · no account"}
+
+  - id: env-myth
+    pillar: education
+    format: single
+    title: "Myth: I deleted my .env, so I'm safe."
+    facts: [study.env, general.git, check.flags]
+    hashtags: ["#apikeys", "#github", "#git", "#appsecurity", "#cybersecurity", "#codingtips"]
+    caption: |-
+      Deleting a leaked .env doesn't un-leak it. 🔑
+
+      Git keeps history. If the file was ever committed, anyone who can read the repo can still find it in earlier commits.
+
+      The fix:
+      1. Revoke every key in it and make new ones
+      2. Add .env to your .gitignore
+      3. Set the keys on your host instead
+
+      In Launchpad's December study, 5% of apps had a .env committed that must be fixed, and 16% more had one worth fixing.
+
+      Free launch check: link in bio
+    slides:
+      - {t: myth, myth: "I deleted my .env, so I'm safe.", fact: "Git keeps history. [[Revoke the keys]] and make new ones."}
+
+  - id: eight-services
+    pillar: product
+    format: single
+    title: Eight services to launch one app.
+    facts: [deploy.eight, deploy.services, deploy.nomarkup]
+    hashtags: ["#deployment", "#devops", "#supabase", "#vercel", "#productivity", "#nocode"]
+    caption: |-
+      AI made writing the app fast. Getting it online still means eight services. 😮‍💨
+
+      Hosting, database, sign-in, email, storage, bot protection, DNS and SSL. Each with its own sign-up and its own keys to paste into the others.
+
+      Launchpad sets them up on accounts you own and connects them for you. Providers bill you directly at their own prices, with no markup.
+
+      Free for one project: link in bio
+    slides:
+      - {t: hook, eyebrow: "Deploy", title: "Eight services to launch [[one app.]]", items: [["x", "Eight sign-ups, eight sets of keys"], ["check", "One project, on accounts you own"], ["check", "No markup on provider bills"]], chip: "Free for one project"}
+
+  - id: uptime
+    pillar: product
+    format: single
+    title: Know your app is down before your users do.
+    facts: [monitor.uptime, monitor.cost]
+    hashtags: ["#uptime", "#monitoring", "#slack", "#discord", "#saas", "#indiehacker"]
+    caption: |-
+      Launch day is day one, not the finish line. 📈
+
+      Once your app is live, Launchpad checks it every 5 minutes and alerts you by email, Slack or Discord when something's wrong.
+
+      And a cost guard warns you before a provider's free tier runs out, so the first bill isn't a surprise.
+
+      Free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "After launch", title: "Know your app is down [[before your users do.]]", items: [["check", "Uptime checks every 5 minutes"], ["check", "Alerts by email, Slack or Discord"], ["check", "Warnings before a free tier runs out"]]}
+
+  - id: own-accounts-myth
+    pillar: education
+    format: single
+    title: "Myth: if I leave the platform, my app goes down."
+    facts: [deploy.own, deploy.nomarkup]
+    hashtags: ["#vendorlockin", "#saas", "#deployment", "#startup", "#indiehacker", "#nocode"]
+    caption: |-
+      Lock-in is a real worry. Here's how Launchpad handles it. 🔓
+
+      Your app runs on your own accounts: your host, your database, your email provider. Launchpad sets them up and connects them, but it doesn't sit in the middle.
+
+      So leaving Launchpad doesn't stop your app. And providers bill you directly, with no markup.
+
+      Free launch check: link in bio
+    slides:
+      - {t: myth, myth: "If I stop using the platform, my app goes down.", fact: "With Launchpad your app runs on [[your own accounts.]] Leaving doesn't stop it."}
+
+  - id: python-docker
+    pillar: product
+    format: single
+    title: The launch check now reads Python and Docker apps.
+    facts: [check.python, check.web, check.free]
+    hashtags: ["#python", "#docker", "#fastapi", "#flask", "#backend", "#devops"]
+    caption: |-
+      Not every AI-built app is JavaScript. 🐍🐳
+
+      The launch check now supports Python and Docker backends, and it accepts a GitHub repo, a large folder or a .zip.
+
+      Free, and no account needed: link in bio
+    slides:
+      - {t: hook, eyebrow: "New", title: "The launch check now reads [[Python and Docker]] apps.", items: [["check", "Python and Docker backends"], ["check", "A GitHub repo, a big folder or a .zip"], ["check", "Free, no account"]]}
+
+  - id: mcp-safety
+    pillar: product
+    format: single
+    title: Your AI agent can deploy. It can't see your keys.
+    facts: [security.mcp, security.keys, deploy.tools]
+    hashtags: ["#mcp", "#claudecode", "#cursor", "#aiagents", "#appsecurity", "#devtools"]
+    caption: |-
+      Letting an AI agent deploy for you? Here's what it can and can't do. 🤖
+
+      Through Launchpad's MCP server, agents in Claude Code or Cursor see variable names, not values. And there's no tool that deletes anything.
+
+      Provider keys are encrypted before they're stored, and scrubbed from logs.
+
+      Free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "MCP", title: "Your AI agent can deploy. It [[can't see your keys.]]", items: [["check", "Agents see variable names, not values"], ["check", "No tool that deletes anything"], ["check", "Keys encrypted and scrubbed from logs"]]}
+
+  - id: cost-guard
+    pillar: relatable
+    format: single
+    title: The free tier ended. Nobody told you.
+    facts: [monitor.cost, deploy.nomarkup]
+    hashtags: ["#cloudcosts", "#saas", "#indiehacker", "#solofounder", "#startup", "#devlife"]
+    caption: |-
+      "Why is my bill so high this month?" 😅
+
+      Free tiers end quietly. A busy week, a growing database, and suddenly you're paying.
+
+      Launchpad's cost guard warns you before a provider's free tier runs out, so you decide what happens next.
+
+      Free launch check: link in bio
+    slides:
+      - {t: hook, eyebrow: "Relatable", title: "The free tier ended. [[Nobody told you.]]", sub: "Launchpad's cost guard warns you before a provider's free tier runs out."}
+
+  - id: reel-study
+    pillar: proof
+    format: reel
+    title: 222 AI-built apps, checked in December
+    facts: [study.method, study.mustfix, study.policies, study.health, check.free]
+    hashtags: ["#lovable", "#boltnew", "#v0", "#appsecurity", "#vibecoding", "#startup"]
+    caption: |-
+      We ran a launch check on 222 public AI-built apps. 22% had something to fix before launch. 🎬
+
+      Full study on the site. Check your own app free: link in bio
+    voiceover: >-
+      We checked two hundred and twenty two AI-built apps before launch. Twenty two percent had something to fix.
+      Eighteen percent let anyone change their data. Eighty five percent had no health check.
+      Check your own app for free. Link in bio.
+    slides:
+      - {t: hook, eyebrow: "Launchpad study · Dec 2026", title: "We checked [[222 AI-built apps.]]"}
+      - {t: stat, eyebrow: "Must fix", big: "22%", label: "had something to fix [[before launch.]]"}
+      - {t: stat, eyebrow: "Database", big: "18%", label: "let [[anyone change data.]]"}
+      - {t: stat, eyebrow: "Monitoring", big: "85%", label: "had no [[health check URL.]]"}
+      - {t: cta, title: "Check yours [[free.]]", lines: ["No account", "A fix for every finding"]}
+
+  - id: reel-checks
+    pillar: education
+    format: reel
+    title: 3 checks before you launch
+    facts: [check.flags, general.git, general.case, check.free]
+    hashtags: ["#codingtips", "#lovable", "#cursor", "#appsecurity", "#vibecoding", "#webdev"]
+    caption: |-
+      Three checks before your AI-built app goes live. Save it for launch day. 📌
+
+      The free launch check does all three for you: link in bio
+    voiceover: >-
+      Three checks before you launch. One: no secret keys in your git history. Two: no AI keys in browser code.
+      Three: imports match file names, capital letters included. Or run the free launch check. Link in bio.
+    slides:
+      - {t: hook, eyebrow: "Before you launch", title: "3 checks [[before you launch]]"}
+      - {t: tip, eyebrow: "Check 1", num: "01", title: "Keys in git history", body: "Deleted isn't gone. Revoke and replace."}
+      - {t: tip, eyebrow: "Check 2", num: "02", title: "AI keys in the browser", body: "Make AI calls from a server, not the page."}
+      - {t: tip, eyebrow: "Check 3", num: "03", title: "Capital letters", body: "Imports must match file names exactly."}
+      - {t: cta, title: "Or check it all [[for free.]]", lines: ["No account", "A fix for each finding"]}

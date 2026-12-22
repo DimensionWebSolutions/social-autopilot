@@ -1,0 +1,110 @@
+{
+  "id": "02-reel-checks",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-27T20:30:00+05:30",
+  "format": "reel",
+  "pillar": "education",
+  "topic": "reel-checks",
+  "title": "3 checks before you launch",
+  "caption": "Three checks before your AI-built app goes live. Save it for launch day. 📌\n\nThe free launch check does all three for you: link in bio",
+  "hashtags": [
+    "#codingtips",
+    "#lovable",
+    "#cursor",
+    "#appsecurity",
+    "#vibecoding",
+    "#webdev",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.flags",
+    "general.git",
+    "general.case",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Before you launch",
+      "title": "3 checks [[before you launch]]"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 1",
+      "num": "01",
+      "title": "Keys in git history",
+      "body": "Deleted isn't gone. Revoke and replace."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 2",
+      "num": "02",
+      "title": "AI keys in the browser",
+      "body": "Make AI calls from a server, not the page."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 3",
+      "num": "03",
+      "title": "Capital letters",
+      "body": "Imports must match file names exactly."
+    },
+    {
+      "t": "cta",
+      "title": "Or check it all [[for free.]]",
+      "lines": [
+        "No account",
+        "A fix for each finding"
+      ]
+    }
+  ],
+  "voiceover": "Three checks before you launch. One: no secret keys in your git history. Two: no AI keys in browser code. Three: imports match file names, capital letters included. Or run the free launch check. Link in bio.",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:27.352242+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.105832+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.558771+05:30"
+  },
+  "publish": {
+    "at": "2026-12-27T20:30:00+05:30",
+    "media_id": "SIM-02-reel-checks",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 606,
+    "views": 831,
+    "likes": 41,
+    "comments": 5,
+    "saved": 11,
+    "shares": 5,
+    "simulated": true,
+    "score": 16.34,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 16.4,
+  "voiceover_used": false
+}

@@ -1,0 +1,86 @@
+{
+  "id": "03-uptime",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-28T10:00:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "uptime",
+  "title": "Know your app is down before your users do.",
+  "caption": "Launch day is day one, not the finish line. 📈\n\nOnce your app is live, Launchpad checks it every 5 minutes and alerts you by email, Slack or Discord when something's wrong.\n\nAnd a cost guard warns you before a provider's free tier runs out, so the first bill isn't a surprise.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#uptime",
+    "#monitoring",
+    "#slack",
+    "#discord",
+    "#saas",
+    "#indiehacker",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "monitor.uptime",
+    "monitor.cost"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "After launch",
+      "title": "Know your app is down [[before your users do.]]",
+      "items": [
+        [
+          "check",
+          "Uptime checks every 5 minutes"
+        ],
+        [
+          "check",
+          "Alerts by email, Slack or Discord"
+        ],
+        [
+          "check",
+          "Warnings before a free tier runs out"
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:36.011287+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.106542+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.559420+05:30"
+  },
+  "publish": {
+    "at": "2026-12-28T10:00:00+05:30",
+    "media_id": "SIM-03-uptime",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 220,
+    "views": 325,
+    "likes": 7,
+    "comments": 0,
+    "saved": 2,
+    "shares": 1,
+    "simulated": true,
+    "score": 7.27,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

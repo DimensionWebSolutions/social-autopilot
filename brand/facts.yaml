@@ -1,0 +1,188 @@
+# Approved facts the agents may use in posts.
+# Every number or claim in a post must come from this file. The reviewer agent
+# blocks any post with a figure that isn't here, or that cites a fact older than
+# facts_max_age_days (config.yaml).
+#
+# The research agent refreshes this file from the public site each week when it
+# has internet and an AI key. This copy was checked by hand on 22 Dec 2026 from
+# launchpad.axonscape.com/pricing, /report and /changelog. Items marked
+# checked: 2026-12-19 come from the site as read for week 1.
+
+brand:
+  name: Launchpad by Axonscape
+  url: launchpad.axonscape.com
+  handle: "@axonscape"
+  cta: "Free launch check: link in bio"
+
+facts:
+  # --- Free launch check ---
+  - id: check.free
+    text: The launch check is free and needs no account.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.cli
+    text: "npx @axonscape/launchpad launch-check runs the launch check on your own computer and uploads nothing."
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.web
+    text: The web launch check accepts a GitHub repo, a large folder or a .zip file.
+    source: launchpad.axonscape.com/changelog (12 Dec 2026)
+    checked: 2026-12-22
+  - id: check.speed
+    text: The launch check takes about 30 seconds.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.fixes
+    text: Every finding comes with a fix, plus one request to paste into the AI tool that built the app.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.flags
+    text: >-
+      The launch check flags secret keys committed to the repo, AI API keys in browser code,
+      database policies that let anyone change data, missing production environment variables,
+      404s on page refresh, build failures from capital letters in file names, and missing
+      SPF, DKIM and DMARC email records.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.example
+    text: An example app scored 35/100 with 3 things to fix before launch.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: check.python
+    text: Python and Docker backends are supported for import and launch checks.
+    source: launchpad.axonscape.com/changelog (13 Dec 2026)
+    checked: 2026-12-22
+  - id: check.scans
+    text: Security scans run on import and after every push.
+    source: launchpad.axonscape.com/changelog (12 Dec 2026)
+    checked: 2026-12-22
+
+  # --- Deploy and run ---
+  - id: deploy.eight
+    text: Launchpad takes an AI-built app live without stitching together eight services.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.services
+    text: >-
+      Launchpad sets up hosting, a database, sign-in, email, storage, bot protection,
+      DNS and SSL on accounts you own, and connects them for you.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.own
+    text: Your app runs on your own accounts, so leaving Launchpad doesn't stop your app.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.nomarkup
+    text: Providers bill you directly at their own prices. Launchpad adds no markup.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.https
+    text: HTTPS and security headers are on from the first deploy.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.tools
+    text: Apps can come from Lovable, Bolt, v0, Replit or Cursor, and Claude Code can deploy through MCP.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: deploy.plan
+    text: "`launchpad plan` previews every service it will create, and on which of your accounts, before anything changes. `launchpad up` creates it."
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: monitor.uptime
+    text: Uptime checks run every 5 minutes, with alerts by email, Slack or Discord.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: monitor.cost
+    text: A cost guard warns you before a provider's free tier runs out.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: security.keys
+    text: Provider keys are encrypted before they are stored and scrubbed from logs.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+  - id: security.mcp
+    text: AI agents connected over MCP see variable names, not values, and have no tool that deletes anything.
+    source: launchpad.axonscape.com
+    checked: 2026-12-19
+
+  # --- Pricing (changed on 21 Dec 2026) ---
+  - id: pricing.plans
+    text: "Hobby is free for one project. Starter is $6 a month, Builder $15 a month and Studio $45 a month (in India: ₹299, ₹799 and ₹2,499 a month)."
+    source: launchpad.axonscape.com/pricing
+    checked: 2026-12-22
+  - id: pricing.refund
+    text: Payments made before 1 February 2027 are refundable within 14 days for any reason.
+    source: launchpad.axonscape.com/pricing
+    checked: 2026-12-22
+  - id: changelog.dec21
+    text: "21 December 2026 release: a new home page for deploying, checking security or watching a live app, lower prices, a new logo and security hardening."
+    source: launchpad.axonscape.com/changelog
+    checked: 2026-12-22
+
+  # --- Study (ran 19 Dec 2026) ---
+  - id: study.method
+    text: Launchpad ran its launch check on 222 public AI-built apps, updated since 20 October 2026. The study ran on 19 December 2026.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.mustfix
+    text: 22% had at least one thing to fix before launch.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.ready
+    text: 21% were launch-ready, scoring 90 or more.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.policies
+    text: 18% had database policies that let anyone change data.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.rls
+    text: 7% had tables without Row Level Security.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.env
+    text: 5% had a .env file committed that must be fixed, and 16% more had one worth fixing.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.health
+    text: 85% had no health check URL.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.headers
+    text: 76% had no security headers.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.bots
+    text: 62% had forms with no bot check.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.bytool
+    text: Something to fix before launch, by tool, Lovable 39% and v0 5%. Bolt's sample was too small to compare.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-22
+  - id: study.caveat
+    text: A public repo isn't always a launched app, and the check reads code only, so settings made in a dashboard aren't seen.
+    source: launchpad.axonscape.com/report
+    checked: 2026-12-19
+
+  # --- General know-how (not Launchpad claims) ---
+  - id: general.git
+    text: Git keeps history, so a key deleted from the code can still be found in earlier commits. Revoke and replace it.
+    source: general knowledge
+    checked: 2026-12-22
+  - id: general.spa
+    text: Single-page apps 404 on refresh when the host has no rewrite rule sending every path to index.html.
+    source: general knowledge
+    checked: 2026-12-22
+  - id: general.case
+    text: Mac and Windows ignore capital letters in file names, but Linux build servers don't.
+    source: general knowledge
+    checked: 2026-12-22
+  - id: general.health
+    text: A health check URL is a small page that answers OK when the app is running, so uptime monitors can tell when it isn't.
+    source: general knowledge
+    checked: 2026-12-22
+  - id: general.headers
+    text: Security headers tell the browser to block clickjacking, mixed content and some script attacks.
+    source: general knowledge
+    checked: 2026-12-22

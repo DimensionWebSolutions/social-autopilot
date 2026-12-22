@@ -1,0 +1,63 @@
+{
+  "updated_at": "2027-01-03T00:00:00+05:30",
+  "simulated": true,
+  "posts_measured": 14,
+  "average_score": 11.84,
+  "score_formula": "(likes + 2 x comments + 3 x saves + 3 x shares) / reach x 100",
+  "by_pillar": {
+    "education": 13.83,
+    "product": 9.07,
+    "proof": 17.48,
+    "relatable": 7.23
+  },
+  "by_format": {
+    "carousel": 14.9,
+    "reel": 16.03,
+    "single": 9.27
+  },
+  "pillar_weights_before": {
+    "education": 0.35,
+    "proof": 0.25,
+    "product": 0.3,
+    "relatable": 0.1
+  },
+  "pillar_weights": {
+    "education": 0.367,
+    "proof": 0.299,
+    "product": 0.256,
+    "relatable": 0.078
+  },
+  "top_posts": [
+    {
+      "post": "01-study-2026-12",
+      "topic": "study-2026-12",
+      "score": 19.24,
+      "score_vs_avg": 0.62
+    },
+    {
+      "post": "08-checklist",
+      "topic": "checklist",
+      "score": 18.15,
+      "score_vs_avg": 0.53
+    },
+    {
+      "post": "02-reel-checks",
+      "topic": "reel-checks",
+      "score": 16.34,
+      "score_vs_avg": 0.38
+    },
+    {
+      "post": "09-reel-study",
+      "topic": "reel-study",
+      "score": 15.72,
+      "score_vs_avg": 0.33
+    },
+    {
+      "post": "07-headers",
+      "topic": "headers",
+      "score": 13.73,
+      "score_vs_avg": 0.16
+    }
+  ],
+  "notes": "Best pillar: proof. Best format: reel. Top post: We checked 222 AI-built apps before launch. (19.24). Weakest: The free tier ended. Nobody told you. (7.23)."
+}

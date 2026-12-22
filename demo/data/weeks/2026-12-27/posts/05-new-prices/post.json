@@ -1,0 +1,113 @@
+{
+  "id": "05-new-prices",
+  "week": "2026-12-27",
+  "n": 5,
+  "when": "2026-12-29T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "product",
+  "topic": "new-prices",
+  "title": "Launchpad now starts at $6 a month.",
+  "caption": "We lowered our prices. 🎉\n\nSince 21 December:\n• Hobby: free for one project\n• Starter: $6 a month (₹299 in India)\n• Builder: $15 a month (₹799)\n• Studio: $45 a month (₹2,499)\n\nProviders still bill you directly at their own prices. Launchpad adds no markup.\n\nPayments made before 1 February 2027 are refundable within 14 days for any reason.\n\nStart with the free launch check: link in bio",
+  "hashtags": [
+    "#saas",
+    "#pricing",
+    "#deployment",
+    "#lovable",
+    "#boltnew",
+    "#startup",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "changelog.dec21",
+    "pricing.plans",
+    "pricing.refund",
+    "deploy.nomarkup",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "New prices",
+      "title": "Launchpad now starts at [[$6 a month.]]",
+      "sub": "Lower prices since 21 December. Hobby stays free.",
+      "footer": "Swipe for the plans →"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Plans",
+      "title": "Pick what you're shipping",
+      "rows": [
+        [
+          "Free",
+          "Hobby · one project"
+        ],
+        [
+          "$6",
+          "Starter · ₹299 in India"
+        ],
+        [
+          "$15",
+          "Builder · ₹799 in India"
+        ],
+        [
+          "$45",
+          "Studio · ₹2,499 in India"
+        ]
+      ],
+      "note": "Per month. Providers bill you directly, with no markup from Launchpad."
+    },
+    {
+      "t": "cta",
+      "title": "Try it with [[no risk.]]",
+      "lines": [
+        "Refundable within 14 days",
+        "For payments before 1 February 2027",
+        "The launch check is always free"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:36.702155+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.108960+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.560451+05:30"
+  },
+  "publish": {
+    "at": "2026-12-29T10:00:00+05:30",
+    "media_id": "SIM-05-new-prices",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 200,
+    "views": 280,
+    "likes": 9,
+    "comments": 0,
+    "saved": 4,
+    "shares": 1,
+    "simulated": true,
+    "score": 12.0,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "fit_ok": true
+}

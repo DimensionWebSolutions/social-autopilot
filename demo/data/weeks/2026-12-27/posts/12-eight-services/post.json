@@ -1,0 +1,89 @@
+{
+  "id": "12-eight-services",
+  "week": "2026-12-27",
+  "n": 12,
+  "when": "2027-01-01T20:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "eight-services",
+  "title": "Eight services to launch one app.",
+  "caption": "AI made writing the app fast. Getting it online still means eight services. 😮‍💨\n\nHosting, database, sign-in, email, storage, bot protection, DNS and SSL. Each with its own sign-up and its own keys to paste into the others.\n\nLaunchpad sets them up on accounts you own and connects them for you. Providers bill you directly at their own prices, with no markup.\n\nFree for one project: link in bio",
+  "hashtags": [
+    "#deployment",
+    "#devops",
+    "#supabase",
+    "#vercel",
+    "#productivity",
+    "#nocode",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.eight",
+    "deploy.services",
+    "deploy.nomarkup"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Deploy",
+      "title": "Eight services to launch [[one app.]]",
+      "items": [
+        [
+          "x",
+          "Eight sign-ups, eight sets of keys"
+        ],
+        [
+          "check",
+          "One project, on accounts you own"
+        ],
+        [
+          "check",
+          "No markup on provider bills"
+        ]
+      ],
+      "chip": "Free for one project"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:52.140140+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.116835+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.563461+05:30"
+  },
+  "publish": {
+    "at": "2027-01-01T20:30:00+05:30",
+    "media_id": "SIM-12-eight-services",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 342,
+    "views": 434,
+    "likes": 13,
+    "comments": 0,
+    "saved": 3,
+    "shares": 1,
+    "simulated": true,
+    "score": 7.31,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

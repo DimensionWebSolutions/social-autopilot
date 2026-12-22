@@ -1,0 +1,65 @@
+== Week of 2026-12-27 ==
+Planner agent
+  planner: 14 posts planned for the week of 2026-12-27 (offline mode)
+Creator agent
+  creator: post 01 carousel We checked 222 AI-built apps before launch.
+  creator: post 02 reel     3 checks before you launch
+  creator: post 03 single   Know your app is down before your users do.
+  creator: post 04 single   The free tier ended. Nobody told you.
+  creator: post 05 carousel Launchpad now starts at $6 a month.
+  creator: post 06 single   Check your app without uploading it.
+  creator: post 07 single   Security headers are missing on most AI-built apps.
+  creator: post 08 carousel 5 things to check before your AI-built app goes live
+  creator: post 09 reel     222 AI-built apps, checked in December
+  creator: post 10 single   Myth: I deleted my .env, so I'm safe.
+  creator: post 11 carousel From AI export to live app in 3 steps
+  creator: post 12 single   Eight services to launch one app.
+  creator: post 13 single   Myth: if I leave the platform, my app goes down.
+  creator: post 14 single   The launch check now reads Python and Docker apps.
+Reviewer agent
+  reviewer: 14 passed, 0 blocked
+  summary: /home/user/sa/demo/data/weeks/2026-12-27/summary.md
+
+== You approve the week ==
+  summary: /home/user/sa/demo/data/weeks/2026-12-27/summary.md
+Approved 14 posts for the week of 2026-12-27 (by demo (stands in for you)). Blocked posts stay blocked.
+
+== The week runs: publisher wakes every 30 minutes ==
+  publisher: [simulated] posted 01-study-2026-12
+  publisher: [simulated] posted 02-reel-checks
+  publisher: [simulated] posted 03-uptime
+  publisher: [simulated] posted 04-cost-guard
+  publisher: [simulated] posted 05-new-prices
+  publisher: [simulated] posted 06-cli-check
+  publisher: [simulated] posted 07-headers
+  publisher: [simulated] posted 08-checklist
+  publisher: [simulated] posted 09-reel-study
+  publisher: [simulated] posted 10-env-myth
+  publisher: [simulated] posted 11-three-steps
+  publisher: [simulated] posted 12-eight-services
+  publisher: [simulated] posted 13-own-accounts-myth
+  publisher: [simulated] posted 14-python-docker
+
+== Analyst reads results (SIMULATED numbers) ==
+  analyst: measured 14 posts (14 new). Best pillar: proof. Best format: reel. Top post: We checked 222 AI-built apps before launch. (19.24). Weakest: The free tier ended. Nobody told you. (7.23).
+  analyst: pillar weights now {'education': 0.367, 'proof': 0.299, 'product': 0.256, 'relatable': 0.078}
+
+== Planner uses what it learned for the following week ==
+  planner: 14 posts planned for the week of 2027-01-03 (offline mode)
+  01 01-03T10:00 carousel product    Launchpad now starts at $6 a month.
+  02 01-03T20:30 reel     proof      222 AI-built apps, checked in December
+  03 01-04T10:00 single   education  Your sign-up form is open to bots.
+  04 01-04T20:30 single   education  Myth: my app works, so my database is safe.
+  05 01-05T10:00 carousel proof      We checked 222 AI-built apps before launch.
+  06 01-05T20:30 single   education  85% of the apps we checked had no health check URL
+  07 01-06T10:00 single   product    Your AI agent can deploy. It can't see your keys.
+  08 01-06T20:30 carousel education  5 things to check before your AI-built app goes li
+  09 01-07T10:00 reel     education  3 checks before you launch
+  10 01-07T20:30 single   education  Myth: I deleted my .env, so I'm safe.
+  11 01-08T10:00 carousel product    From AI export to live app in 3 steps
+  12 01-08T20:30 single   product    Eight services to launch one app.
+  13 01-09T10:00 single   product    The launch check now reads Python and Docker apps.
+  14 01-09T20:30 single   education  Security headers are missing on most AI-built apps
+  summary: /home/user/sa/demo/data/weeks/2026-12-27/summary.md
+
+Demo finished. Look in /home/user/sa/demo/data/weeks/2026-12-27/ (summary.md, contact-sheet.jpg, posts/).

@@ -1,0 +1,72 @@
+{
+  "id": "13-own-accounts-myth",
+  "week": "2026-12-27",
+  "n": 13,
+  "when": "2027-01-02T10:00:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "own-accounts-myth",
+  "title": "Myth: if I leave the platform, my app goes down.",
+  "caption": "Lock-in is a real worry. Here's how Launchpad handles it. 🔓\n\nYour app runs on your own accounts: your host, your database, your email provider. Launchpad sets them up and connects them, but it doesn't sit in the middle.\n\nSo leaving Launchpad doesn't stop your app. And providers bill you directly, with no markup.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#vendorlockin",
+    "#saas",
+    "#deployment",
+    "#startup",
+    "#indiehacker",
+    "#nocode",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.own",
+    "deploy.nomarkup"
+  ],
+  "slides": [
+    {
+      "t": "myth",
+      "myth": "If I stop using the platform, my app goes down.",
+      "fact": "With Launchpad your app runs on [[your own accounts.]] Leaving doesn't stop it."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:52.458140+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.117591+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.563864+05:30"
+  },
+  "publish": {
+    "at": "2027-01-02T10:00:00+05:30",
+    "media_id": "SIM-13-own-accounts-myth",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 359,
+    "views": 554,
+    "likes": 20,
+    "comments": 2,
+    "saved": 5,
+    "shares": 2,
+    "simulated": true,
+    "score": 12.53,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

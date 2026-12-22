@@ -1,0 +1,135 @@
+{
+  "id": "11-three-steps",
+  "week": "2026-12-27",
+  "n": 11,
+  "when": "2027-01-01T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "product",
+  "topic": "three-steps",
+  "title": "From AI export to live app in 3 steps",
+  "caption": "You built it with AI. Here's how it goes live. 🚀\n\n01 Bring your app: from Lovable, Bolt, v0, Replit or Cursor, or deploy from Claude Code through MCP.\n02 Preview the plan: launchpad plan lists every service it will create, and on which of your accounts, before anything changes.\n03 Ship: launchpad up creates it. HTTPS and security headers are on from the first deploy, and uptime checks run every 5 minutes.\n\nIt all runs on your own accounts, so leaving Launchpad doesn't stop your app.\n\nStart with the free launch check: link in bio",
+  "hashtags": [
+    "#deployment",
+    "#lovable",
+    "#replit",
+    "#claudecode",
+    "#cursor",
+    "#launch",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.tools",
+    "deploy.plan",
+    "deploy.https",
+    "monitor.uptime",
+    "deploy.own"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "How it works",
+      "title": "From AI export to live app in [[3 steps]]",
+      "footer": "Swipe →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 1",
+      "num": "01",
+      "title": "Bring your app",
+      "body": "From Lovable, Bolt, v0, Replit or Cursor. Or deploy from Claude Code through MCP."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 2",
+      "num": "02",
+      "title": "Preview the plan",
+      "body": "See every service and account before anything changes.",
+      "code": [
+        [
+          [
+            "$ ",
+            "grad"
+          ],
+          [
+            "launchpad plan",
+            "b"
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 3",
+      "num": "03",
+      "title": "Ship it",
+      "body": "HTTPS and security headers from the first deploy. Uptime checks every 5 minutes.",
+      "code": [
+        [
+          [
+            "$ ",
+            "grad"
+          ],
+          [
+            "launchpad up",
+            "b"
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "cta",
+      "title": "Your accounts. [[Your app.]]",
+      "lines": [
+        "Leaving Launchpad doesn't stop your app",
+        "No markup on provider bills",
+        "Free for one project"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:50.730147+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.115971+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.562859+05:30"
+  },
+  "publish": {
+    "at": "2027-01-01T10:00:00+05:30",
+    "media_id": "SIM-11-three-steps",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 235,
+    "views": 310,
+    "likes": 9,
+    "comments": 0,
+    "saved": 4,
+    "shares": 1,
+    "simulated": true,
+    "score": 10.21,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}

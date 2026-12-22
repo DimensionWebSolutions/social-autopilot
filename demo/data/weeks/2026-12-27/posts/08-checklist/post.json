@@ -1,0 +1,128 @@
+{
+  "id": "08-checklist",
+  "week": "2026-12-27",
+  "n": 8,
+  "when": "2026-12-30T20:30:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "checklist",
+  "title": "5 things to check before your AI-built app goes live",
+  "caption": "Save this for launch day. 📌\n\n1. Database policies don't let anyone change data\n2. No secret keys in the repo, or in its history\n3. No AI API keys in browser code\n4. Pages don't 404 when someone refreshes\n5. Imports match file names, capital letters included\n\nDon't want to check by hand? The free launch check looks for all five, with a fix for each and one request to paste into your AI tool.\n\nTag a friend who's shipping this week 👇",
+  "hashtags": [
+    "#launchchecklist",
+    "#supabase",
+    "#lovable",
+    "#cursor",
+    "#appsecurity",
+    "#codingtips",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.flags",
+    "check.fixes",
+    "check.free",
+    "general.git",
+    "general.spa",
+    "general.case"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Save for launch day",
+      "title": "5 things to check before your AI-built app [[goes live]]",
+      "footer": "Swipe →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 1",
+      "num": "01",
+      "title": "Database rules",
+      "body": "Make sure no policy lets anyone read or change every row."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 2",
+      "num": "02",
+      "title": "Secret keys",
+      "body": "No keys in the code, and none in the git history. Deleted isn't gone."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 3",
+      "num": "03",
+      "title": "AI keys in the browser",
+      "body": "Call AI APIs from a server or function, never from the page."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 4",
+      "num": "04",
+      "title": "Refresh 404s",
+      "body": "Send every path to index.html so /dashboard loads on refresh."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 5",
+      "num": "05",
+      "title": "Capital letters",
+      "body": "Navbar.tsx isn't navbar. Build servers notice, laptops don't."
+    },
+    {
+      "t": "cta",
+      "title": "Check all five [[for free.]]",
+      "lines": [
+        "No account",
+        "A fix for each finding",
+        "One request for your AI tool"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:38.319499+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.112277+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.561671+05:30"
+  },
+  "publish": {
+    "at": "2026-12-30T20:30:00+05:30",
+    "media_id": "SIM-08-checklist",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 325,
+    "views": 401,
+    "likes": 22,
+    "comments": 2,
+    "saved": 9,
+    "shares": 2,
+    "simulated": true,
+    "score": 18.15,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "fit_ok": true
+}

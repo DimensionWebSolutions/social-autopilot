@@ -1,0 +1,156 @@
+# Social Autopilot scheduler (free on GitHub Actions).
+#
+#  Sunday 6:00 PM IST     research + plan + make + review next week, then open
+#                         an issue with the contact sheet for your approval
+#  every 30 minutes       publish anything approved and due
+#  Monday 9:30 AM IST     read results, update what the planner favours,
+#                         and extend the Instagram token
+#  Actions tab > Run      do any step by hand (approve a week, publish, demo)
+#
+# Nothing is posted for real until all three live locks are open:
+#   config.yaml live_posting: true, secret AUTOPILOT_LIVE = yes, and --live (passed below).
+
+name: Social Autopilot
+
+on:
+  schedule:
+    - cron: "30 12 * * 0"    # Sun 12:30 UTC = 18:00 IST
+    - cron: "*/30 * * * *"   # publish check
+    - cron: "0 4 * * 1"      # Mon 04:00 UTC = 09:30 IST
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to run"
+        type: choice
+        options: [approve-week, make-week, publish, learn, check-setup, demo]
+        default: approve-week
+      week:
+        description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week."
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+env:
+  ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  AUTOPILOT_LIVE: ${{ secrets.AUTOPILOT_LIVE }}
+  ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.pick.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+
+      - name: Pick the step
+        id: pick
+        run: |
+          A="${{ github.event.inputs.action }}"
+          if [ -z "$A" ]; then
+            case "${{ github.event.schedule }}" in
+              "30 12 * * 0") A=make-week ;;
+              "0 4 * * 1")   A=learn ;;
+              *)             A=publish ;;
+            esac
+          fi
+          echo "action=$A" >> "$GITHUB_OUTPUT"
+          if [ "$A" = make-week ] || [ "$A" = approve-week ]; then echo "deploy=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Make next week
+        if: steps.pick.outputs.action == 'make-week'
+        run: python -m autopilot week | tee run.log
+
+      - name: Approve a week
+        if: steps.pick.outputs.action == 'approve-week'
+        run: python -m autopilot approve --week "${{ github.event.inputs.week }}" --by "${{ github.actor }}"
+
+      - name: Publish what's due
+        if: steps.pick.outputs.action == 'publish'
+        run: python -m autopilot --live publish
+
+      - name: Learn from results
+        if: steps.pick.outputs.action == 'learn'
+        run: python -m autopilot --live learn
+
+      - name: Extend the Instagram token
+        if: steps.pick.outputs.action == 'learn' && env.AUTOPILOT_LIVE == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          python -m autopilot --live refresh-token
+          if [ -n "$GH_TOKEN" ] && [ -f "$RUNNER_TEMP/ig_token" ]; then
+            gh secret set IG_ACCESS_TOKEN < "$RUNNER_TEMP/ig_token"
+            echo "Token extended and saved."
+          else
+            echo "::warning::Token extended for this run only. Add a GH_PAT secret so it can be saved, or update IG_ACCESS_TOKEN by hand before it expires."
+          fi
+          rm -f "$RUNNER_TEMP/ig_token"
+
+      - name: Check setup
+        if: steps.pick.outputs.action == 'check-setup'
+        run: python -m autopilot --live check-setup
+
+      - name: Demo (dry run, simulated results)
+        if: steps.pick.outputs.action == 'demo'
+        run: python -m autopilot demo --skip-research
+
+      - name: Save state
+        run: |
+          git config user.name "social-autopilot"
+          git config user.email "social-autopilot@users.noreply.github.com"
+          git add data demo brand 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "autopilot: ${{ steps.pick.outputs.action }}"
+          git push
+
+      - name: Ask for approval
+        if: steps.pick.outputs.action == 'make-week'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          WEEK=$(ls -1 data/weeks | sort | tail -1)
+          BASE=$(python -c "import yaml;print(yaml.safe_load(open('config.yaml'))['platforms']['instagram']['media_base_url'])")
+          {
+            echo "Next week's posts are ready to review."
+            echo
+            echo "![contact sheet](${BASE}weeks/${WEEK}/contact-sheet.jpg)"
+            echo
+            echo "To approve: Actions tab > Social Autopilot > Run workflow > approve-week, week = ${WEEK}."
+            echo
+            echo "Full copy: data/weeks/${WEEK}/summary.md"
+          } > issue.md
+          gh issue create --title "Approve posts for the week of ${WEEK}" --body-file issue.md
+
+  # Puts rendered images and videos online, where Instagram downloads them from.
+  pages:
+    needs: run
+    if: needs.run.outputs.deploy == 'yes'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - run: git pull --ff-only
+      - run: mkdir -p site && cp -r data/weeks site/weeks && touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

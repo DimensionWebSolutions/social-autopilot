@@ -1,0 +1,109 @@
+{
+  "id": "09-reel-study",
+  "week": "2026-12-27",
+  "n": 9,
+  "when": "2026-12-31T10:00:00+05:30",
+  "format": "reel",
+  "pillar": "proof",
+  "topic": "reel-study",
+  "title": "222 AI-built apps, checked in December",
+  "caption": "We ran a launch check on 222 public AI-built apps. 22% had something to fix before launch. 🎬\n\nFull study on the site. Check your own app free: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#appsecurity",
+    "#vibecoding",
+    "#startup",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.method",
+    "study.mustfix",
+    "study.policies",
+    "study.health",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launchpad study · Dec 2026",
+      "title": "We checked [[222 AI-built apps.]]"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Must fix",
+      "big": "22%",
+      "label": "had something to fix [[before launch.]]"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Database",
+      "big": "18%",
+      "label": "let [[anyone change data.]]"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Monitoring",
+      "big": "85%",
+      "label": "had no [[health check URL.]]"
+    },
+    {
+      "t": "cta",
+      "title": "Check yours [[free.]]",
+      "lines": [
+        "No account",
+        "A fix for every finding"
+      ]
+    }
+  ],
+  "voiceover": "We checked two hundred and twenty two AI-built apps before launch. Twenty two percent had something to fix. Eighteen percent let anyone change their data. Eighty five percent had no health check. Check your own app for free. Link in bio.",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:41.100482+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.113648+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.562095+05:30"
+  },
+  "publish": {
+    "at": "2026-12-31T10:00:00+05:30",
+    "media_id": "SIM-09-reel-study",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 407,
+    "views": 560,
+    "likes": 28,
+    "comments": 3,
+    "saved": 7,
+    "shares": 3,
+    "simulated": true,
+    "score": 15.72,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 16.4,
+  "voiceover_used": false
+}

@@ -1,0 +1,74 @@
+{
+  "id": "10-env-myth",
+  "week": "2026-12-27",
+  "n": 10,
+  "when": "2026-12-31T20:30:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "env-myth",
+  "title": "Myth: I deleted my .env, so I'm safe.",
+  "caption": "Deleting a leaked .env doesn't un-leak it. 🔑\n\nGit keeps history. If the file was ever committed, anyone who can read the repo can still find it in earlier commits.\n\nThe fix:\n1. Revoke every key in it and make new ones\n2. Add .env to your .gitignore\n3. Set the keys on your host instead\n\nIn Launchpad's December study, 5% of apps had a .env committed that must be fixed, and 16% more had one worth fixing.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#apikeys",
+    "#github",
+    "#git",
+    "#appsecurity",
+    "#cybersecurity",
+    "#codingtips",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.env",
+    "general.git",
+    "check.flags"
+  ],
+  "slides": [
+    {
+      "t": "myth",
+      "myth": "I deleted my .env, so I'm safe.",
+      "fact": "Git keeps history. [[Revoke the keys]] and make new ones."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:50.469385+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.114777+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.562458+05:30"
+  },
+  "publish": {
+    "at": "2026-12-31T20:30:00+05:30",
+    "media_id": "SIM-10-env-myth",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 214,
+    "views": 298,
+    "likes": 9,
+    "comments": 0,
+    "saved": 2,
+    "shares": 1,
+    "simulated": true,
+    "score": 8.41,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

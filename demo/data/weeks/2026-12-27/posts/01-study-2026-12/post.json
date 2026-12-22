@@ -1,0 +1,128 @@
+{
+  "id": "01-study-2026-12",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "proof",
+  "topic": "study-2026-12",
+  "title": "We checked 222 AI-built apps before launch.",
+  "caption": "More than 1 in 5 AI-built apps had something to fix before launch. 👀\n\nIn December, Launchpad ran its launch check on 222 public apps built with AI tools (updated since 20 October 2026):\n\n• 22% had at least one must-fix issue\n• 18% had database policies that let anyone change data\n• 85% had no health check URL\n• 76% had no security headers\n• 62% had forms with no bot check\n\nFair note: a public repo isn't always a launched app, and the check reads code only. The full study is on the site.\n\nWant to know where your app lands? Free launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#supabase",
+    "#appsecurity",
+    "#startup",
+    "#saas",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.method",
+    "study.mustfix",
+    "study.policies",
+    "study.health",
+    "study.headers",
+    "study.bots",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launchpad study · Dec 2026",
+      "title": "We checked [[222 AI-built apps]] before launch.",
+      "sub": "Public apps built with AI tools. Here's what turned up.",
+      "footer": "Swipe for the results →"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Must fix before launch",
+      "big": "22%",
+      "label": "had at least one thing to fix [[before launch.]]"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Database",
+      "big": "18%",
+      "label": "had policies that let [[anyone change data.]]",
+      "note": "The app keeps working, so nobody notices."
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Worth fixing",
+      "title": "The quiet gaps",
+      "rows": [
+        [
+          "85%",
+          "No health check URL"
+        ],
+        [
+          "76%",
+          "No security headers"
+        ],
+        [
+          "62%",
+          "Forms with no bot check"
+        ]
+      ],
+      "note": "Study of 222 public apps, ran 19 Dec 2026. A public repo isn't always a launched app."
+    },
+    {
+      "t": "cta",
+      "title": "Is your app in the [[22%?]]",
+      "lines": [
+        "Free, no account",
+        "A fix for every finding",
+        "One request to paste into your AI tool"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:25.402344+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.104551+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.558027+05:30"
+  },
+  "publish": {
+    "at": "2026-12-27T10:00:00+05:30",
+    "media_id": "SIM-01-study-2026-12",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 343,
+    "views": 529,
+    "likes": 23,
+    "comments": 2,
+    "saved": 10,
+    "shares": 3,
+    "simulated": true,
+    "score": 19.24,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}

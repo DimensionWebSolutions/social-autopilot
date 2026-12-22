@@ -1,0 +1,124 @@
+{
+  "id": "06-cli-check",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2026-12-29T20:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "cli-check",
+  "title": "Check your app without uploading it.",
+  "caption": "One command. Runs on your computer. Uploads nothing. 🖥️\n\nnpx @axonscape/launchpad launch-check\n\nRun it in your app's folder and you get a launch score, the findings, a fix for each, and one request to paste into your AI tool.\n\nOur example app scored 35/100, with 3 things to fix before launch. What does yours score?\n\nYou can also check a GitHub repo or a zip on the site: link in bio",
+  "hashtags": [
+    "#cli",
+    "#terminal",
+    "#npm",
+    "#developertools",
+    "#claudecode",
+    "#cursor",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.cli",
+    "check.fixes",
+    "check.example"
+  ],
+  "slides": [
+    {
+      "t": "tip",
+      "eyebrow": "Free · runs locally",
+      "num": "",
+      "title": "Check your app [[without uploading it.]]",
+      "body": "One command in your app's folder. Nothing leaves your computer.",
+      "code": [
+        [
+          [
+            "$ ",
+            "grad"
+          ],
+          [
+            "npx @axonscape/launchpad launch-check",
+            "b"
+          ]
+        ],
+        [
+          [
+            "Launch score  ",
+            [
+              170,
+              166,
+              158
+            ]
+          ],
+          [
+            "35/100",
+            [
+              255,
+              120,
+              110
+            ]
+          ]
+        ],
+        [
+          [
+            "Fix before launch  ",
+            [
+              170,
+              166,
+              158
+            ]
+          ],
+          [
+            "3",
+            [
+              255,
+              120,
+              110
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "library",
+  "made_at": "2026-12-22T08:43:37.652421+05:30",
+  "status": "posted",
+  "review": {
+    "at": "2026-12-22T08:43:53.109895+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
+  "approval": {
+    "by": "demo (stands in for you)",
+    "at": "2026-12-22T08:43:53.560887+05:30"
+  },
+  "publish": {
+    "at": "2026-12-29T20:30:00+05:30",
+    "media_id": "SIM-06-cli-check",
+    "simulated": true
+  },
+  "insights": {
+    "reach": 372,
+    "views": 541,
+    "likes": 16,
+    "comments": 1,
+    "saved": 4,
+    "shares": 2,
+    "simulated": true,
+    "score": 9.68,
+    "read_at": "2027-01-03T00:00:00+05:30"
+  },
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
