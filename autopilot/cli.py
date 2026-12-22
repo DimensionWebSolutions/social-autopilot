@@ -107,6 +107,22 @@ def cmd_check_setup(settings, args):
     log("Ready for live posting." if not problems else "Not ready yet:\n- " + "\n- ".join(problems))
 
 
+def cmd_verify_instagram(settings, args):
+    """Checks the Instagram secrets work, without posting anything."""
+    ig = Instagram(settings)
+    missing = [p for p in ig.check_ready() if "secret" in p]
+    if missing:
+        log("Can't check yet: " + "; ".join(missing))
+        sys.exit(1)
+    me = ig.whoami()
+    log(f"Instagram token works for @{me.get('username')} (account type: {me.get('account_type')}, "
+        f"{me.get('media_count')} posts).")
+    if ig.user_id and str(me.get("user_id")) != str(ig.user_id):
+        log(f"Note: IG_USER_ID secret doesn't match this account's user_id ({me.get('user_id')}).")
+    lim = ig.publishing_limit()
+    log(f"Publishing limit check: {lim.get('data', lim)}")
+
+
 def cmd_refresh_token(settings, args):
     """Extends the long-lived Instagram token. The new token is written only to the
     runner's temporary folder (never printed or committed) for the next step to save."""
@@ -170,13 +186,14 @@ def main(argv=None):
     d = sub.add_parser("demo"); d.add_argument("--skip-research", action="store_true")
     sub.add_parser("research")
     sub.add_parser("refresh-token")
+    sub.add_parser("verify-instagram")
     args = ap.parse_args(argv)
     if args.cmd == "demo" and not args.data:
         args.data = "demo/data"
     settings = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live)
     {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
      "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
-     "refresh-token": cmd_refresh_token, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
+     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
 
 
 if __name__ == "__main__":

@@ -127,6 +127,10 @@ class Instagram(Platform):
             out[m["name"]] = m.get("total_value", {}).get("value", vals[0].get("value", 0))
         return out
 
+    def whoami(self):
+        """Reads the connected account's id and username (never the token)."""
+        return self._call("GET", "me", {"fields": "user_id,username,account_type,media_count"}, [], False)
+
     def publishing_limit(self):
         return self._call("GET", f"{self.user_id}/content_publishing_limit", {"fields": "quota_usage,config"}, [], False)
 

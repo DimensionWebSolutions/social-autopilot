@@ -91,14 +91,14 @@ media_base_url: "https://<your-github-name>.github.io/social-autopilot/"
 
 Axonscape must be an Instagram **professional account** (Business or Creator).
 
-1. Go to developers.facebook.com, log in with the account that manages Axonscape,
-   and create an app. Choose the Instagram use case (Meta calls it something like
-   "Manage messaging and content on Instagram").
-2. In the app, open **Instagram > API setup with Instagram login**.
-3. Add the Axonscape account and generate an access token there. Allow these
-   permissions: `instagram_business_basic`, `instagram_business_content_publish`
-   and `instagram_business_manage_insights`.
-4. Copy two things: the **Instagram user ID** and the **access token**.
+Done on 22 Dec 2026: app **Axonscape Autopilot**, owned by the Dimension Web
+Solutions business portfolio, with Axonscape invited as an Instagram Tester.
+New Meta apps use "API setup with Unified login", which needs a business portfolio.
+
+1. On Axonscape: Instagram > Settings > Apps and websites > Tester Invites > Accept.
+2. In the app: Use cases > Instagram API > API setup with Unified login >
+   Generate access tokens > Add account, and log in as Axonscape.
+3. Copy two things: the **Instagram user ID** and the **access token**.
 
 Because only your own account uses this app, it can stay in development mode; you
 shouldn't need Meta's app review, but check this when you set it up. Tokens last
@@ -127,6 +127,7 @@ of GitHub, sign in with `ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: h
 **Actions > Social Autopilot > Run workflow**:
 
 1. `check-setup`: lists anything still missing
+1. `verify-instagram`: checks the token works for Axonscape (posts nothing)
 2. `demo`: the full loop with nothing posted
 3. `make-week`: makes next week's real posts and opens an approval issue
 

@@ -22,7 +22,7 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, publish, learn, check-setup, demo]
+        options: [approve-week, make-week, publish, learn, check-setup, verify-instagram, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week."
@@ -106,6 +106,10 @@ jobs:
       - name: Check setup
         if: steps.pick.outputs.action == 'check-setup'
         run: python -m autopilot --live check-setup
+
+      - name: Verify the Instagram connection (posts nothing)
+        if: steps.pick.outputs.action == 'verify-instagram'
+        run: python -m autopilot verify-instagram
 
       - name: Demo (dry run, simulated results)
         if: steps.pick.outputs.action == 'demo'
