@@ -41,7 +41,7 @@
   "voiceover": "",
   "written_by": "ai",
   "made_at": "2026-12-22T16:49:55.874690+05:30",
-  "status": "ready",
+  "status": "approved",
   "review": {
     "at": "2026-12-22T16:57:34.259899+05:30",
     "passed": true,
@@ -49,7 +49,10 @@
     "warnings": [],
     "ai_fact_check": true
   },
-  "approval": null,
+  "approval": {
+    "by": "DimensionWebSolutions",
+    "at": "2026-12-22T17:10:27.914274+05:30"
+  },
   "publish": null,
   "insights": null,
   "files": [

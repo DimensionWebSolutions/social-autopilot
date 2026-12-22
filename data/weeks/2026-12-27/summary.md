@@ -1,6 +1,6 @@
 # Week of 2026-12-27: 14 posts
 
-Planned in **ai** mode. Status: 14 ready
+Planned in **ai** mode. Status: 14 approved
 
 Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 
@@ -11,7 +11,7 @@ Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 ### 01 · Sun 27 Dec, 10:00 · carousel · proof
 
 **We checked 222 public AI-built apps. Here's what we found.**  
-Status: ready · written by: ai · facts: study.method, study.mustfix, study.ready, study.caveat, check.free
+Status: approved · written by: ai · facts: study.method, study.mustfix, study.ready, study.caveat, check.free
 
 ```
 We ran our launch check on 222 public AI-built apps. Here's what we found. 🔍
@@ -35,7 +35,7 @@ Free launch check: link in bio
 ### 02 · Sun 27 Dec, 20:30 · reel · product
 
 **Is your app ready to launch? Find out in about 30 seconds.**  
-Status: ready · written by: ai · facts: check.speed, check.free, check.cli, check.fixes
+Status: approved · written by: ai · facts: check.speed, check.free, check.cli, check.fixes
 
 ```
 Is your AI-built app ready to launch? You can find out in about 30 seconds. ⏱️
@@ -57,7 +57,7 @@ Free launch check: link in bio
 ### 03 · Mon 28 Dec, 10:00 · single · education
 
 **Deleted the API key from your code? It's still in Git.**  
-Status: ready · written by: ai · facts: general.git, check.flags, check.fixes, check.free
+Status: approved · written by: ai · facts: general.git, check.flags, check.fixes, check.free
 
 ```
 You spot an API key in your code. You delete it, commit and move on. Easy mistake to make. 🔑
@@ -78,7 +78,7 @@ Free launch check: link in bio
 ### 04 · Mon 28 Dec, 20:30 · single · relatable
 
 **My Mac: looks fine. The build server: what file?**  
-Status: ready · written by: ai · facts: general.case, check.flags, check.free
+Status: approved · written by: ai · facts: general.case, check.flags, check.free
 
 ```
 Works on my laptop. Fails on the server. Same code. 🙃
@@ -99,7 +99,7 @@ Free launch check: link in bio
 ### 05 · Tue 29 Dec, 10:00 · carousel · education
 
 **Your app works until someone hits refresh**  
-Status: ready · written by: ai · facts: general.spa, check.flags
+Status: approved · written by: ai · facts: general.spa, check.flags
 
 ```
 Your home page loads. You click around. Everything works. Then someone refreshes an inner page and gets a 404. 😅
@@ -122,7 +122,7 @@ Free launch check: link in bio
 ### 06 · Tue 29 Dec, 20:30 · single · proof
 
 **85% had no health check URL**  
-Status: ready · written by: ai · facts: study.health, study.method, study.caveat, general.health
+Status: approved · written by: ai · facts: study.health, study.method, study.caveat, general.health
 
 ```
 If your app went down right now, how would you find out? 🩺
@@ -143,7 +143,7 @@ Free launch check: link in bio
 ### 07 · Wed 30 Dec, 10:00 · single · product
 
 **Leave Launchpad. Your app stays up.**  
-Status: ready · written by: ai · facts: deploy.own, deploy.nomarkup, check.free
+Status: approved · written by: ai · facts: deploy.own, deploy.nomarkup, check.free
 
 ```
 "What happens to my app if I stop using you?"
@@ -166,7 +166,7 @@ Free launch check: link in bio
 ### 08 · Wed 30 Dec, 20:30 · carousel · education
 
 **Could a stranger change your app's data?**  
-Status: ready · written by: ai · facts: study.policies, study.rls, study.method, study.caveat, check.flags, check.free
+Status: approved · written by: ai · facts: study.policies, study.rls, study.method, study.caveat, check.flags, check.free
 
 ```
 Could a stranger change the data in your app? It depends on your database policies. 🔑
@@ -190,7 +190,7 @@ Free launch check: link in bio
 ### 09 · Thu 31 Dec, 10:00 · reel · product
 
 **See everything it will create before it creates anything**  
-Status: ready · written by: ai · facts: deploy.plan, deploy.services, check.free
+Status: approved · written by: ai · facts: deploy.plan, deploy.services, check.free
 
 ```
 Before a tool sets things up on your accounts, you should get to see the list. 👀
@@ -213,7 +213,7 @@ Free launch check: link in bio
 ### 10 · Thu 31 Dec, 20:30 · single · proof
 
 **62% had forms with no bot check**  
-Status: ready · written by: ai · facts: study.bots, study.method, study.caveat, check.free
+Status: approved · written by: ai · facts: study.bots, study.method, study.caveat, check.free
 
 ```
 Does your sign-up form have a bot check? 🤖
@@ -234,7 +234,7 @@ Free launch check: link in bio
 ### 11 · Fri 01 Jan, 10:00 · carousel · education
 
 **Launching in 2027? Check these 7 things first.**  
-Status: ready · written by: ai · facts: check.flags, check.free, general.git, general.spa, general.case
+Status: approved · written by: ai · facts: check.flags, check.free, general.git, general.spa, general.case
 
 ```
 Launching in 2027? Save this list for the week before you go live. 📌
@@ -259,7 +259,7 @@ Free launch check: link in bio
 ### 12 · Fri 01 Jan, 20:30 · single · product
 
 **Know when your app goes down or a free tier is running out**  
-Status: ready · written by: ai · facts: monitor.uptime, monitor.cost, check.free
+Status: approved · written by: ai · facts: monitor.uptime, monitor.cost, check.free
 
 ```
 Two messages worth getting early: "your app is down" and "your free tier is almost used up." 🔔
@@ -282,7 +282,7 @@ Free launch check: link in bio
 ### 13 · Sat 02 Jan, 10:00 · single · education
 
 **Security headers, explained in one sentence**  
-Status: ready · written by: ai · facts: general.headers, study.headers, study.method, study.caveat, deploy.https, check.free
+Status: approved · written by: ai · facts: general.headers, study.headers, study.method, study.caveat, deploy.https, check.free
 
 ```
 Security headers are small instructions your app sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks. 🛡️
@@ -303,7 +303,7 @@ Free launch check: link in bio
 ### 14 · Sat 02 Jan, 20:30 · single · proof
 
 **35/100. Three things to fix before launch.**  
-Status: ready · written by: ai · facts: check.example, check.fixes, check.free
+Status: approved · written by: ai · facts: check.example, check.fixes, check.free
 
 ```
 35/100. That's the launch score for our example app. 🔍

@@ -87,7 +87,7 @@
   "voiceover": "Run launchpad plan. You see every service it will create, and which of your accounts it goes on. Nothing changes yet. Happy with it? Run launchpad up to create it. Free launch check: link in bio.",
   "written_by": "ai",
   "made_at": "2026-12-22T16:49:17.547851+05:30",
-  "status": "ready",
+  "status": "approved",
   "review": {
     "at": "2026-12-22T16:57:24.315597+05:30",
     "passed": true,
@@ -95,7 +95,10 @@
     "warnings": [],
     "ai_fact_check": true
   },
-  "approval": null,
+  "approval": {
+    "by": "DimensionWebSolutions",
+    "at": "2026-12-22T17:10:27.913181+05:30"
+  },
   "publish": null,
   "insights": null,
   "files": [
