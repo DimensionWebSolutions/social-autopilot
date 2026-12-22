@@ -1,0 +1,61 @@
+{
+  "id": "13-security-headers-explained",
+  "week": "2026-12-27",
+  "n": 13,
+  "when": "2027-01-02T10:00:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "security-headers-explained",
+  "title": "Security headers, explained in one sentence",
+  "caption": "Security headers sound complicated. They're really just instructions your app sends to the browser. 🔒\n\nThey tell it to block clickjacking, mixed content and some script attacks.\n\nThey're also easy to miss, because an app looks the same without them. On 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers.\n\nOne caveat: the check reads code only, so headers set in a hosting dashboard wouldn't show up.\n\nIf you deploy with Launchpad, HTTPS and security headers are on from the first deploy.\n\nNot sure about your app? Free launch check: link in bio",
+  "hashtags": [
+    "#securityheaders",
+    "#websecurity",
+    "#appsecurity",
+    "#clickjacking",
+    "#https",
+    "#webdevelopment",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "general.headers",
+    "study.headers",
+    "study.method",
+    "study.caveat",
+    "deploy.https"
+  ],
+  "slides": [
+    {
+      "t": "tip",
+      "eyebrow": "Explained in one sentence",
+      "num": "",
+      "title": "What are [[security headers?]]",
+      "body": "They tell the browser to block clickjacking, mixed content and some script attacks."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:49:52.256228+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:25.515067+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

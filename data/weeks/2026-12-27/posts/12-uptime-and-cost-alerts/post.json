@@ -1,0 +1,70 @@
+{
+  "id": "12-uptime-and-cost-alerts",
+  "week": "2026-12-27",
+  "n": 12,
+  "when": "2027-01-01T20:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "uptime-and-cost-alerts",
+  "title": "Know when your app goes down or a free tier is running out",
+  "caption": "Your app is live. Now, who tells you when it isn't? 👀\n\nIt's better to hear it from an alert than from a user.\n\nLaunchpad runs uptime checks every 5 minutes. If your app goes down, you get an alert by email, Slack or Discord. Pick the one you actually read.\n\nThen there's the quieter problem: free tiers. They're a great way to start, but it's easy to lose track of how much you've used.\n\nSo there's a cost guard too. It warns you before a provider's free tier runs out, so you can decide what to do next.\n\nTwo small alerts, and two fewer things to keep checking yourself.\n\nHaven't launched yet? Start here.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#uptime",
+    "#monitoring",
+    "#freetier",
+    "#saasfounder",
+    "#indiehackers",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "monitor.uptime",
+    "monitor.cost",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "Example alerts",
+      "title": "Know when your app [[goes down]] or a free tier runs low",
+      "note": "Uptime checks every 5 minutes. Alerts by email, Slack or Discord.",
+      "rows": [
+        [
+          "Down",
+          "Your app [[isn't responding]]"
+        ],
+        [
+          "Running low",
+          "A [[free tier]] is close to its limit"
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:49:48.117361+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:23.122950+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

@@ -1,0 +1,126 @@
+{
+  "id": "08-open-database-policies",
+  "week": "2026-12-27",
+  "n": 8,
+  "when": "2026-12-30T20:30:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "open-database-policies",
+  "title": "Could a stranger change your app's data?",
+  "caption": "Could a stranger change the data in your app? It depends on your database policies. 🔑\n\nA policy is a rule that says who can read or change your data. An open policy says \"anyone\".\n\nOn 19 December 2026, we ran our launch check on 222 public AI-built apps:\n\n• 18% had policies that let anyone change data\n• 7% had tables without Row Level Security\n\nFair note: a public repo isn't always a launched app. The check also reads code only, so it can't see settings made in a dashboard. If you changed policies there, review them there too.\n\nStart with one question for each table: who should be able to add, edit or delete this?\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#supabase",
+    "#rowlevelsecurity",
+    "#appsecurity",
+    "#database",
+    "#lovable",
+    "#boltnew",
+    "#cursor",
+    "#buildinpublic",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.policies",
+    "study.rls",
+    "study.method",
+    "study.caveat",
+    "check.flags",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Database policies, explained",
+      "title": "Could a stranger [[change your app's data?]]",
+      "sub": "It comes down to one kind of rule. Here it is in plain words.",
+      "footer": "Swipe to see how →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "In plain words",
+      "num": "",
+      "title": "A policy decides [[who can do what]]",
+      "body": "It's a database rule for who can read or change data. An open policy lets anyone make changes."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Open policies",
+      "big": "18%",
+      "label": "had policies that let [[anyone change data]]",
+      "note": "Launch check run on 222 public AI-built apps, 19 Dec 2026."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Row Level Security",
+      "big": "7%",
+      "label": "had tables without [[Row Level Security]]",
+      "note": "Row Level Security controls which rows each person can see or change."
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Your turn",
+      "title": "Review [[your own policies]]",
+      "rows": [
+        [
+          "Tables",
+          "Is Row Level Security on for each one?"
+        ],
+        [
+          "Changes",
+          "Who can add, edit or delete rows?"
+        ],
+        [
+          "Owners",
+          "Can people edit only their own data?"
+        ]
+      ],
+      "note": "Public or shared data may need different rules."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Good to know",
+      "num": "",
+      "title": "The check [[reads code only]]",
+      "body": "It can't see settings made only in a dashboard. Review those there. A public repo isn't always a live app."
+    },
+    {
+      "t": "cta",
+      "title": "Check your [[database policies]]",
+      "lines": [
+        "Flags policies that let anyone change data",
+        "Free, no account needed",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:49:07.054662+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:19.109148+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "fit_ok": true
+}

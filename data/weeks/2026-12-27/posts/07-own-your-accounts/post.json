@@ -1,0 +1,74 @@
+{
+  "id": "07-own-your-accounts",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2026-12-30T10:00:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "own-your-accounts",
+  "title": "Leave Launchpad. Your app stays up.",
+  "caption": "\"What happens to my app if I stop using you?\"\n\nFair question. You should ask it of any tool you build on. Here's our answer.\n\nYour app runs on your own accounts, not ours. So leaving Launchpad doesn't stop your app. It stays right where it is. 🔑\n\nThe bills work the same way. Providers charge you directly, at their own prices. Launchpad adds no markup.\n\nWe'd like you to stay because Launchpad is useful to you, not because leaving is hard.\n\nNot ready to deploy yet? Start by checking the app you've built. No account needed.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#vendorlockin",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#saas",
+    "#indiehackers",
+    "#webhosting",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.own",
+    "deploy.nomarkup",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "No lock-in",
+      "title": "Leave Launchpad. [[Your app stays up.]]",
+      "sub": "It runs on your own accounts, not ours.",
+      "items": [
+        [
+          "check",
+          "Your app runs on accounts you own"
+        ],
+        [
+          "check",
+          "Providers bill you at their own prices"
+        ],
+        [
+          "x",
+          "No markup from Launchpad"
+        ]
+      ],
+      "chip": "Free launch check: link in bio"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:59.118538+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:16.427951+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

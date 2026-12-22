@@ -1,0 +1,59 @@
+{
+  "id": "03-leaked-key-git-history",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-28T10:00:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "leaked-key-git-history",
+  "title": "Deleted the API key from your code? It's still in Git.",
+  "caption": "You spot an API key in your code. You delete it, commit and move on. Easy mistake to make. 🔑\n\nBut Git keeps history. The key is gone from the latest version, and it can still be found in your earlier commits.\n\nThe fix: revoke the key and replace it.\n\nRevoke the old key with the provider that gave it to you, then create a new one. Once it's revoked, the copy in your history is just a dead string. Keep the new key out of your code.\n\nNot sure if there's a key in your repo? Our launch check flags secret keys committed to the repo, and every finding comes with a fix. No account needed.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#git",
+    "#github",
+    "#apikeys",
+    "#appsecurity",
+    "#secretsmanagement",
+    "#cursor",
+    "#lovable",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "general.git",
+    "check.flags",
+    "check.fixes",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "myth",
+      "myth": "I deleted the API key from my code, so it's gone.",
+      "fact": "It's [[still in Git]], in your earlier commits. [[Revoke and replace]] the key."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:50:05.103684+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:07.576928+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

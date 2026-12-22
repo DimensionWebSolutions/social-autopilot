@@ -1,0 +1,61 @@
+{
+  "id": "06-missing-health-check",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2026-12-29T20:30:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "missing-health-check",
+  "title": "85% had no health check URL",
+  "caption": "If your app went down right now, how would you find out? 🩺\n\nA health check URL is a small page that answers OK when the app is running. Uptime monitors visit it, so they can tell when the app isn't.\n\nOn 19 December 2026, we ran Launchpad's launch check on 222 public AI-built apps. 85% had no health check URL.\n\nTwo honest notes. A public repo isn't always a launched app. And the check reads code only, so it can't see settings made in a dashboard.\n\nNot sure if your app has one? Ask the AI tool you built it with. If the answer is no, ask it to add one.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#healthcheck",
+    "#uptime",
+    "#monitoring",
+    "#webdevelopment",
+    "#buildinpublic",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.health",
+    "study.method",
+    "study.caveat",
+    "general.health"
+  ],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "222 public AI-built apps",
+      "big": "85%",
+      "label": "had no [[health check URL]]",
+      "note": "That's a small page that answers OK when the app is running."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:54.144644+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:12.787807+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

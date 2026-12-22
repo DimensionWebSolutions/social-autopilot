@@ -1,0 +1,100 @@
+[
+  {
+    "week": "2026-12-27",
+    "post": "01-study-222-apps",
+    "topic": "study-222-apps",
+    "pillar": "proof",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "02-launch-check-demo",
+    "topic": "launch-check-demo",
+    "pillar": "product",
+    "format": "reel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "03-leaked-key-git-history",
+    "topic": "leaked-key-git-history",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "04-works-on-my-mac",
+    "topic": "works-on-my-mac",
+    "pillar": "relatable",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "05-spa-refresh-404",
+    "topic": "spa-refresh-404",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "06-missing-health-check",
+    "topic": "missing-health-check",
+    "pillar": "proof",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "07-own-your-accounts",
+    "topic": "own-your-accounts",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "08-open-database-policies",
+    "topic": "open-database-policies",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "09-plan-before-deploy",
+    "topic": "plan-before-deploy",
+    "pillar": "product",
+    "format": "reel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "10-forms-without-bot-check",
+    "topic": "forms-without-bot-check",
+    "pillar": "proof",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "11-new-year-launch-checklist",
+    "topic": "new-year-launch-checklist",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "12-uptime-and-cost-alerts",
+    "topic": "uptime-and-cost-alerts",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "13-security-headers-explained",
+    "topic": "security-headers-explained",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "14-example-score-35",
+    "topic": "example-score-35",
+    "pillar": "proof",
+    "format": "single"
+  }
+]

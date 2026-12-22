@@ -1,0 +1,102 @@
+{
+  "id": "01-study-222-apps",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "proof",
+  "topic": "study-222-apps",
+  "title": "We checked 222 public AI-built apps. Here's what we found.",
+  "caption": "We ran our launch check on 222 public AI-built apps. Here's what we found. 🔍\n\nThe study ran on 19 December 2026. Every app had been updated since 20 October 2026.\n\n• 22% had at least one thing to fix before launch\n• 21% were launch-ready, scoring 90 or more\n\nNow the limits, because they matter. A public repo isn't always a launched app. And the check reads code only, so it doesn't see settings made in a dashboard.\n\nSo read these numbers as a look at the code, not a verdict on anyone's live app.\n\nCurious how yours would score? You don't need an account to find out.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#cursor",
+    "#claudecode",
+    "#buildinpublic",
+    "#saas",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.method",
+    "study.mustfix",
+    "study.ready",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launchpad study · Dec 2026",
+      "title": "We checked [[222 public AI-built apps.]] Here's what we found.",
+      "sub": "Two results, and what the check can't see.",
+      "footer": "Swipe for the numbers →"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "What we checked",
+      "big": "222",
+      "label": "public [[AI-built apps]] went through our launch check",
+      "note": "Ran on 19 December 2026. Apps updated since 20 October 2026."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Must fix",
+      "big": "22%",
+      "label": "had at least one thing to fix [[before launch]]"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Ready to go",
+      "big": "21%",
+      "label": "were [[launch-ready]]",
+      "note": "That means a score of 90 or more."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "The limits",
+      "num": "",
+      "title": "What this study [[can't tell you]]",
+      "body": "A public repo isn't always a launched app. The check reads code only, so it can't see dashboard settings."
+    },
+    {
+      "t": "cta",
+      "title": "How would [[your app]] score?",
+      "lines": [
+        "Free launch check",
+        "No account needed",
+        "Link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:21.460489+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:49:56.678456+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

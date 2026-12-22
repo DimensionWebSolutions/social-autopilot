@@ -1,0 +1,235 @@
+{
+  "week": "2026-12-27",
+  "made_at": "2026-12-22T16:48:12.278729+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "education": 0.35,
+    "proof": 0.25,
+    "product": 0.3,
+    "relatable": 0.1
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2026-12-27T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "proof",
+      "topic": "study-222-apps",
+      "title": "We checked 222 public AI-built apps. Here's what we found.",
+      "angle": "One number per slide: 222 apps checked on 19 December 2026, 22% with at least one thing to fix before launch, 21% launch-ready with a score of 90 or more. Close with a plain slide on the limits: a public repo isn't always a launched app, and the check reads code only.",
+      "fact_ids": [
+        "study.method",
+        "study.mustfix",
+        "study.ready",
+        "study.caveat"
+      ],
+      "source": "ai",
+      "why": "Original data opens the week with credibility, and the carousel leaves room for the method and limits."
+    },
+    {
+      "n": 2,
+      "when": "2026-12-27T20:30:00+05:30",
+      "format": "reel",
+      "pillar": "product",
+      "topic": "launch-check-demo",
+      "title": "Is your app ready to launch? Find out in about 30 seconds.",
+      "angle": "Screen recording of one launch check from start to result: run the npx command, see a finding, then copy the request to paste into the AI tool that built the app. On-screen text notes that it is free, needs no account and uploads nothing when run this way.",
+      "fact_ids": [
+        "check.speed",
+        "check.free",
+        "check.cli",
+        "check.fixes"
+      ],
+      "source": "ai",
+      "why": "A short check suits a reel, and it gives people a free first step after the morning's study post."
+    },
+    {
+      "n": 3,
+      "when": "2026-12-28T10:00:00+05:30",
+      "format": "single",
+      "pillar": "education",
+      "topic": "leaked-key-git-history",
+      "title": "Deleted the API key from your code? It's still in Git.",
+      "angle": "Correct one common mistake: removing a key from the code leaves it in earlier commits. Give the fix in one line: revoke the key and replace it. Mention that the launch check flags secret keys committed to the repo.",
+      "fact_ids": [
+        "general.git",
+        "check.flags"
+      ],
+      "source": "ai",
+      "why": "One surprising point with one clear action fits a single image and is worth saving."
+    },
+    {
+      "n": 4,
+      "when": "2026-12-28T20:30:00+05:30",
+      "format": "single",
+      "pillar": "relatable",
+      "topic": "works-on-my-mac",
+      "title": "My Mac: looks fine. The build server: what file?",
+      "angle": "Two-panel joke in which Header.tsx and header.tsx are the same file to a laptop and different files to a Linux build server. The caption explains why the build fails and says the launch check flags it.",
+      "fact_ids": [
+        "general.case",
+        "check.flags"
+      ],
+      "source": "ai",
+      "why": "A familiar frustration adds a lighter moment between two practical posts and still teaches something."
+    },
+    {
+      "n": 5,
+      "when": "2026-12-29T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "education",
+      "topic": "spa-refresh-404",
+      "title": "Your app works until someone hits refresh",
+      "angle": "Walk through the problem slide by slide: the home page loads, a user opens an inner page, refreshes and gets a 404. Explain the missing rewrite rule, show that every path should go to index.html, and end with a test: refresh an inner page of your live app.",
+      "fact_ids": [
+        "general.spa",
+        "check.flags"
+      ],
+      "source": "ai",
+      "why": "The cause and fix work well as a sequence, and readers can test their own app straight away."
+    },
+    {
+      "n": 6,
+      "when": "2026-12-29T20:30:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "missing-health-check",
+      "title": "85% had no health check URL",
+      "angle": "Lead with the large number, then define a health check URL in one sentence: a small page that answers OK when the app is running. The caption gives the sample of 222 public AI-built apps and notes that the check reads code only.",
+      "fact_ids": [
+        "study.health",
+        "study.method",
+        "study.caveat",
+        "general.health"
+      ],
+      "source": "ai",
+      "why": "It is the most common gap in the approved study figures, and it needs little explanation."
+    },
+    {
+      "n": 7,
+      "when": "2026-12-30T10:00:00+05:30",
+      "format": "single",
+      "pillar": "product",
+      "topic": "own-your-accounts",
+      "title": "Leave Launchpad. Your app stays up.",
+      "angle": "Answer the lock-in worry directly: the app runs on your own accounts, providers bill you at their own prices, and Launchpad adds no markup.",
+      "fact_ids": [
+        "deploy.own",
+        "deploy.nomarkup"
+      ],
+      "source": "ai",
+      "why": "It addresses a likely objection to deployment tools with a bold, single-image claim backed by facts."
+    },
+    {
+      "n": 8,
+      "when": "2026-12-30T20:30:00+05:30",
+      "format": "carousel",
+      "pillar": "education",
+      "topic": "open-database-policies",
+      "title": "Could a stranger change your app's data?",
+      "angle": "Explain in plain words what an open database policy means: a rule that lets anyone change data. Show that 18% of the 222 apps had one and 7% had tables without Row Level Security. Finish with what to review in your own policies, and note that the check can't see settings made only in a dashboard.",
+      "fact_ids": [
+        "study.policies",
+        "study.rls",
+        "study.method",
+        "study.caveat",
+        "check.flags"
+      ],
+      "source": "ai",
+      "why": "This is a serious risk that needs several slides to explain, and the question makes it personal."
+    },
+    {
+      "n": 9,
+      "when": "2026-12-31T10:00:00+05:30",
+      "format": "reel",
+      "pillar": "product",
+      "topic": "plan-before-deploy",
+      "title": "See everything it will create before it creates anything",
+      "angle": "Terminal reel in two beats: `launchpad plan` lists each service and which of your accounts it goes on, then `launchpad up` creates it. Overlay the services covered, including hosting, database, sign-in, email and SSL.",
+      "fact_ids": [
+        "deploy.plan",
+        "deploy.services"
+      ],
+      "source": "ai",
+      "why": "Showing the preview in action builds trust, and the two commands give the reel a simple structure."
+    },
+    {
+      "n": 10,
+      "when": "2026-12-31T20:30:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "forms-without-bot-check",
+      "title": "62% had forms with no bot check",
+      "angle": "Show a simple sign-up form with the number across it. The caption asks whether your own form has a bot check, gives the sample of 222 public AI-built apps, and adds that settings made in a dashboard aren't seen.",
+      "fact_ids": [
+        "study.bots",
+        "study.method",
+        "study.caveat"
+      ],
+      "source": "ai",
+      "why": "It adds a new study finding two days after the last one, with a quick question for a holiday evening."
+    },
+    {
+      "n": 11,
+      "when": "2027-01-01T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "education",
+      "topic": "new-year-launch-checklist",
+      "title": "Launching in 2027? Check these 7 things first.",
+      "angle": "A checklist to save, one item per slide: committed secret keys, AI API keys in browser code, open database policies, missing production environment variables, 404s on refresh, capital letters in file names, and missing SPF, DKIM and DMARC records. End with the free launch check, no account needed.",
+      "fact_ids": [
+        "check.flags",
+        "check.free"
+      ],
+      "source": "ai",
+      "why": "New Year's Day suits a fresh-start checklist, and it gathers the week's lessons into one post to save."
+    },
+    {
+      "n": 12,
+      "when": "2027-01-01T20:30:00+05:30",
+      "format": "single",
+      "pillar": "product",
+      "topic": "uptime-and-cost-alerts",
+      "title": "Know when your app goes down or a free tier is running out",
+      "angle": "Mock up two alerts side by side: one for downtime and one for a free tier close to its limit. The caption explains that uptime checks run every 5 minutes, with alerts by email, Slack or Discord, and that the cost guard warns you before the free tier runs out.",
+      "fact_ids": [
+        "monitor.uptime",
+        "monitor.cost"
+      ],
+      "source": "ai",
+      "why": "It moves the product story from launch day to what happens afterwards, which no other post covers."
+    },
+    {
+      "n": 13,
+      "when": "2027-01-02T10:00:00+05:30",
+      "format": "single",
+      "pillar": "education",
+      "topic": "security-headers-explained",
+      "title": "Security headers, explained in one sentence",
+      "angle": "Put the definition on the image: they tell the browser to block clickjacking, mixed content and some script attacks. The caption adds that 76% of the 222 public AI-built apps checked had none, and that Launchpad turns them on from the first deploy.",
+      "fact_ids": [
+        "general.headers",
+        "study.headers",
+        "study.method",
+        "deploy.https"
+      ],
+      "source": "ai",
+      "why": "It makes a term many builders skip easy to understand, in a format that takes seconds to read."
+    },
+    {
+      "n": 14,
+      "when": "2027-01-02T20:30:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "example-score-35",
+      "title": "35/100. Three things to fix before launch.",
+      "angle": "Show the example app's score card as the whole image and label it clearly as an example. The caption explains that every finding comes with a fix, plus one request to paste into the AI tool that built the app, then invites people to share their own score.",
+      "fact_ids": [
+        "check.example",
+        "check.fixes"
+      ],
+      "source": "ai",
+      "why": "A concrete result shows what the check gives you, and the invitation to share a score closes the week with conversation."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+proposed_on: '2026-12-22'
+changes:
+- action: update
+  id: deploy.https
+  text: HTTPS is on from the first deploy. Launchpad doesn't set security headers
+    on your app; a fix page explains how to add them yourself.
+  source: launchpad.axonscape.com/changelog (17 Nov 2026)
+  reason: 'The changelog says: "Corrected: the launch check said Launchpad sets security
+    headers on your app. It doesn''t; the new fix page says how to add them yourself."
+    The HTTPS part is kept from the existing fact (home page, checked 2026-12-19)
+    and isn''t contradicted by today''s pages.'
+- action: update
+  id: monitor.cost
+  text: On paid plans, Cost guard shows this month's bill across your providers and
+    warns you before a free plan runs out or a bill spikes.
+  source: launchpad.axonscape.com/pricing
+  reason: The current fact reads as if every plan includes it. The pricing page says
+    paid plans add a cost guard and lists it from Starter up. One line on the same
+    page says "With Builder or Studio", so the Starter wording is worth confirming
+    with the team.
+- action: update
+  id: check.scans
+  text: Security scans run when a project is imported, after every push to its production
+    branch, after a deploy, weekly and on request.
+  source: launchpad.axonscape.com/changelog (12 Dec 2026)
+  reason: '"After every push" is too broad: the changelog limits it to pushes to the
+    production branch. It also lists scans after a deploy, weekly and on request.'
+- action: add
+  id: pricing.limits
+  text: Hobby includes 1 project, Starter 3, Builder 10 and Studio 30. If you go over
+    your plan's limit, existing projects keep running, but you can't add a new one
+    until you upgrade or remove one.
+  source: launchpad.axonscape.com/pricing
+  reason: The plan prices are listed without the project limits for the paid plans.
+- action: add
+  id: pricing.pass
+  text: A Launch pass is $15 once (₹799 in India) for 30 days of Builder. It doesn't
+    renew; afterwards you're on Hobby and every app keeps running.
+  source: launchpad.axonscape.com/pricing
+  reason: This one-time purchase option is missing from the list.
+- action: add
+  id: pricing.launchforme
+  text: 'Launch it for me is $299 flat (₹24,999 in India): Launchpad fixes what must
+    be fixed and takes your app live on accounts you own. Bigger apps get a separate
+    quote, agreed with you first.'
+  source: launchpad.axonscape.com/pricing
+  reason: This done-for-you service and its flat price are missing from the list.
+- action: add
+  id: pricing.refundstandard
+  text: The first payment on a plan, or a Launch pass, is refundable in full within
+    14 days, as long as nothing has been deployed with it since you paid.
+  source: launchpad.axonscape.com/pricing
+  reason: The existing refund fact covers only payments made before 1 February 2027.
+    This is the standard policy, with its condition.
+- action: add
+  id: monitor.live
+  text: Launchpad can watch an app that's already live, given its address and GitHub
+    repository. It checks the app every 5 minutes, alerts you by email, Slack or Discord
+    when it stops answering, warns you 30 and 14 days before its certificate or domain
+    runs out, and scans its code after every push. Nothing about the app changes.
+  source: launchpad.axonscape.com/changelog (21 Dec 2026)
+  reason: This is a major new feature that the current release fact mentions only
+    in passing.
+- action: add
+  id: study.median
+  text: The median launch score was 80/100 across the 222 apps. By tool, it was 70/100
+    for Lovable (94 apps) and 85/100 for v0 (116 apps).
+  source: launchpad.axonscape.com/report
+  reason: The median score is a headline figure in the report and is missing from
+    the list.

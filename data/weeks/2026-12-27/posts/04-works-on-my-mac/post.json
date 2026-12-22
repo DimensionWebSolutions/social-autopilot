@@ -1,0 +1,67 @@
+{
+  "id": "04-works-on-my-mac",
+  "week": "2026-12-27",
+  "n": 4,
+  "when": "2026-12-28T20:30:00+05:30",
+  "format": "single",
+  "pillar": "relatable",
+  "topic": "works-on-my-mac",
+  "title": "My Mac: looks fine. The build server: what file?",
+  "caption": "Works on my laptop. Fails on the server. Same code. 🙃\n\nHere's what's going on. Your file is called header.tsx, but your import says Header.tsx. Mac and Windows ignore capital letters in file names, so they shrug and open it anyway.\n\nLinux build servers don't ignore them. To Linux, those are two different files, and one of them doesn't exist. So the build stops.\n\nThe fix is small: make the import match the file name exactly, capitals included. If you're building with an AI tool, ask it to check every import for this.\n\nOur launch check flags build failures from capital letters in file names, so you can catch this one before you deploy.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#buildinpublic",
+    "#webdevelopment",
+    "#reactjs",
+    "#typescript",
+    "#linux",
+    "#programminghumor",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "general.case",
+    "check.flags",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "Header.tsx vs header.tsx",
+      "title": "One capital letter. [[Two opinions.]]",
+      "rows": [
+        [
+          "My Mac",
+          "Same file. [[Looks fine.]]"
+        ],
+        [
+          "Build server",
+          "Header.tsx? [[What file?]]"
+        ]
+      ],
+      "note": "Macs ignore capitals in file names. Linux build servers don't."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:41.311102+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:08.212357+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

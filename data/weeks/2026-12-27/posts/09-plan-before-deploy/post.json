@@ -1,0 +1,113 @@
+{
+  "id": "09-plan-before-deploy",
+  "week": "2026-12-27",
+  "n": 9,
+  "when": "2026-12-31T10:00:00+05:30",
+  "format": "reel",
+  "pillar": "product",
+  "topic": "plan-before-deploy",
+  "title": "See everything it will create before it creates anything",
+  "caption": "Before a tool sets things up on your accounts, you should get to see the list. 👀\n\nSo Launchpad works in two steps.\n\nFirst, run `launchpad plan`. It previews every service it will create, and which of your accounts each one goes on. Nothing changes yet.\n\nRead it through. When you're happy, run `launchpad up` and it creates what you saw.\n\nThat covers hosting, a database, sign-in, email, storage, bot protection, DNS and SSL. All on accounts you own, and connected for you.\n\nNot ready to deploy? Start by checking your app. It's free and needs no account.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#vibecoding",
+    "#lovable",
+    "#boltnew",
+    "#cursor",
+    "#claudecode",
+    "#webdev",
+    "#devtools",
+    "#deployment",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.plan",
+    "deploy.services",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Plan first, then deploy",
+      "title": "See everything it will create [[before it creates anything]]",
+      "chip": "launchpad plan"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Preview",
+      "num": "01",
+      "title": "Run [[launchpad plan]]",
+      "body": "See each service and which of your accounts it goes on. Nothing changes yet."
+    },
+    {
+      "t": "rows",
+      "eyebrow": "What it sets up",
+      "title": "All on [[accounts you own]]",
+      "rows": [
+        [
+          "01",
+          "Hosting + database"
+        ],
+        [
+          "02",
+          "Sign-in + email"
+        ],
+        [
+          "03",
+          "Storage + bot protection"
+        ],
+        [
+          "04",
+          "DNS + SSL"
+        ]
+      ],
+      "note": "Connected for you."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Create",
+      "num": "02",
+      "title": "Run [[launchpad up]]",
+      "body": "Happy with the plan? This creates it."
+    },
+    {
+      "t": "cta",
+      "title": "Check your app [[for free]]",
+      "lines": [
+        "Free launch check",
+        "No account needed",
+        "Link in bio"
+      ]
+    }
+  ],
+  "voiceover": "Run launchpad plan. You see every service it will create, and which of your accounts it goes on. Nothing changes yet. Happy with it? Run launchpad up to create it. Free launch check: link in bio.",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:49:17.547851+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:19.741380+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 16.4,
+  "voiceover_used": false
+}

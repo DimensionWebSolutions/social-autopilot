@@ -1,0 +1,109 @@
+{
+  "id": "02-launch-check-demo",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-27T20:30:00+05:30",
+  "format": "reel",
+  "pillar": "product",
+  "topic": "launch-check-demo",
+  "title": "Is your app ready to launch? Find out in about 30 seconds.",
+  "caption": "Is your AI-built app ready to launch? You can find out in about 30 seconds. ⏱️\n\nOpen a terminal and run:\nnpx @axonscape/launchpad launch-check\n\nRun this way, the check happens on your own computer and uploads nothing. It's free, and you don't need an account.\n\nEvery finding comes with a fix. You also get one request to copy and paste into the AI tool that built your app. So if you built it by chatting, you can start fixing it the same way.\n\nSave this for launch day, or try it on the project you have open right now.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#cursor",
+    "#claudecode",
+    "#vibecoding",
+    "#buildinpublic",
+    "#webdev",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.speed",
+    "check.free",
+    "check.cli",
+    "check.fixes"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launch check",
+      "title": "Is your app [[ready to launch?]]",
+      "sub": "Find out in about 30 seconds.",
+      "items": [
+        [
+          "check",
+          "Free"
+        ],
+        [
+          "check",
+          "No account needed"
+        ],
+        [
+          "check",
+          "Uploads nothing when run with npx"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 1",
+      "num": "01",
+      "title": "Run [[one command]]",
+      "body": "npx @axonscape/launchpad launch-check. It runs on your computer and uploads nothing."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 2",
+      "num": "02",
+      "title": "See [[what to fix]]",
+      "body": "Every finding comes with a fix."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Step 3",
+      "num": "03",
+      "title": "Copy [[one request]]",
+      "body": "Paste it into the AI tool that built your app."
+    },
+    {
+      "t": "cta",
+      "title": "Check your app [[for free]]",
+      "lines": [
+        "About 30 seconds",
+        "No account needed",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "Is your app ready to launch? Run one command on your own computer. Nothing gets uploaded. Every finding comes with a fix. Copy one request into your AI tool. It's free, link in bio.",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:28.785883+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:49:57.441734+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 16.4,
+  "voiceover_used": false
+}

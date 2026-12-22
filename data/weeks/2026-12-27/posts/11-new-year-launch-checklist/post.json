@@ -1,0 +1,112 @@
+{
+  "id": "11-new-year-launch-checklist",
+  "week": "2026-12-27",
+  "n": 11,
+  "when": "2027-01-01T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "new-year-launch-checklist",
+  "title": "Launching in 2027? Check these 7 things first.",
+  "caption": "Launching in 2027? Save this list for the week before you go live. 📌\n\n1. Secret keys committed to your repo\n2. AI API keys in browser code\n3. Database policies that let anyone change data\n4. Missing production environment variables\n5. 404s when someone refreshes a page\n6. Capital letters in file names that break the build\n7. Missing SPF, DKIM and DMARC email records\n\nFound a key in your repo? Deleting it from the code isn't enough. Git keeps history, so revoke the key and replace it.\n\nYou can go through the list by hand, or let the launch check flag all seven for you. It's free and you don't need an account.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#cursor",
+    "#claudecode",
+    "#vibecoding",
+    "#appsecurity",
+    "#launchchecklist",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.flags",
+    "check.free",
+    "general.git",
+    "general.spa",
+    "general.case"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launch checklist",
+      "title": "Launching in 2027? Check these [[7 things]] first.",
+      "sub": "A short list for apps built with AI tools. Save it for launch week.",
+      "footer": "Swipe for the checklist →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Checks 1 and 2 of 7 · Keys",
+      "num": "",
+      "title": "[[Secret keys]] in your repo, AI keys in the browser",
+      "body": "Look in your commits and browser code. Git keeps history, so revoke and replace any key you find."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 3 of 7 · Database",
+      "num": "",
+      "title": "Database policies that let [[anyone change data]]",
+      "body": "Read each policy and ask who can add, edit or delete. If the answer is anyone, tighten it."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 4 of 7 · Settings",
+      "num": "",
+      "title": "Missing [[production variables]]",
+      "body": "List every environment variable your app uses. Then make sure each one is set in production too."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Checks 5 and 6 of 7 · Pages and builds",
+      "num": "",
+      "title": "[[404s on refresh]] and capitals in file names",
+      "body": "Single-page app? Send every path to index.html. Match capitals exactly, because Linux builds do."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Check 7 of 7 · Email",
+      "num": "",
+      "title": "Missing [[SPF, DKIM and DMARC]] records",
+      "body": "Sending email from your own domain? Look in your DNS settings and add any of the three that are missing."
+    },
+    {
+      "t": "cta",
+      "title": "Check all 7 with the [[free launch check]]",
+      "lines": [
+        "Free to run",
+        "No account needed",
+        "Link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:49:39.413018+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:21.997072+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "fit_ok": true
+}

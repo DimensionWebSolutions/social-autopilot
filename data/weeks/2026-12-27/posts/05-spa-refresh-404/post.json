@@ -1,0 +1,111 @@
+{
+  "id": "05-spa-refresh-404",
+  "week": "2026-12-27",
+  "n": 5,
+  "when": "2026-12-29T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "spa-refresh-404",
+  "title": "Your app works until someone hits refresh",
+  "caption": "Your home page loads. You click around. Everything works. Then someone refreshes an inner page and gets a 404. 😅\n\nIf your app is a single-page app, the page isn't really missing. The host just doesn't know where to send the request.\n\nThere's one real file: index.html. Click a link inside the app and your code swaps the page. Hit refresh and the browser asks the host for that path instead. With no rewrite rule, the host finds nothing there.\n\nThe fix is a rewrite rule that sends every path to index.html. Your app loads, reads the URL and shows the right page.\n\nTry it now: open an inner page of your live app and hit refresh. If you see a 404, ask your AI tool to add the rewrite rule for your host.\n\nOur launch check flags this one too, along with things like missing production environment variables.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#cursor",
+    "#webdev",
+    "#singlepageapp",
+    "#buildinpublic",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "general.spa",
+    "check.flags"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launch basics",
+      "title": "Your app works until someone [[hits refresh]]",
+      "items": [
+        [
+          "check",
+          "Home page loads"
+        ],
+        [
+          "check",
+          "Links inside the app work"
+        ],
+        [
+          "x",
+          "Refresh an inner page: 404"
+        ]
+      ],
+      "footer": "Swipe to see why →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "What happens",
+      "num": "01",
+      "title": "Refresh asks the [[host]], not your app",
+      "body": "Clicking a link runs your app's code. Refreshing asks the host for a file at that path."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Why it breaks",
+      "num": "02",
+      "title": "The [[rewrite rule]] is missing",
+      "body": "A single-page app has one index.html. With no rule, the host looks for /dashboard and returns a 404."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "The fix",
+      "num": "03",
+      "title": "Send every path to [[index.html]]",
+      "body": "Add a rewrite rule on your host. Your app loads, reads the URL and shows the right page."
+    },
+    {
+      "t": "myth",
+      "myth": "The home page loads, so every page works.",
+      "fact": "The home page can load fine while inner pages 404 on refresh."
+    },
+    {
+      "t": "cta",
+      "title": "Now [[refresh an inner page]]",
+      "lines": [
+        "Open your live app",
+        "Go to any inner page and hit refresh",
+        "See a 404? Add the rewrite rule"
+      ],
+      "footer": "Free launch check: link in bio"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T16:48:49.161440+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T16:50:11.108919+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}
