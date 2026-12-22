@@ -21,6 +21,7 @@ import requests
 from .base import Platform, register
 
 HOST = "https://graph.instagram.com"
+FB_HOST = "https://graph.facebook.com"
 MEDIA_METRICS = ["views", "reach", "likes", "comments", "saved", "shares", "total_interactions"]
 
 
@@ -37,12 +38,20 @@ class Instagram(Platform):
         self.version = settings.get("platforms.instagram.api_version", "v27.0")
         self.user_id = settings.secret("IG_USER_ID")
         self.token = settings.secret("IG_ACCESS_TOKEN")
+        # Tokens from "API setup with Instagram login" start with IG and use
+        # graph.instagram.com. Tokens from Meta's newer "Unified login" setup can be
+        # Facebook-style tokens (EA...) that use graph.facebook.com instead.
+        mode = settings.get("platforms.instagram.api_host", "auto")
+        if mode == "facebook" or (mode == "auto" and (self.token or "").startswith("EA")):
+            self.host = FB_HOST
+        else:
+            self.host = HOST
         self.poll_seconds = 20
         self.poll_limit = 15  # about 5 minutes, as Meta recommends
 
     # ---- helpers ----
     def url(self, path):
-        return f"{HOST}/{self.version}/{path.lstrip('/')}"
+        return f"{self.host}/{self.version}/{path.lstrip('/')}"
 
     def _call(self, method, path, params, calls, dry_run):
         shown = {k: v for k, v in params.items() if k != "access_token"}
@@ -127,9 +136,15 @@ class Instagram(Platform):
             out[m["name"]] = m.get("total_value", {}).get("value", vals[0].get("value", 0))
         return out
 
+    def token_kind(self):
+        """Describes the token without revealing it."""
+        t = self.token or ""
+        kind = "Instagram-style (IG...)" if t.startswith("IG") else "Facebook-style (EA...)" if t.startswith("EA") else "unrecognised format"
+        return f"{kind}, {len(t)} characters, using {self.host}"
+
     def whoami(self):
-        """Reads the connected account's id and username (never the token)."""
-        return self._call("GET", "me", {"fields": "user_id,username,account_type,media_count"}, [], False)
+        """Reads the connected account's username (never the token)."""
+        return self._call("GET", str(self.user_id), {"fields": "username,media_count"}, [], False)
 
     def publishing_limit(self):
         return self._call("GET", f"{self.user_id}/content_publishing_limit", {"fields": "quota_usage,config"}, [], False)
@@ -137,6 +152,8 @@ class Instagram(Platform):
     def refresh_token(self):
         """Extends a long-lived token by 60 days. Returns the new token (the runner
         stores it back into the IG_ACCESS_TOKEN secret)."""
+        if self.host != HOST:
+            return {"expires_in": 0, "note": "Facebook-style tokens are not refreshed this way"}
         r = requests.get(f"{HOST}/refresh_access_token",
                          params={"grant_type": "ig_refresh_token", "access_token": self.token}, timeout=60)
         r.raise_for_status()

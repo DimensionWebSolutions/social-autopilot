@@ -114,11 +114,9 @@ def cmd_verify_instagram(settings, args):
     if missing:
         log("Can't check yet: " + "; ".join(missing))
         sys.exit(1)
+    log("Token: " + ig.token_kind())
     me = ig.whoami()
-    log(f"Instagram token works for @{me.get('username')} (account type: {me.get('account_type')}, "
-        f"{me.get('media_count')} posts).")
-    if ig.user_id and str(me.get("user_id")) != str(ig.user_id):
-        log(f"Note: IG_USER_ID secret doesn't match this account's user_id ({me.get('user_id')}).")
+    log(f"Instagram token works for @{me.get('username')} ({me.get('media_count')} posts).")
     lim = ig.publishing_limit()
     log(f"Publishing limit check: {lim.get('data', lim)}")
 
