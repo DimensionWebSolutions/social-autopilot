@@ -78,10 +78,17 @@ class Settings:
 DEFAULT_ACCOUNT = "axonscape"
 
 
-def deep_merge(base, over):
+def deep_merge(base, over, depth=0):
+    """Merges an account's overrides into the settings one section deep: a section
+    like `schedule` keeps the keys the account doesn't set, but a value inside it
+    (such as schedule.formats or schedule.pillars) is replaced whole, so an
+    account never inherits another account's formats or pillars."""
     out = dict(base)
     for k, v in (over or {}).items():
-        out[k] = deep_merge(out[k], v) if isinstance(v, dict) and isinstance(out.get(k), dict) else v
+        if depth == 0 and isinstance(v, dict) and isinstance(out.get(k), dict):
+            out[k] = deep_merge(out[k], v, depth + 1)
+        else:
+            out[k] = v
     return out
 
 
