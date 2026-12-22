@@ -97,7 +97,7 @@ posts:
 
       01 Bring your app: from Lovable, Bolt, v0, Replit or Cursor, or deploy from Claude Code through MCP.
       02 Preview the plan: launchpad plan lists every service it will create, and on which of your accounts, before anything changes.
-      03 Ship: launchpad up creates it. HTTPS and security headers are on from the first deploy, and uptime checks run every 5 minutes.
+      03 Ship: launchpad up creates it. HTTPS is on from the first deploy, and uptime checks run every 5 minutes.
 
       It all runs on your own accounts, so leaving Launchpad doesn't stop your app.
 
@@ -106,7 +106,7 @@ posts:
       - {t: hook, eyebrow: "How it works", title: "From AI export to live app in [[3 steps]]", footer: "Swipe →"}
       - {t: tip, eyebrow: "Step 1", num: "01", title: "Bring your app", body: "From Lovable, Bolt, v0, Replit or Cursor. Or deploy from Claude Code through MCP."}
       - {t: tip, eyebrow: "Step 2", num: "02", title: "Preview the plan", body: "See every service and account before anything changes.", code: [[["$ ", "grad"], ["launchpad plan", "b"]]]}
-      - {t: tip, eyebrow: "Step 3", num: "03", title: "Ship it", body: "HTTPS and security headers from the first deploy. Uptime checks every 5 minutes.", code: [[["$ ", "grad"], ["launchpad up", "b"]]]}
+      - {t: tip, eyebrow: "Step 3", num: "03", title: "Ship it", body: "HTTPS from the first deploy. Uptime checks every 5 minutes.", code: [[["$ ", "grad"], ["launchpad up", "b"]]]}
       - {t: cta, title: "Your accounts. [[Your app.]]", lines: ["Leaving Launchpad doesn't stop your app", "No markup on provider bills", "Free for one project"]}
 
   - id: rls-myth
@@ -177,7 +177,7 @@ posts:
 
       They're easy to forget, because nothing breaks without them.
 
-      When Launchpad deploys your app, HTTPS and security headers are on from the first deploy.
+      Most hosts let you add them in a small config file. Launchpad's fix page shows how, step by step.
 
       Free launch check: link in bio
     slides:
@@ -250,11 +250,11 @@ posts:
 
       Once your app is live, Launchpad checks it every 5 minutes and alerts you by email, Slack or Discord when something's wrong.
 
-      And a cost guard warns you before a provider's free tier runs out, so the first bill isn't a surprise.
+      On paid plans, a cost guard warns you before a provider's free tier runs out, so the first bill isn't a surprise.
 
       Free launch check: link in bio
     slides:
-      - {t: hook, eyebrow: "After launch", title: "Know your app is down [[before your users do.]]", items: [["check", "Uptime checks every 5 minutes"], ["check", "Alerts by email, Slack or Discord"], ["check", "Warnings before a free tier runs out"]]}
+      - {t: hook, eyebrow: "After launch", title: "Know your app is down [[before your users do.]]", items: [["check", "Uptime checks every 5 minutes"], ["check", "Alerts by email, Slack or Discord"], ["check", "Paid plans: warnings before a free tier runs out"]]}
 
   - id: own-accounts-myth
     pillar: education
@@ -316,11 +316,11 @@ posts:
 
       Free tiers end quietly. A busy week, a growing database, and suddenly you're paying.
 
-      Launchpad's cost guard warns you before a provider's free tier runs out, so you decide what happens next.
+      On paid plans, Launchpad's cost guard warns you before a provider's free tier runs out, so you decide what happens next.
 
       Free launch check: link in bio
     slides:
-      - {t: hook, eyebrow: "Relatable", title: "The free tier ended. [[Nobody told you.]]", sub: "Launchpad's cost guard warns you before a provider's free tier runs out."}
+      - {t: hook, eyebrow: "Relatable", title: "The free tier ended. [[Nobody told you.]]", sub: "On paid plans, Launchpad's cost guard warns you before a provider's free tier runs out."}
 
   - id: reel-study
     pillar: proof

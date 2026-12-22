@@ -27,6 +27,9 @@ brand:
     - "$20 a month"
     - "$79 a month"
     - "215 public apps"
+    - "HTTPS and security headers"
+    - "security headers are on from the first deploy"
+    - "security headers from the first deploy"
   # Links allowed in captions (Instagram doesn't make caption links clickable anyway).
   allowed_domains:
     - launchpad.axonscape.com

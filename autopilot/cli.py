@@ -107,6 +107,26 @@ def cmd_check_setup(settings, args):
     log("Ready for live posting." if not problems else "Not ready yet:\n- " + "\n- ".join(problems))
 
 
+def cmd_redo(settings, args):
+    """Rewrites chosen posts (e.g. after a fact changed) and reviews them again."""
+    from .facts import Facts
+    from .llm import LLM
+    store = Store(settings)
+    plan = read_json(store.week_dir(args.week) / "plan.json")
+    by_n = {it["n"]: it for it in plan["items"]}
+    facts = Facts(settings.path(settings.get("brand.facts_file")))
+    llm, lib = LLM(settings), creator.library(settings)
+    notes = [args.note] if args.note else ["Rewrite using only the current approved facts."]
+    for n in [int(x) for x in args.posts.split(",") if x.strip()]:
+        for pd in store.post_dirs(args.week):
+            if store.load_post(pd)["n"] == n:
+                shutil.rmtree(pd)
+        creator.make_one(settings, store, facts, by_n[n], llm, lib, args.week, log, fix_notes=notes)
+        log(f"  redo: rewrote post {n:02d}")
+    reviewer.run(settings, args.week, log=log)
+    finish_week(settings, args.week)
+
+
 def cmd_verify_instagram(settings, args):
     """Checks the Instagram secrets work, without posting anything."""
     ig = Instagram(settings)
@@ -185,13 +205,14 @@ def main(argv=None):
     sub.add_parser("research")
     sub.add_parser("refresh-token")
     sub.add_parser("verify-instagram")
+    r = sub.add_parser("redo"); r.add_argument("--week", required=True); r.add_argument("--posts", required=True); r.add_argument("--note")
     args = ap.parse_args(argv)
     if args.cmd == "demo" and not args.data:
         args.data = "demo/data"
     settings = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live)
     {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
      "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
-     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
+     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
 
 
 if __name__ == "__main__":

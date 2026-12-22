@@ -53,7 +53,7 @@ facts:
     source: launchpad.axonscape.com/changelog (13 Dec 2026)
     checked: 2026-12-22
   - id: check.scans
-    text: Security scans run on import and after every push.
+    text: Security scans run when a project is imported and after every push to its production branch.
     source: launchpad.axonscape.com/changelog (12 Dec 2026)
     checked: 2026-12-22
 
@@ -77,9 +77,9 @@ facts:
     source: launchpad.axonscape.com
     checked: 2026-12-19
   - id: deploy.https
-    text: HTTPS and security headers are on from the first deploy.
-    source: launchpad.axonscape.com
-    checked: 2026-12-19
+    text: HTTPS is on from the first deploy. Launchpad doesn't set security headers on your app; its fix page explains how to add them yourself.
+    source: launchpad.axonscape.com/changelog (correction, 17 Nov 2026)
+    checked: 2026-12-22
   - id: deploy.tools
     text: Apps can come from Lovable, Bolt, v0, Replit or Cursor, and Claude Code can deploy through MCP.
     source: launchpad.axonscape.com
@@ -93,9 +93,9 @@ facts:
     source: launchpad.axonscape.com
     checked: 2026-12-19
   - id: monitor.cost
-    text: A cost guard warns you before a provider's free tier runs out.
-    source: launchpad.axonscape.com
-    checked: 2026-12-19
+    text: On paid plans, Cost guard shows this month's bill across your providers and warns you before a provider's free tier runs out.
+    source: launchpad.axonscape.com/changelog (21 Oct 2026) and /pricing
+    checked: 2026-12-22
   - id: security.keys
     text: Provider keys are encrypted before they are stored and scrubbed from logs.
     source: launchpad.axonscape.com

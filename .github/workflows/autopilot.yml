@@ -22,10 +22,16 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, publish, learn, check-setup, verify-instagram, demo]
+        options: [approve-week, make-week, redo-posts, publish, learn, check-setup, verify-instagram, demo]
         default: approve-week
       week:
-        description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week."
+        description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
+        required: false
+      posts:
+        description: "redo-posts only: post numbers to rewrite, like 3,12"
+        required: false
+      note:
+        description: "redo-posts only: what to change"
         required: false
 
 permissions:
@@ -71,11 +77,19 @@ jobs:
             esac
           fi
           echo "action=$A" >> "$GITHUB_OUTPUT"
-          if [ "$A" = make-week ] || [ "$A" = approve-week ]; then echo "deploy=yes" >> "$GITHUB_OUTPUT"; fi
+          if [ "$A" = make-week ] || [ "$A" = approve-week ] || [ "$A" = redo-posts ]; then echo "deploy=yes" >> "$GITHUB_OUTPUT"; fi
 
       - name: Make next week
         if: steps.pick.outputs.action == 'make-week'
         run: python -m autopilot week | tee run.log
+
+      - name: Rewrite chosen posts
+        if: steps.pick.outputs.action == 'redo-posts'
+        env:
+          POSTS: ${{ github.event.inputs.posts }}
+          NOTE: ${{ github.event.inputs.note }}
+          WEEK: ${{ github.event.inputs.week }}
+        run: python -m autopilot redo --week "$WEEK" --posts "$POSTS" --note "$NOTE"
 
       - name: Approve a week
         if: steps.pick.outputs.action == 'approve-week'
