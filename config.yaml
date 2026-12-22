@@ -140,13 +140,17 @@ accounts:
         blocked_phrases: ["cure", "anxiety disorder", "depression", "guaranteed"]
         allowed_domains: [ancientmindco.gumroad.com]
         quote_sources:
+          # start_at / end_before: where the book's own text starts and stops, so quotes
+          # never come from the editor's introduction, notes or index.
           - {id: aurelius-long, author: Marcus Aurelius, expect: Marcus Aurelius,
+             start_at: "From my grandfather Verus", end_before: "INDEXES.",
              url: "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"}
           - {id: epictetus, author: Epictetus, expect: Epictetus,
+             start_at: "There are things which are within our power",
              url: "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"}
-          - {id: gita-arnold, author: Bhagavad Gita, expect: Arnold,
+          - {id: gita-arnold, author: Bhagavad Gita, expect: Arnold, start_at: "CHAPTER I",
              url: "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"}
-          - {id: dhammapada, author: The Dhammapada, expect: Dhammapada,
+          - {id: dhammapada, author: The Dhammapada, expect: Dhammapada, start_at: "Chapter I. The Twin-Verses",
              url: "https://www.gutenberg.org/cache/epub/2017/pg2017.txt"}
           - {id: tao-legge, author: Lao Tzu, expect: Tao,
              url: "https://www.gutenberg.org/cache/epub/216/pg216.txt"}

@@ -59,7 +59,10 @@ def quote_rules(settings, item):
     if not b:
         return "\nNo quote sources are downloaded, so don't use the quote template.\n"
     return ("\n- quote: quote, author, cite. The quote must be copied EXACTLY, word for word, from this list "
-            "(you may use one whole passage; don't shorten, join or reword it). Use the author and cite given.\n"
+            "(you may use one whole passage; don't shorten, join or reword it). Use the author and cite given. "
+            "Pick a passage that makes sense on its own, without the lines around it, and fits this post's theme "
+            "(the mind, inner calm, what we control, letting go, steady action, kindness). Skip passages about "
+            "rulers, government, war or battle, or that need context to understand.\n"
             "Quote bank:\n" + json.dumps(b, ensure_ascii=False) + "\n")
 
 

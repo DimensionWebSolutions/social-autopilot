@@ -27,6 +27,7 @@ def norm(text):
     t = unicodedata.normalize("NFKC", text)
     t = t.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
     t = t.replace("\u2014", "-").replace("\u2013", "-").replace("_", "")
+    t = re.sub(r"\[[A-Z0-9]{1,3}\]", "", t)  # footnote marks like [A] or [12]
     t = re.sub(r"\[\[|\]\]", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
@@ -66,18 +67,31 @@ def fetch(settings, log=print):
     return meta
 
 
+# Words that usually mean a passage leans on the one before it.
+WEAK_STARTS = {"and", "but", "or", "nor", "for", "so", "yet", "is", "are", "was", "were", "then", "thus",
+               "therefore", "hence", "this", "these", "that", "those", "he", "she", "it", "they", "him",
+               "his", "her", "its", "their", "such", "which", "who", "whom", "also", "again", "here", "there"}
+
+
 def passages(text, lo=50, hi=230):
     """Complete sentences (one or two in a row) from a book, sized for a slide."""
     out = []
     for para in re.split(r"\n\s*\n", text):
         p = re.sub(r"\s+", " ", para).strip()
+        p = re.sub(r"\[[A-Z0-9]{1,3}\]", "", p)      # footnote marks
+        p = re.sub(r"^\d{1,3}\.\s+", "", p)          # verse numbers like "1. "
         if len(p) < lo or re.search(r"\d|\[|\]|CHAPTER|BOOK [IVX]|Footnote|http", p) or p.isupper():
             continue
-        sents = [s.strip() for s in re.split(r"(?<=[.!?;])\s+(?=[A-Z\"'])", p) if s.strip()]
+        sents = [s.strip() for s in re.split(r"(?<=[.!])\s+(?=[A-Z\"'])", p) if s.strip()]
         for i in range(len(sents)):
+            # a passage must start where a sentence starts, so it reads on its own
+            if i and not re.search(r"[.!]['\"]?$", sents[i - 1]):
+                continue
             for j in (1, 2):
                 chunk = " ".join(sents[i:i + j])
-                if lo <= len(chunk) <= hi and chunk[0].isupper() and chunk[-1] in ".!?":
+                first = chunk.split(" ", 1)[0].strip("\"'").lower()
+                if (lo <= len(chunk) <= hi and chunk[0].isupper() and chunk[-1] in ".!"
+                        and first not in WEAK_STARTS and "--" not in chunk[:3]):
                     out.append(chunk)
     return list(dict.fromkeys(out))
 
@@ -89,11 +103,18 @@ def bank(settings, k=24, seed=0):
     rng = random.Random(seed)
     per = max(1, k // max(1, len(meta)))
     out = []
+    spans = {x["id"]: (x.get("start_at"), x.get("end_before")) for x in settings.get("brand.quote_sources", []) or []}
     for sid, m in meta.items():
         p = d / f"{sid}.txt"
         if not p.exists():
             continue
-        ps = passages(p.read_text())
+        text = p.read_text()
+        start, end = spans.get(sid, (None, None))
+        if start and start in text:
+            text = text[text.index(start):]      # skip the editor's introduction
+        if end and end in text:
+            text = text[:text.index(end)]        # and the notes or index at the back
+        ps = passages(text)
         for q in rng.sample(ps, min(per, len(ps))):
             out.append({"source": sid, "quote": q, "author": m["author"], "cite": m["cite"]})
     rng.shuffle(out)
