@@ -6,18 +6,6 @@ Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 
 ![contact sheet](contact-sheet.jpg)
 
-## Proposed fact changes (not applied)
-
-- update `deploy.https`: HTTPS is on from the first deploy. Launchpad doesn't set security headers on your app; a fix page explains how to add them yourself. (The changelog says: "Corrected: the launch check said Launchpad sets security headers on your app. It doesn't; the new fix page says how to add them yourself." The HTTPS part is kept from the existing fact (home page, checked 2026-12-19) and isn't contradicted by today's pages.)
-- update `monitor.cost`: On paid plans, Cost guard shows this month's bill across your providers and warns you before a free plan runs out or a bill spikes. (The current fact reads as if every plan includes it. The pricing page says paid plans add a cost guard and lists it from Starter up. One line on the same page says "With Builder or Studio", so the Starter wording is worth confirming with the team.)
-- update `check.scans`: Security scans run when a project is imported, after every push to its production branch, after a deploy, weekly and on request. ("After every push" is too broad: the changelog limits it to pushes to the production branch. It also lists scans after a deploy, weekly and on request.)
-- add `pricing.limits`: Hobby includes 1 project, Starter 3, Builder 10 and Studio 30. If you go over your plan's limit, existing projects keep running, but you can't add a new one until you upgrade or remove one. (The plan prices are listed without the project limits for the paid plans.)
-- add `pricing.pass`: A Launch pass is $15 once (₹799 in India) for 30 days of Builder. It doesn't renew; afterwards you're on Hobby and every app keeps running. (This one-time purchase option is missing from the list.)
-- add `pricing.launchforme`: Launch it for me is $299 flat (₹24,999 in India): Launchpad fixes what must be fixed and takes your app live on accounts you own. Bigger apps get a separate quote, agreed with you first. (This done-for-you service and its flat price are missing from the list.)
-- add `pricing.refundstandard`: The first payment on a plan, or a Launch pass, is refundable in full within 14 days, as long as nothing has been deployed with it since you paid. (The existing refund fact covers only payments made before 1 February 2027. This is the standard policy, with its condition.)
-- add `monitor.live`: Launchpad can watch an app that's already live, given its address and GitHub repository. It checks the app every 5 minutes, alerts you by email, Slack or Discord when it stops answering, warns you 30 and 14 days before its certificate or domain runs out, and scans its code after every push. Nothing about the app changes. (This is a major new feature that the current release fact mentions only in passing.)
-- add `study.median`: The median launch score was 80/100 across the 222 apps. By tool, it was 70/100 for Lovable (94 apps) and 85/100 for v0 (116 apps). (The median score is a headline figure in the report and is missing from the list.)
-
 ## Posts
 
 ### 01 · Sun 27 Dec, 10:00 · carousel · proof
@@ -274,44 +262,42 @@ Free launch check: link in bio
 Status: ready · written by: ai · facts: monitor.uptime, monitor.cost, check.free
 
 ```
-Your app is live. Now, who tells you when it isn't? 👀
+Two messages worth getting early: "your app is down" and "your free tier is almost used up." 🔔
 
-It's better to hear it from an alert than from a user.
+Launchpad can send you both.
 
-Launchpad runs uptime checks every 5 minutes. If your app goes down, you get an alert by email, Slack or Discord. Pick the one you actually read.
+Uptime checks run every 5 minutes. If your app stops responding, you get an alert by email, Slack or Discord. Pick the one you actually read.
 
-Then there's the quieter problem: free tiers. They're a great way to start, but it's easy to lose track of how much you've used.
+On paid plans, Cost guard shows this month's bill across your providers in one place. It also warns you before a provider's free tier runs out, so you have time to decide what to do next.
 
-So there's a cost guard too. It warns you before a provider's free tier runs out, so you can decide what to do next.
+You built the app with AI tools. You shouldn't have to keep refreshing it, or a row of billing pages, to know it's okay.
 
-Two small alerts, and two fewer things to keep checking yourself.
-
-Haven't launched yet? Start here.
+Not live yet? Start with the check.
 
 Free launch check: link in bio
 
-#uptime #monitoring #freetier #saasfounder #indiehackers #lovable #cursor #claudecode #vibecoding #aicoding #buildinpublic #indiehacker #solofounder #sideproject #webdev #appdevelopment
+#uptime #monitoring #buildinpublic #indiehackers #lovable #cursor #claudecode #saas #vibecoding #aicoding #indiehacker #solofounder #sideproject #webdev #appdevelopment
 ```
 
 ### 13 · Sat 02 Jan, 10:00 · single · education
 
 **Security headers, explained in one sentence**  
-Status: ready · written by: ai · facts: general.headers, study.headers, study.method, study.caveat, deploy.https
+Status: ready · written by: ai · facts: general.headers, study.headers, study.method, study.caveat, deploy.https, check.free
 
 ```
-Security headers sound complicated. They're really just instructions your app sends to the browser. 🔒
+Security headers are small instructions your app sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks. 🛡️
 
-They tell it to block clickjacking, mixed content and some script attacks.
+They're easy to miss, because an app looks and works the same without them.
 
-They're also easy to miss, because an app looks the same without them. On 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers.
+On 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers. The check reads code only, so headers set in a hosting dashboard wouldn't show up.
 
-One caveat: the check reads code only, so headers set in a hosting dashboard wouldn't show up.
+Where does Launchpad fit in? HTTPS is on from the first deploy. Security headers are a step you add yourself, and our fix page explains how.
 
-If you deploy with Launchpad, HTTPS and security headers are on from the first deploy.
+Building with Lovable, Bolt, v0, Cursor or Claude Code? Put headers on your list before you share the link.
 
-Not sure about your app? Free launch check: link in bio
+Free launch check: link in bio
 
-#securityheaders #websecurity #appsecurity #clickjacking #https #webdevelopment #vibecoding #aicoding #buildinpublic #indiehacker #solofounder #sideproject #webdev #appdevelopment
+#securityheaders #websecurity #appsecurity #clickjacking #https #webdevelopment #aibuiltapps #vibecoding #aicoding #buildinpublic #indiehacker #solofounder #sideproject #webdev #appdevelopment
 ```
 
 ### 14 · Sat 02 Jan, 20:30 · single · proof

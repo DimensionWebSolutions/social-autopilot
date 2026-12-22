@@ -7,7 +7,7 @@
   "pillar": "education",
   "topic": "security-headers-explained",
   "title": "Security headers, explained in one sentence",
-  "caption": "Security headers sound complicated. They're really just instructions your app sends to the browser. 🔒\n\nThey tell it to block clickjacking, mixed content and some script attacks.\n\nThey're also easy to miss, because an app looks the same without them. On 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers.\n\nOne caveat: the check reads code only, so headers set in a hosting dashboard wouldn't show up.\n\nIf you deploy with Launchpad, HTTPS and security headers are on from the first deploy.\n\nNot sure about your app? Free launch check: link in bio",
+  "caption": "Security headers are small instructions your app sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks. 🛡️\n\nThey're easy to miss, because an app looks and works the same without them.\n\nOn 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers. The check reads code only, so headers set in a hosting dashboard wouldn't show up.\n\nWhere does Launchpad fit in? HTTPS is on from the first deploy. Security headers are a step you add yourself, and our fix page explains how.\n\nBuilding with Lovable, Bolt, v0, Cursor or Claude Code? Put headers on your list before you share the link.\n\nFree launch check: link in bio",
   "hashtags": [
     "#securityheaders",
     "#websecurity",
@@ -15,6 +15,7 @@
     "#clickjacking",
     "#https",
     "#webdevelopment",
+    "#aibuiltapps",
     "#vibecoding",
     "#aicoding",
     "#buildinpublic",
@@ -29,23 +30,24 @@
     "study.headers",
     "study.method",
     "study.caveat",
-    "deploy.https"
+    "deploy.https",
+    "check.free"
   ],
   "slides": [
     {
       "t": "tip",
       "eyebrow": "Explained in one sentence",
       "num": "",
-      "title": "What are [[security headers?]]",
+      "title": "What do [[security headers]] do?",
       "body": "They tell the browser to block clickjacking, mixed content and some script attacks."
     }
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-22T16:49:52.256228+05:30",
+  "made_at": "2026-12-22T16:53:54.253387+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-22T16:50:25.515067+05:30",
+    "at": "2026-12-22T16:53:59.396272+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],
