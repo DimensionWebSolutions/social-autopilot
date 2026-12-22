@@ -1,0 +1,102 @@
+# The relay: Social Autopilot's own scheduler.
+#
+# GitHub's built-in schedule can run late or not at all, so the relay keeps
+# itself going instead. Each run:
+#   1. queues the next relay run first (so the chain survives even if this run fails),
+#   2. waits up to 30 minutes, re-reading the repository every 5 minutes,
+#   3. starts whichever Social Autopilot step is due: publish at each post's
+#      time, make-week after Sunday 6 PM IST, learn after Monday 9:30 AM IST,
+#      and a health check once a day.
+# It costs nothing on a public repository and never posts by itself.
+#
+# Start it (or restart it): Actions > Autopilot relay > Run workflow.
+# Stop posting: open an issue whose title starts with "stop" (owner only).
+# Stop the relay itself: Actions > Autopilot relay > ... > Disable workflow.
+
+name: Autopilot relay
+run-name: Autopilot relay
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"   # backup restart, in case the chain ever breaks
+
+permissions:
+  contents: read
+  actions: write
+  issues: write
+
+concurrency:
+  group: relay
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Queue the next relay run
+        id: queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3; do
+            if gh workflow run relay.yml -R "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME}"; then echo "queued=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep $((i * 15))
+          done
+          echo "queued=no" >> "$GITHUB_OUTPUT"
+          echo "::warning::Couldn't queue the next relay run; carrying on with this one"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -q PyYAML
+
+      - name: Check the kill switch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --author "${{ github.repository_owner }}" --limit 100 \
+                --json title,labels --jq '[.[] | select((.title | ascii_downcase | startswith("stop")) or any(.labels[]; .name == "stop"))] | length' || echo 0)
+          if [ "${N:-0}" -gt 0 ]; then echo "AUTOPILOT_STOP=yes" >> "$GITHUB_ENV"; echo "::warning::STOP switch is on; publishing is paused."; fi
+
+      - name: Wait for the next due step
+        id: tick
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m autopilot.relay tick --max-wait 1800
+
+      - name: Start the due step
+        if: steps.tick.outputs.step != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STEP: ${{ steps.tick.outputs.step }}
+        run: |
+          for i in 1 2 3; do
+            gh workflow run autopilot.yml -R "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME}" -f action="$STEP" && echo "Started: $STEP" && exit 0
+            sleep $((i * 15))
+          done
+          echo "::error::Couldn't start the $STEP step"; exit 1
+
+      - name: Make sure the chain continues
+        if: always() && steps.queue.outputs.queued != 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run relay.yml -R "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME}" && exit 0
+          echo "::error::The next relay run couldn't be queued; GitHub's backup schedule will try to restart it"; exit 1
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create autopilot-alert -R "$GITHUB_REPOSITORY" --color B60205 --description "Something in the autopilot failed" --force >/dev/null 2>&1 || true
+          BODY="The relay scheduler hit a problem at $(TZ=Asia/Kolkata date '+%a %d %b %H:%M IST'). Run log: $RUN_URL"
+          NUM=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label autopilot-alert --limit 1 --json number --jq '.[0].number // empty' || true)
+          if [ -n "$NUM" ]; then gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body "$BODY"
+          else gh issue create -R "$GITHUB_REPOSITORY" --title "Autopilot needs attention" --label autopilot-alert --body "$BODY"; fi

@@ -92,3 +92,102 @@ class AutopilotTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReliabilityTest(unittest.TestCase):
+    """Relay timing, retries, recovery and the kill switch (all offline)."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.s = config.load(data_dir=self.tmp)
+        self.week = "2026-12-27"
+        planner.run(self.s, self.week, log=lambda *_: None)
+        creator.run(self.s, self.week, log=lambda *_: None)
+        reviewer.run(self.s, self.week, log=lambda *_: None)
+        self.store = Store(self.s)
+        for d in self.store.post_dirs(self.week):
+            p = self.store.load_post(d)
+            if p["status"] == "ready":
+                p["status"] = "approved"
+                self.store.save_post(d, p)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+        os.environ.pop("AUTOPILOT_STOP", None)
+
+    def first_when(self):
+        return min(self.store.load_post(d)["when"] for d in self.store.post_dirs(self.week))
+
+    def test_relay_publish_due_at_first_slot(self):
+        from autopilot import relay
+        self.s.now_override = "2026-12-22T18:00:00"
+        relay.mark(self.s, "last_learn_at")
+        relay.mark(self.s, "last_health_at")
+        step, ev = relay.due_now(self.s)
+        self.assertIsNone(step)
+        self.assertEqual(ev["publish"].isoformat(), self.first_when())
+        self.s.now_override = self.first_when()[:19]
+        step, _ = relay.due_now(self.s)
+        self.assertEqual(step, "publish")
+
+    def test_relay_make_week_only_when_missing(self):
+        from autopilot import relay
+        self.s.now_override = "2026-12-20T18:30:00"   # Sunday evening; week of Dec 27 exists
+        relay.mark(self.s, "last_learn_at"); relay.mark(self.s, "last_health_at")
+        ev = relay.events(self.s)
+        self.assertEqual(ev["make-week"].date().isoformat(), "2026-12-27")
+        self.s.now_override = "2026-12-27T18:30:00"   # week of Jan 3 doesn't exist
+        step, ev = relay.due_now(self.s)
+        self.assertLessEqual(ev["make-week"].isoformat(), "2026-12-27T18:30:00+05:30")
+
+    def test_stop_switch_blocks_publish_and_relay(self):
+        from autopilot import relay
+        os.environ["AUTOPILOT_STOP"] = "yes"
+        self.s.now_override = self.first_when()[:19]
+        self.assertNotIn("publish", relay.events(self.s))
+        self.assertEqual(publisher.run(self.s, log=lambda *_: None), [])
+
+    def test_failed_post_retries_then_fails(self):
+        from autopilot.platforms.instagram import InstagramError
+        self.s.now_override = self.first_when()[:19]
+        self.s.live_flag = True
+        self.s.raw["live_posting"] = True
+        os.environ.update(AUTOPILOT_LIVE="yes", IG_USER_ID="1", IG_ACCESS_TOKEN="EAtest")
+        orig = Instagram.publish
+        Instagram.publish = lambda *a, **k: (_ for _ in ()).throw(InstagramError("boom"))
+        try:
+            probs = []
+            publisher.run(self.s, log=lambda *_: None, problems=probs)
+            first = [p for _, p in self.store.all_posts() if p["when"] == self.first_when()][0]
+            self.assertEqual(first["status"], "approved")
+            self.assertIn("retry_after", first)
+            for _ in range(2):
+                self.s.now_override = first["retry_after"][:19] if "retry_after" in first else self.s.now_override
+                publisher.run(self.s, log=lambda *_: None, problems=probs)
+                first = [p for _, p in self.store.all_posts() if p["when"] == self.first_when()][0]
+            self.assertEqual(first["status"], "failed")
+            self.assertTrue(any("FAILED" in p for p in probs))
+        finally:
+            Instagram.publish = orig
+            for k in ("AUTOPILOT_LIVE", "IG_USER_ID", "IG_ACCESS_TOKEN"):
+                os.environ.pop(k, None)
+
+    def test_interrupted_post_is_found_not_reposted(self):
+        self.s.now_override = self.first_when()[:19]
+        self.s.live_flag = True
+        self.s.raw["live_posting"] = True
+        os.environ.update(AUTOPILOT_LIVE="yes", IG_USER_ID="1", IG_ACCESS_TOKEN="EAtest")
+        d = [d for d in self.store.post_dirs(self.week) if self.store.load_post(d)["when"] == self.first_when()][0]
+        p = self.store.load_post(d); p["status"] = "publishing"; self.store.save_post(d, p)
+        calls = []
+        orig_find, orig_pub = Instagram.find_by_caption, Instagram.publish
+        Instagram.find_by_caption = lambda self_, cap, limit=10: {"id": "999", "permalink": "https://instagram.com/p/x"}
+        Instagram.publish = lambda *a, **k: calls.append(1)
+        try:
+            publisher.run(self.s, log=lambda *_: None, only=p["id"])
+            self.assertEqual(self.store.load_post(d)["status"], "posted")
+            self.assertEqual(calls, [])
+        finally:
+            Instagram.find_by_caption, Instagram.publish = orig_find, orig_pub
+            for k in ("AUTOPILOT_LIVE", "IG_USER_ID", "IG_ACCESS_TOKEN"):
+                os.environ.pop(k, None)

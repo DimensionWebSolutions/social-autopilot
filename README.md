@@ -142,6 +142,35 @@ everything at once, set `AUTOPILOT_LIVE` back to `no`.
 
 ---
 
+## Reliability (added 22 Dec 2026)
+
+- **The relay** (`.github/workflows/relay.yml`) is the scheduler. Each run queues
+  the next one first, then waits up to 30 minutes and starts whatever is due:
+  publishing at each post's exact time, making next week after Sunday 6 PM IST,
+  reading results after Monday 9:30 AM IST, and a daily health check. GitHub's
+  own schedule stays on only as a backup, because it can run late or not at all.
+  Restart the relay any time: Actions > Autopilot relay > Run workflow.
+- **No double posts.** Runs never overlap, each run starts from the latest saved
+  state, and a post is marked "publishing" before it goes out. If a run dies
+  mid-post, the next run checks Instagram for it before trying again.
+- **Retries.** Temporary Meta errors are retried within the run. A post that
+  still fails is tried again 10 minutes later, up to 3 times. A post more than
+  6 hours late is skipped and reported, not posted late.
+- **Alerts.** Any failure opens (or adds to) an issue called "Autopilot needs
+  attention", and GitHub emails it to you.
+- **Daily health check** (`python -m autopilot --live health`): the Instagram key
+  works, when it and its data access expire (alert 10 days before), every image
+  for the next 48 hours is online, nothing due soon is still waiting for your
+  approval, and the relay ran recently.
+- **Kill switch.** From the GitHub app on your phone, open an issue in this
+  repository whose title starts with "stop" (or add the label `stop`). Nothing
+  posts until you close it. Only issues opened by the repository owner count.
+  For a full stop, set the `AUTOPILOT_LIVE` secret to `no`.
+- **make-week runs once per week.** If next week already exists it isn't made
+  again; use `redo-posts` to change posts.
+
+---
+
 ## Changing things
 
 - **Facts**: `brand/facts.yaml`. Every number in a post must be here. When the
@@ -163,6 +192,7 @@ everything at once, set `AUTOPILOT_LIVE` back to `no`.
 | Instagram publishing, insights and token refresh | Written from Meta's documentation; not yet run against a real account |
 | GitHub Actions workflow and Pages | Written, not yet run (needs your repository) |
 | Research agent | Runs, but launchpad.axonscape.com is blocked from where this was built, so it has only been tested failing safely |
+| Relay scheduler, retries, alerts, health check, kill switch | Tested offline (12 automated tests); relay started on GitHub 22 Dec |
 | Trend tracking, comment replies, Stories, other platforms | Not built yet |
 
 ## Files

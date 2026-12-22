@@ -53,22 +53,42 @@ class Instagram(Platform):
     def url(self, path):
         return f"{self.host}/{self.version}/{path.lstrip('/')}"
 
-    def _call(self, method, path, params, calls, dry_run):
+    # Meta error codes that mean "try again shortly" (throttling, temporary outage).
+    TRANSIENT_CODES = {1, 2, 4, 17, 32, 341, 613, 9007}
+    RETRY_WAITS = (5, 20, 60)
+
+    def _call(self, method, path, params, calls, dry_run, retry=True):
+        """One API call. Temporary failures (network errors, Meta outages, rate
+        limits) are retried up to 3 times with growing waits when retry=True.
+        media_publish passes retry=False, because repeating it blindly could post
+        twice; publish() checks the container instead."""
         shown = {k: v for k, v in params.items() if k != "access_token"}
         calls.append({"method": method, "url": self.url(path), "params": shown})
         if dry_run:
             return {"id": f"DRYRUN-{len(calls)}", "status_code": "FINISHED"}
         params = dict(params, access_token=self.token)
-        r = requests.request(method, self.url(path), data=params if method == "POST" else None,
-                             params=params if method == "GET" else None, timeout=60)
-        try:
-            body = r.json()
-        except ValueError:
-            body = {"raw": r.text[:500]}
-        if r.status_code >= 400 or "error" in body:
-            err = body.get("error", body)
-            raise InstagramError(f"{method} {path} failed ({r.status_code}): {err.get('message', err)}")
-        return body
+        waits = list(self.RETRY_WAITS) if retry else []
+        while True:
+            try:
+                r = requests.request(method, self.url(path), data=params if method == "POST" else None,
+                                     params=params if method == "GET" else None, timeout=60)
+            except requests.RequestException as e:
+                if waits:
+                    time.sleep(waits.pop(0))
+                    continue
+                raise InstagramError(f"{method} {path} failed (network): {type(e).__name__}")
+            try:
+                body = r.json()
+            except ValueError:
+                body = {"raw": r.text[:500]}
+            if r.status_code >= 400 or "error" in body:
+                err = body.get("error", body) if isinstance(body, dict) else {}
+                transient = r.status_code >= 500 or err.get("is_transient") or err.get("code") in self.TRANSIENT_CODES
+                if transient and waits:
+                    time.sleep(waits.pop(0))
+                    continue
+                raise InstagramError(f"{method} {path} failed ({r.status_code}): {err.get('message', err)}")
+            return body
 
     def _wait(self, container_id, calls, dry_run):
         for _ in range(self.poll_limit):
@@ -119,8 +139,22 @@ class Instagram(Platform):
             c = self._call("POST", f"{uid}/media", {"image_url": media_urls[0], "caption": caption}, calls, dry_run)
             self._wait(c["id"], calls, dry_run)
             creation = c["id"]
-        pub = self._call("POST", f"{uid}/media_publish", {"creation_id": creation}, calls, dry_run)
-        media_id = pub["id"]
+        try:
+            pub = self._call("POST", f"{uid}/media_publish", {"creation_id": creation}, calls, dry_run, retry=False)
+            media_id = pub["id"]
+        except InstagramError:
+            # The publish call may have worked even though the answer was lost.
+            # If the container says PUBLISHED, find the new post instead of posting again.
+            time.sleep(10)
+            st = self._call("GET", creation, {"fields": "status_code"}, calls, dry_run)
+            if st.get("status_code") != "PUBLISHED":
+                pub = self._call("POST", f"{uid}/media_publish", {"creation_id": creation}, calls, dry_run, retry=False)
+                media_id = pub["id"]
+            else:
+                found = self.find_by_caption(caption)
+                if not found:
+                    raise InstagramError("Publish answer lost; container shows PUBLISHED but the post wasn't found yet")
+                media_id = found["id"]
         permalink = None
         if not dry_run:
             info = self._call("GET", media_id, {"fields": "permalink,timestamp"}, calls, dry_run)
@@ -158,3 +192,28 @@ class Instagram(Platform):
                          params={"grant_type": "ig_refresh_token", "access_token": self.token}, timeout=60)
         r.raise_for_status()
         return r.json()
+
+    def recent_media(self, limit=10):
+        body = self._call("GET", f"{self.user_id}/media",
+                          {"fields": "id,caption,permalink,timestamp", "limit": str(limit)}, [], False)
+        return body.get("data", [])
+
+    def find_by_caption(self, caption, limit=10):
+        """Finds a recent post on the account whose caption starts like this one.
+        Used to tell whether a post already went out before posting it again."""
+        head = (caption or "").strip()[:80]
+        for m in self.recent_media(limit):
+            if head and (m.get("caption") or "").strip().startswith(head):
+                return m
+        return None
+
+    def token_info(self):
+        """Expiry of a Facebook-style token, from Meta's debug_token endpoint.
+        Returns {"valid": bool, "expires_at": epoch or 0 (never), "data_access_expires_at": epoch}
+        or None for Instagram-style tokens, which have no such endpoint."""
+        if self.host != FB_HOST:
+            return None
+        body = self._call("GET", "debug_token", {"input_token": self.token}, [], False)
+        d = body.get("data", {})
+        return {"valid": bool(d.get("is_valid")), "expires_at": int(d.get("expires_at") or 0),
+                "data_access_expires_at": int(d.get("data_access_expires_at") or 0)}

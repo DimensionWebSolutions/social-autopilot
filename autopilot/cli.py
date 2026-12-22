@@ -8,21 +8,33 @@ posting is fully switched on (see config.yaml).
   python -m autopilot status             where everything stands
   python -m autopilot demo               full end-to-end dry run with simulated results
   python -m autopilot check-setup        list what's missing before live posting
+  python -m autopilot health             daily check: token, expiry, media links, approvals, relay
 """
 import argparse
+import os
 import shutil
 import sys
 from datetime import date, timedelta
 
 from . import config
 from .agents import analyst, creator, planner, publisher, research, reviewer
-from .platforms.instagram import Instagram
+from . import relay
+from .platforms.instagram import Instagram, InstagramError
 from .render.sheet import contact_sheet, summary_md
 from .store import Store, now, read_json, write_json
 
 
 def log(msg):
     print(msg, flush=True)
+
+
+def write_alert(title, problems):
+    """Saves problems where the workflow's alert step picks them up (a GitHub issue)."""
+    path = os.environ.get("ALERT_FILE")
+    if not path or not problems:
+        return
+    with open(path, "a") as f:
+        f.write(f"**{title}**\n\n" + "\n".join(f"- {p}" for p in problems) + "\n\n")
 
 
 def finish_week(settings, week, research_out=None):
@@ -40,6 +52,9 @@ def finish_week(settings, week, research_out=None):
 
 def cmd_week(settings, args):
     week = args.week or planner.next_week_start(settings).isoformat()
+    if getattr(args, "if_missing", False) and Store(settings).post_dirs(week):
+        log(f"The week of {week} already exists; not making it again. Use redo-posts to change posts.")
+        return week
     log(f"== Week of {week} ==")
     res = None
     if not args.skip_research:
@@ -75,7 +90,11 @@ def cmd_publish(settings, args):
     locks = settings.live_lock_report()
     log("Live locks: " + ", ".join(f"{k}: {'open' if v else 'closed'}" for k, v in locks.items()))
     log("Mode: LIVE" if settings.is_live else "Mode: dry run (nothing is sent to Instagram)")
-    publisher.run(settings, simulate=args.simulate, log=log)
+    problems = []
+    publisher.run(settings, simulate=args.simulate, log=log, problems=problems)
+    if problems:
+        write_alert("Publishing problems", problems)
+        sys.exit(1)
 
 
 def cmd_publish_now(settings, args):
@@ -89,6 +108,93 @@ def cmd_publish_now(settings, args):
 
 def cmd_learn(settings, args):
     analyst.run(settings, simulate=args.simulate, log=log)
+    if not args.simulate:
+        relay.mark(settings, "last_learn_at")
+
+
+def cmd_health(settings, args):
+    """Daily health check. Anything listed under problems opens an alert issue."""
+    import requests
+    from datetime import datetime, timedelta, timezone
+    from .agents.publisher import media_urls, stopped
+    problems, notes = [], []
+    t_now = now(settings)
+    if stopped():
+        notes.append("STOP switch is on: nothing will post until the 'stop' issue is closed")
+    locks = settings.live_lock_report()
+    closed = [k for k, v in locks.items() if not v]
+    if closed:
+        problems.append("Live posting is off (closed: " + ", ".join(closed) + ")")
+    ig = Instagram(settings)
+    setup = ig.check_ready()
+    problems += setup
+    if not setup:
+        try:
+            me = ig.whoami()
+            notes.append(f"Instagram key works for @{me.get('username')} ({me.get('media_count')} posts)")
+        except InstagramError as e:
+            problems.append(f"Instagram key doesn't work: {e}")
+        try:
+            info = ig.token_info()
+            if info is None:
+                notes.append("Key expiry: not readable for this kind of key")
+            else:
+                if not info["valid"]:
+                    problems.append("Meta says the Instagram key is no longer valid")
+                for key, label in (("expires_at", "Key"), ("data_access_expires_at", "Data access")):
+                    ts = info[key]
+                    if not ts:
+                        if key == "expires_at":
+                            notes.append("Key never expires")
+                        continue
+                    when = datetime.fromtimestamp(ts, timezone.utc).astimezone(settings.tz)
+                    days = (when - t_now).days
+                    line = f"{label} expires {when:%a %d %b %Y %H:%M} ({days} days)"
+                    (problems if days < 10 else notes).append(line + (": renew it soon" if days < 10 else ""))
+        except InstagramError as e:
+            notes.append(f"Key expiry couldn't be read: {e}")
+        try:
+            lim = ig.publishing_limit().get("data", [{}])
+            if lim:
+                notes.append(f"Posts published through the API in the last 24 h: {lim[0].get('quota_usage', '?')} of 100")
+        except InstagramError:
+            pass
+    store = Store(settings)
+    soon = t_now + timedelta(hours=48)
+    checked = 0
+    for _, p in store.all_posts():
+        when = datetime.fromisoformat(p["when"])
+        if p.get("status") == "approved" and t_now - timedelta(hours=6) <= when <= soon:
+            for u in media_urls(settings, p):
+                try:
+                    code = requests.head(u, timeout=30, allow_redirects=True).status_code
+                except requests.RequestException as e:
+                    code = type(e).__name__
+                checked += 1
+                if code != 200:
+                    problems.append(f"Image or video for {p['id']} isn't online ({code}): {u}")
+        if p.get("status") == "ready" and t_now <= when <= t_now + timedelta(hours=36):
+            problems.append(f"{p['id']} is due {when:%a %d %b %H:%M} but the week of {p['week']} isn't approved yet")
+    notes.append(f"Media links checked for the next 48 hours: {checked}")
+    upcoming = sorted(datetime.fromisoformat(p["when"]) for _, p in store.all_posts()
+                      if p.get("status") == "approved" and datetime.fromisoformat(p["when"]) >= t_now)
+    notes.append(f"Next post: {upcoming[0]:%a %d %b %H:%M}" if upcoming else "No approved posts waiting")
+    last_relay = os.environ.get("RELAY_LAST_RUN_AT")
+    if last_relay:
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(last_relay.replace("Z", "+00:00"))
+        if age > timedelta(minutes=90):
+            problems.append(f"The relay scheduler last ran {int(age.total_seconds() // 60)} minutes ago; restarting it")
+        else:
+            notes.append(f"Relay scheduler last started {int(age.total_seconds() // 60)} minutes ago")
+    relay.mark(settings, "last_health_at")
+    log("Health check " + t_now.strftime("%a %d %b %Y %H:%M %Z"))
+    for n in notes:
+        log("  ok: " + n)
+    for p in problems:
+        log("  PROBLEM: " + p)
+    if problems:
+        write_alert("Daily health check found problems", problems)
+        sys.exit(1)
 
 
 def cmd_status(settings, args):
@@ -219,11 +325,13 @@ def main(argv=None):
     ap.add_argument("--live", action="store_true", help="allow live posting (also needs config + AUTOPILOT_LIVE=yes)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     w = sub.add_parser("week"); w.add_argument("--week"); w.add_argument("--skip-research", action="store_true")
+    w.add_argument("--if-missing", action="store_true", help="skip if the week already exists (used by the schedulers)")
     a = sub.add_parser("approve"); a.add_argument("--week", required=True); a.add_argument("--by", default="owner")
     p = sub.add_parser("publish"); p.add_argument("--simulate", action="store_true", help=argparse.SUPPRESS)
     l = sub.add_parser("learn"); l.add_argument("--simulate", action="store_true", help=argparse.SUPPRESS)
     sub.add_parser("status")
     sub.add_parser("check-setup")
+    sub.add_parser("health")
     d = sub.add_parser("demo"); d.add_argument("--skip-research", action="store_true")
     sub.add_parser("research")
     sub.add_parser("refresh-token")
@@ -237,7 +345,7 @@ def main(argv=None):
     settings = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live)
     {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
      "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
-     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "publish-now": cmd_publish_now, "rerender": cmd_rerender, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
+     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
 
 
 if __name__ == "__main__":

@@ -1,16 +1,25 @@
-# Social Autopilot scheduler (free on GitHub Actions).
+# Social Autopilot steps (free on GitHub Actions).
+#
+# The relay (relay.yml) starts these at the right times. GitHub's own schedule
+# below is only a backup, because it can run late or not at all.
 #
 #  Sunday 6:00 PM IST     research + plan + make + review next week, then open
 #                         an issue with the contact sheet for your approval
-#  every 30 minutes       publish anything approved and due
+#  each post's time       publish anything approved and due
 #  Monday 9:30 AM IST     read results, update what the planner favours,
 #                         and extend the Instagram token
+#  once a day             health check (key, expiry, media links, approvals, relay)
 #  Actions tab > Run      do any step by hand (approve a week, publish, demo)
+#
+# Kill switch: open an issue whose title starts with "stop" (or label it "stop")
+# from the repository owner's account. Nothing posts until it's closed.
+# Any failure opens or updates an issue called "Autopilot needs attention".
 #
 # Nothing is posted for real until all three live locks are open:
 #   config.yaml live_posting: true, secret AUTOPILOT_LIVE = yes, and --live (passed below).
 
 name: Social Autopilot
+run-name: "Autopilot: ${{ inputs.action || 'scheduled' }}"
 
 on:
   schedule:
@@ -22,7 +31,7 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, check-setup, verify-instagram, demo]
+        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
@@ -37,6 +46,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
   pages: write
   id-token: write
 
@@ -50,6 +60,7 @@ env:
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   AUTOPILOT_LIVE: ${{ secrets.AUTOPILOT_LIVE }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+  ALERT_FILE: ${{ github.workspace }}/../alert.md
 
 jobs:
   run:
@@ -58,6 +69,16 @@ jobs:
       deploy: ${{ steps.pick.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
+      - name: Use the latest saved state
+        # A queued run must see what the run before it posted, or it could post again.
+        run: git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard FETCH_HEAD
+      - name: Check the kill switch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --author "${{ github.repository_owner }}" --limit 100 \
+                --json title,labels --jq '[.[] | select((.title | ascii_downcase | startswith("stop")) or any(.labels[]; .name == "stop"))] | length' || echo 0)
+          if [ "${N:-0}" -gt 0 ]; then echo "AUTOPILOT_STOP=yes" >> "$GITHUB_ENV"; echo "::warning::STOP switch is on ($N open stop issue). Nothing will post."; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -81,7 +102,7 @@ jobs:
 
       - name: Make next week
         if: steps.pick.outputs.action == 'make-week'
-        run: python -m autopilot week | tee run.log
+        run: python -m autopilot week --if-missing | tee run.log
 
       - name: Rewrite chosen posts
         if: steps.pick.outputs.action == 'redo-posts'
@@ -129,6 +150,14 @@ jobs:
           fi
           rm -f "$RUNNER_TEMP/ig_token"
 
+      - name: Health check
+        if: steps.pick.outputs.action == 'health'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export RELAY_LAST_RUN_AT=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/relay.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // empty' || true)
+          python -m autopilot --live health
+
       - name: Check setup
         if: steps.pick.outputs.action == 'check-setup'
         run: python -m autopilot --live check-setup
@@ -142,12 +171,49 @@ jobs:
         run: python -m autopilot demo --skip-research
 
       - name: Save state
+        if: always()
         run: |
           git config user.name "social-autopilot"
           git config user.email "social-autopilot@users.noreply.github.com"
           git add data demo brand 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "autopilot: ${{ steps.pick.outputs.action }}"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -q -m "autopilot: ${{ steps.pick.outputs.action }}"
+          for i in 1 2 3 4 5; do
+            git push -q && exit 0
+            sleep $((i * 5)); git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+          done
+          echo "::error::Couldn't save state after 5 tries"; exit 1
+
+      - name: Keep the relay running
+        # Backup: if GitHub's own schedule started this run, make sure the relay is alive.
+        if: always() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/relay.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // empty' || true)
+          AGE=$(( $(date +%s) - $(date -d "${LAST:-1970-01-01T00:00:00Z}" +%s) ))
+          if [ "$AGE" -gt 5400 ]; then echo "Relay quiet for $((AGE/60)) min; restarting it."; gh workflow run relay.yml -R "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME}"; fi
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STEP: ${{ steps.pick.outputs.action }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create autopilot-alert -R "$GITHUB_REPOSITORY" --color B60205 --description "Something in the autopilot failed" --force >/dev/null 2>&1 || true
+          {
+            echo "The **${STEP:-unknown}** step failed at $(TZ=Asia/Kolkata date '+%a %d %b %H:%M IST')."
+            echo
+            [ -f "$ALERT_FILE" ] && cat "$ALERT_FILE"
+            echo "Run log: $RUN_URL"
+          } > "$RUNNER_TEMP/alert-body.md"
+          NUM=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label autopilot-alert --limit 1 --json number --jq '.[0].number // empty' || true)
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/alert-body.md"
+          else
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Autopilot needs attention" --label autopilot-alert --body-file "$RUNNER_TEMP/alert-body.md"
+          fi
 
       - name: Ask for approval
         if: steps.pick.outputs.action == 'make-week'
@@ -155,6 +221,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           WEEK=$(ls -1 data/weeks | sort | tail -1)
+          if gh issue list -R "$GITHUB_REPOSITORY" --state all --search "Approve posts for the week of ${WEEK} in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Approval issue for ${WEEK} already exists."; exit 0
+          fi
           BASE=$(python -c "import yaml;print(yaml.safe_load(open('config.yaml'))['platforms']['instagram']['media_base_url'])")
           {
             echo "Next week's posts are ready to review."
