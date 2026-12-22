@@ -44,6 +44,10 @@ platforms:
     # With GitHub Pages this is https://<your-github-name>.github.io/<repo-name>/
     media_base_url: "https://dimensionwebsolutions.github.io/social-autopilot/"
     max_hashtags: 18
+    # Date the IG_ACCESS_TOKEN secret was last replaced. Meta doesn't show this key's
+    # expiry to the autopilot, so the health check warns 10 days before day 60.
+    # Update this when you put in a new key (a permanent system-user key never expires).
+    token_added: 2026-12-22
 
 schedule:
   # Two posts a day, matching week 1. 8:30 PM IST = 10:00 AM US Eastern.

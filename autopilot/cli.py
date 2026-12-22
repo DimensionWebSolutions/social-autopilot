@@ -151,8 +151,20 @@ def cmd_health(settings, args):
                     days = (when - t_now).days
                     line = f"{label} expires {when:%a %d %b %Y %H:%M} ({days} days)"
                     (problems if days < 10 else notes).append(line + (": renew it soon" if days < 10 else ""))
-        except InstagramError as e:
-            notes.append(f"Key expiry couldn't be read: {e}")
+        except InstagramError:
+            info = None
+        if info is None:
+            # Meta only shows this key's expiry to the app's owner, so fall back to the
+            # date the key was added (config.yaml) and assume Meta's usual 60 days.
+            added = settings.get("platforms.instagram.token_added")
+            if added:
+                from datetime import date
+                exp = date.fromisoformat(str(added)) + timedelta(days=60)
+                days = (exp - t_now.date()).days
+                line = f"Key added {added}; if it's a 60-day key it expires about {exp:%a %d %b %Y} ({days} days)"
+                (problems if days < 10 else notes).append(line + (": replace it soon" if days < 10 else ""))
+            else:
+                notes.append("Key expiry unknown: set platforms.instagram.token_added in config.yaml")
         try:
             lim = ig.publishing_limit().get("data", [{}])
             if lim:
