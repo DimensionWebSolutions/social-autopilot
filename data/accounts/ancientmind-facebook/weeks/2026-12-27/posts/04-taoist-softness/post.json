@@ -7,7 +7,7 @@
   "pillar": "quote",
   "topic": "taoist-softness",
   "title": "The case for not forcing it",
-  "caption": "This week is full of talk about pushing harder. Here is a quieter voice. 🌿\n\nIn these lines from the Tao Teh King, Lao Tzu is speaking about government. The ruler who seems to do too little may serve people well. The one who meddles with everything tends to spoil it.\n\nIt reads well at a smaller scale, too. The plan we keep adjusting. The conversation we keep steering. The sleep we try to force.\n\nNot forcing it doesn't have to mean giving up. It can mean doing your part, then leaving a little room.\n\nThat's the spirit of what we make: ancient wisdom for modern nights, with practices you can do in 8 minutes a day.\n\nWhere could you ease your grip by just one notch this week?\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "caption": "This week is full of talk about pushing harder. Here is a quieter voice.\n\n\"With no desire, at rest and still, All things go right as of their will.\"\n\nThat's Lao Tzu, in James Legge's translation of the Tao Teh King. 🌿\n\nWe don't read it as a reason to give up or stop caring. We read it as a reminder that some things don't need our grip. A conversation can find its own pace. An answer can arrive after a night's rest.\n\nYou can still do the work in front of you. You can just hold it a little more loosely.\n\nIf you'd like some company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.\n\nWhere could you ease your grip by one notch this week?\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
   "hashtags": [
     "#taoism",
     "#laotzu",
@@ -17,22 +17,23 @@
   ],
   "fact_ids": [
     "store.tagline",
-    "product.starter"
+    "product.starter",
+    "store.where"
   ],
   "slides": [
     {
       "t": "quote",
-      "quote": "The government that seems the most unwise, Oft goodness to the people best supplies; That which is meddling, touching everything, Will work but ill, and disappointment bring.",
+      "quote": "With no desire, at rest and still, All things go right as of their will.",
       "author": "Lao Tzu",
       "cite": "The Tao Teh King, or the Tao and its Characteristics, tr. James Legge"
     }
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-22T23:11:04.066100+05:30",
+  "made_at": "2026-12-22T23:15:11.022438+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-22T23:11:34.222223+05:30",
+    "at": "2026-12-22T23:15:23.730250+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],

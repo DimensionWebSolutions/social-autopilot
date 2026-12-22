@@ -39,22 +39,22 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 ### 02 · Mon 28 Dec, 21:00 · single · quote
 
 **What is yours to carry tonight?**  
-Status: ready · written by: ai · facts: store.tagline, product.starter
+Status: ready · written by: ai · facts: store.tagline, product.starter, store.where
 
 ```
-It's 9pm. The dishes are done, and you're replaying a conversation from this afternoon. What you said. What they might have meant by that pause.
+It's 9pm. The dishes are done, and you're replaying that conversation again. The thing they said. The thing you wish you'd said back.
 
-Epictetus offers a picture for nights like this: an actor in a play. We don't choose the drama, or how long it runs. Our part is to play the role we're given, as well as we can.
+Epictetus noticed that much of the sting lives in the opinion we form about a moment. That doesn't mean the hurt isn't real, or that what they said was fine. It just means there's a part of this we can work with.
 
-So the kind word you could offer tomorrow is yours. What they thought of you on the drive home isn't.
+Their words, their tone, their mood: not yours to carry. How you hold it now: that part is yours.
 
-Maybe tonight, name one thing that was never yours to carry. Write it down, and let the page hold it for a while. 🌙
+So tonight, try setting down one thing that isn't yours. Write it on a scrap of paper, if that helps, and leave it there until morning. 🌙
 
-That's the spirit of what we make: Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.
+Ancient wisdom for modern nights, in practices you can do in 8 minutes a day.
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
-#stoicism #epictetus #journaling #ancientwisdom #innerlife
+#stoicism #epictetus #lettinggo #ancientwisdom #innerlife
 ```
 
 ### 03 · Tue 29 Dec, 21:00 · single · reflection
@@ -83,20 +83,22 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 ### 04 · Wed 30 Dec, 21:00 · single · quote
 
 **The case for not forcing it**  
-Status: ready · written by: ai · facts: store.tagline, product.starter
+Status: ready · written by: ai · facts: store.tagline, product.starter, store.where
 
 ```
-This week is full of talk about pushing harder. Here is a quieter voice. 🌿
+This week is full of talk about pushing harder. Here is a quieter voice.
 
-In these lines from the Tao Teh King, Lao Tzu is speaking about government. The ruler who seems to do too little may serve people well. The one who meddles with everything tends to spoil it.
+"With no desire, at rest and still, All things go right as of their will."
 
-It reads well at a smaller scale, too. The plan we keep adjusting. The conversation we keep steering. The sleep we try to force.
+That's Lao Tzu, in James Legge's translation of the Tao Teh King. 🌿
 
-Not forcing it doesn't have to mean giving up. It can mean doing your part, then leaving a little room.
+We don't read it as a reason to give up or stop caring. We read it as a reminder that some things don't need our grip. A conversation can find its own pace. An answer can arrive after a night's rest.
 
-That's the spirit of what we make: ancient wisdom for modern nights, with practices you can do in 8 minutes a day.
+You can still do the work in front of you. You can just hold it a little more loosely.
 
-Where could you ease your grip by just one notch this week?
+If you'd like some company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.
+
+Where could you ease your grip by one notch this week?
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
@@ -157,20 +159,18 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 ### 07 · Sat 02 Jan, 21:00 · single · quote
 
 **Day two: do the small thing anyway**  
-Status: ready · written by: ai · facts: store.tagline
+Status: ready · written by: ai · facts: store.tagline, product.starter
 
 ```
-The second day is quieter than the first. The newness has worn off a little, and the small task is still there, waiting.
+The second day is quieter than the first. The fresh-start feeling has softened, and what's left is the small thing itself.
 
-These lines come from the Bhagavad Gita, a sacred text that many Hindus read, recite and live by today. They finish a thought: just before them, Krishna speaks of the person who does the work that is theirs to do, without seeking gain from it. That person, he says, is both sanyasi (one who renounces) and yogi.
+In this passage from the Bhagavad Gita, Krishna speaks of two good paths: stepping back from action, and acting with devotion. Both are honoured. The better way, he says, is to keep working in that spirit.
 
-There is a lot in that verse, and we're only sitting with one part of it. Setting a hand to the task.
+The Gita is a sacred text, and people still live and pray with it today. We read it with that in mind. Its wider teaching is to act with care and loosen our hold on the result.
 
-So pick one small thing today. Wash the cup. Write the line. Answer the letter. Do it with care, and let the result be whatever it will be. 🌿
-
-If you'd like some company, we share Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.
+So choose one small task today. Wash the cup. Write the line. Send the kind reply. Give it your full attention, then let it go. How it turns out was never all yours to hold. 🌿
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
-#bhagavadgita #journaling #dailypractice #ancientwisdom #innerlife
+#bhagavadgita #innercalm #journaling #ancientwisdom #innerlife
 ```
