@@ -89,9 +89,11 @@ def passages(text, lo=50, hi=230):
                 continue
             for j in (1, 2):
                 chunk = " ".join(sents[i:i + j])
-                first = chunk.split(" ", 1)[0].strip("\"'").lower()
+                words = [w.strip("\"',;:").lower() for w in chunk.split()[:4]]
+                speaker = re.match(r"^[A-Z][a-z]+\.\s", chunk)       # "Krishna. ..." speaker labels
                 if (lo <= len(chunk) <= hi and chunk[0].isupper() and chunk[-1] in ".!"
-                        and first not in WEAK_STARTS and "--" not in chunk[:3]):
+                        and words and words[0] not in WEAK_STARTS and not speaker
+                        and not {"therefore", "then", "thus"} & set(words[:3]) and "--" not in chunk[:3]):
                     out.append(chunk)
     return list(dict.fromkeys(out))
 
@@ -103,7 +105,9 @@ def bank(settings, k=24, seed=0):
     rng = random.Random(seed)
     per = max(1, k // max(1, len(meta)))
     out = []
-    spans = {x["id"]: (x.get("start_at"), x.get("end_before")) for x in settings.get("brand.quote_sources", []) or []}
+    srcs = settings.get("brand.quote_sources", []) or []
+    spans = {x["id"]: (x.get("start_at"), x.get("end_before")) for x in srcs}
+    cites = {x["id"]: x.get("cite") for x in srcs}
     for sid, m in meta.items():
         p = d / f"{sid}.txt"
         if not p.exists():
@@ -115,8 +119,9 @@ def bank(settings, k=24, seed=0):
         if end and end in text:
             text = text[:text.index(end)]        # and the notes or index at the back
         ps = passages(text)
+        cite = cites.get(sid) or m["cite"]
         for q in rng.sample(ps, min(per, len(ps))):
-            out.append({"source": sid, "quote": q, "author": m["author"], "cite": m["cite"]})
+            out.append({"source": sid, "quote": q, "author": m["author"], "cite": cite})
     rng.shuffle(out)
     return out[:k]
 
