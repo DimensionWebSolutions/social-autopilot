@@ -7,7 +7,7 @@
   "pillar": "quote",
   "topic": "taoist-softness",
   "title": "The case for not forcing it",
-  "caption": "This week is full of talk about pushing harder. Here is a quieter voice.\n\n\"With no desire, at rest and still, All things go right as of their will.\"\n\nThat's Lao Tzu, in James Legge's translation of the Tao Teh King. 🌿\n\nWe don't read it as a reason to give up or stop caring. We read it as a reminder that some things don't need our grip. A conversation can find its own pace. An answer can arrive after a night's rest.\n\nYou can still do the work in front of you. You can just hold it a little more loosely.\n\nIf you'd like some company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.\n\nWhere could you ease your grip by one notch this week?\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "caption": "This week is full of talk about pushing harder. Here is a quieter voice.\n\n\"With no desire, at rest and still, All things go right as of their will.\"\n\nThat's Lao Tzu, in James Legge's translation of the Tao Te Ching.\n\nWe don't read it as a case for giving up. It's closer to noticing when the extra effort has stopped helping. The reply you keep rewriting. The sleep you keep chasing. The talk you keep rehearsing in your head.\n\nSome things need our hands. Others settle better when we stop gripping them so tightly.\n\nIf you'd like a little company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.\n\nWhere could you ease your grip by one notch this week? 🌿\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
   "hashtags": [
     "#taoism",
     "#laotzu",
@@ -17,23 +17,22 @@
   ],
   "fact_ids": [
     "store.tagline",
-    "product.starter",
-    "store.where"
+    "product.starter"
   ],
   "slides": [
     {
       "t": "quote",
       "quote": "With no desire, at rest and still, All things go right as of their will.",
       "author": "Lao Tzu",
-      "cite": "The Tao Teh King, or the Tao and its Characteristics, tr. James Legge"
+      "cite": "Tao Te Ching, tr. James Legge"
     }
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-22T23:15:11.022438+05:30",
+  "made_at": "2026-12-22T23:19:37.208499+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-22T23:15:23.730250+05:30",
+    "at": "2026-12-22T23:19:49.563449+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],

@@ -42,15 +42,15 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 Status: ready · written by: ai · facts: store.tagline, product.starter, store.where
 
 ```
-It's 9pm. The dishes are done, and you're replaying that conversation again. The thing they said. The thing you wish you'd said back.
+It's 9pm. The dishes are done, and you're replaying a conversation from this afternoon. What you said. What they meant. What you should have said instead.
 
-Epictetus noticed that much of the sting lives in the opinion we form about a moment. That doesn't mean the hurt isn't real, or that what they said was fine. It just means there's a part of this we can work with.
+Epictetus wrote that everything has two handles, and only one of them lets us bear it.
 
-Their words, their tone, their mood: not yours to carry. How you hold it now: that part is yours.
+Tonight, the heavy handle might be what they think of you now. That part was never yours to hold. The other handle is smaller: a kind word you could offer tomorrow, or simply how you speak to yourself before bed.
 
-So tonight, try setting down one thing that isn't yours. Write it on a scrap of paper, if that helps, and leave it there until morning. 🌙
+So pick one thing that isn't yours, and set it down. Just one. It can stay on the table while you rest. 🌙
 
-Ancient wisdom for modern nights, in practices you can do in 8 minutes a day.
+We make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day, for nights like this one.
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
@@ -83,22 +83,22 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 ### 04 · Wed 30 Dec, 21:00 · single · quote
 
 **The case for not forcing it**  
-Status: ready · written by: ai · facts: store.tagline, product.starter, store.where
+Status: ready · written by: ai · facts: store.tagline, product.starter
 
 ```
 This week is full of talk about pushing harder. Here is a quieter voice.
 
 "With no desire, at rest and still, All things go right as of their will."
 
-That's Lao Tzu, in James Legge's translation of the Tao Teh King. 🌿
+That's Lao Tzu, in James Legge's translation of the Tao Te Ching.
 
-We don't read it as a reason to give up or stop caring. We read it as a reminder that some things don't need our grip. A conversation can find its own pace. An answer can arrive after a night's rest.
+We don't read it as a case for giving up. It's closer to noticing when the extra effort has stopped helping. The reply you keep rewriting. The sleep you keep chasing. The talk you keep rehearsing in your head.
 
-You can still do the work in front of you. You can just hold it a little more loosely.
+Some things need our hands. Others settle better when we stop gripping them so tightly.
 
-If you'd like some company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.
+If you'd like a little company with that, we make Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.
 
-Where could you ease your grip by one notch this week?
+Where could you ease your grip by one notch this week? 🌿
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
@@ -159,18 +159,18 @@ Free 7-night starter journal: ancientmindco.gumroad.com
 ### 07 · Sat 02 Jan, 21:00 · single · quote
 
 **Day two: do the small thing anyway**  
-Status: ready · written by: ai · facts: store.tagline, product.starter
+Status: ready · written by: ai · facts: store.tagline, product.starter, store.where
 
 ```
-The second day is quieter than the first. The fresh-start feeling has softened, and what's left is the small thing itself.
+The second day is quieter than the first. The fresh-start feeling fades, and what's left is one small thing to do.
 
-In this passage from the Bhagavad Gita, Krishna speaks of two good paths: stepping back from action, and acting with devotion. Both are honoured. The better way, he says, is to keep working in that spirit.
+This passage from the Bhagavad Gita, a Sanskrit text many people still live and pray with, describes a steady heart. It meets friends, strangers and even enemies with the same grace.
 
-The Gita is a sacred text, and people still live and pray with it today. We read it with that in mind. Its wider teaching is to act with care and loosen our hold on the result.
+Perhaps we can bring a little of that evenness to an ordinary task. Wash the cup. Write the line. Answer the message kindly. Do it with care, then let it be, whether or not anyone notices or it turns out as you hoped.
 
-So choose one small task today. Wash the cup. Write the line. Send the kind reply. Give it your full attention, then let it go. How it turns out was never all yours to hold. 🌿
+If you'd like company in the evenings, our Stoic, Buddhist, Taoist and Sanskrit practices take 8 minutes a day. 🌿
 
 Free 7-night starter journal: ancientmindco.gumroad.com
 
-#bhagavadgita #innercalm #journaling #ancientwisdom #innerlife
+#bhagavadgita #steadiness #journaling #ancientwisdom #innerlife
 ```
