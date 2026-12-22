@@ -1,0 +1,40 @@
+{
+  "id": "14-example-score-35",
+  "week": "2026-12-27",
+  "n": 14,
+  "when": "2027-01-02T22:00:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "example-score-35",
+  "title": "35/100. Three things to fix before launch.",
+  "caption": "35/100. That's the launch score for our example app. 🔍\n\nIt's an example, not a customer's app. But it shows what you get back from a launch check: a score, and a clear list of what to fix before launch. This one had 3 things on it.\n\nA low score isn't a verdict on your app. It's a to-do list.\n\nEvery finding comes with a fix. You also get one request to paste into the AI tool that built the app, so you don't have to work out how to word it yourself.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "check.example",
+    "check.fixes",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/14-example-score-35/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "14-example-score-35"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.007376+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.007461+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

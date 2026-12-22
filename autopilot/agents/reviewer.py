@@ -46,11 +46,11 @@ def figures(text):
     return out
 
 
-def slide_text(slides):
+def slide_text(slides, skip_quotes=False):
     parts = []
     for s in slides:
         for k, v in s.items():
-            if k in ("t", "theme", "num"):
+            if k in ("t", "theme", "num") or (skip_quotes and k in ("quote", "cite")):
                 continue
             if isinstance(v, str):
                 parts.append(v)
@@ -78,7 +78,18 @@ def check(settings, facts, post, post_dir, llm=None, today=None):
     problems, warnings = [], []
     today = today or now(settings).date()
     allowed_text = norm(facts.all_text() + " " + facts.brand.get("url", ""))
-    body = post["caption"] + " " + slide_text(post["slides"]) + " " + post.get("voiceover", "")
+    body = post["caption"] + " " + slide_text(post["slides"], skip_quotes=True) + " " + post.get("voiceover", "")
+
+    # Quotes must be word for word from a downloaded public-domain book.
+    from .. import quotes
+    for sl in post["slides"]:
+        if sl.get("t") == "quote":
+            if not quotes.verify(settings, sl.get("quote", ""), sl.get("author")):
+                problems.append(f"Quote isn't word for word in a source book by {sl.get('author') or 'that author'}: "
+                                f"'{sl.get('quote', '')[:60]}'")
+    for q in re.findall(r"[\u201c\"]([^\u201d\"]{25,})[\u201d\"]", post["caption"]):
+        if settings.get("brand.quote_sources") and not quotes.verify(settings, q):
+            problems.append(f"Quoted text in the caption isn't word for word in a source book: '{q[:60]}'")
 
     for fig in dict.fromkeys(figures(body)):
         if not re.search(r"(?<![\d.])" + re.escape(norm(fig)) + r"(?!\d)", allowed_text):
@@ -96,7 +107,7 @@ def check(settings, facts, post, post_dir, llm=None, today=None):
         if ph.lower() in low:
             problems.append(f"Uses blocked phrase '{ph}'")
     if len(post["caption"]) + 2 + len(" ".join(post["hashtags"])) > 2200:
-        problems.append("Caption plus hashtags is over Instagram's 2,200 characters")
+        problems.append("Caption plus hashtags is over 2,200 characters")
     if len(post["hashtags"]) > 30:
         problems.append("More than 30 hashtags")
     allowed = [d.lower() for d in settings.get("brand.allowed_domains", [])]
@@ -133,9 +144,10 @@ def check(settings, facts, post, post_dir, llm=None, today=None):
     if llm is not None and llm.available and not problems:
         try:
             ai = llm.json(
-                "You fact-check social posts for a SaaS brand. Be strict about claims, relaxed about style.",
+                settings.get("brand.checker_role", "You fact-check social posts for a SaaS brand. Be strict about claims, relaxed about style."),
                 f"Approved facts:\n{facts.as_prompt()}\n\nPost caption:\n{post['caption']}\n\nSlide text:\n"
-                f"{slide_text(post['slides'])}\n\nList every product claim, number or promise that the facts "
+                f"{slide_text(post['slides'], skip_quotes=True)}\n\n(Quotations on quote slides are checked word for word "
+                "against the source books separately; don't flag them.)\n\nList every product claim, number or promise that the facts "
                 "don't support, and any tone problem (hype, fear-mongering, insulting a tool or its users).",
                 AI_SCHEMA, max_tokens=4000)
             problems += [f"AI fact check: {c}" for c in ai["unsupported_claims"]]

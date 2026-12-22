@@ -1,0 +1,138 @@
+# Offline content bank for Ancient Mind Co (used when no AI key is set, and as
+# style examples). These posts describe practices in our own words and quote
+# no one, so they need no source check. Quote posts are written by the AI
+# writer from the verified quote bank.
+
+posts:
+  - id: control-sort
+    pillar: practice
+    format: single
+    title: Sort tonight's worries into two piles.
+    facts: [store.tagline]
+    hashtags: ["#stoicism", "#journaling", "#eveningroutine"]
+    caption: |-
+      An old Stoic habit for a busy mind. 🌙
+
+      Before bed, write down what's on your mind. Then split it into two lists: what you can act on, and what you can't.
+
+      Pick one thing from the first list for tomorrow. Let the second list rest on the page.
+
+      It takes about 8 minutes, and the mind gets quieter when it knows where things belong.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "Tonight's practice", title: "Sort tonight's worries into [[two piles.]]", sub: "What you can act on, and what you can't. Keep one for tomorrow, let the rest go."}
+
+  - id: three-breaths
+    pillar: practice
+    format: single
+    title: Three slow breaths before you pick up your phone.
+    facts: [store.tagline]
+    hashtags: ["#mindfulness", "#breathwork", "#calm"]
+    caption: |-
+      A small practice from the meditation traditions. 🕯️
+
+      When you wake up, take three slow breaths before you reach for your phone. Notice the air going in and out. That's all.
+
+      It gives the day a first moment that belongs to you.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: tip, eyebrow: "Morning practice", num: "", title: "Three slow breaths before your [[phone.]]", body: "Notice the air going in and out. The day's first moment belongs to you."}
+
+  - id: evening-review
+    pillar: reflection
+    format: carousel
+    title: The evening review, in three questions.
+    facts: [store.tagline, product.journal]
+    hashtags: ["#stoicism", "#selfreflection", "#journalprompts"]
+    caption: |-
+      The Stoics ended the day by looking back at it, kindly and honestly. 🌙
+
+      Three questions for tonight:
+      • What went well today?
+      • Where did I fall short of who I want to be?
+      • What will I do differently tomorrow?
+
+      Write a line for each. No judging, just noticing.
+
+      The Inner Life Journal has 30 days of prompts like these.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "The evening review", title: "End the day with [[three questions.]]", sub: "A Stoic habit. Kind, honest, and about 8 minutes."}
+      - {t: tip, eyebrow: "Question one", num: "01", title: "What went [[well]] today?", body: "Start with what worked. It's easy to skip, and it matters."}
+      - {t: tip, eyebrow: "Question two", num: "02", title: "Where did I [[fall short?]]", body: "Not to punish yourself. Just to see clearly."}
+      - {t: tip, eyebrow: "Question three", num: "03", title: "What will I do [[differently?]]", body: "One small change for tomorrow is enough."}
+      - {t: cta, title: "Try it for [[seven nights.]]", lines: ["Free printable starter journal", "A prompt for every night", "Link in bio"]}
+
+  - id: starter-journal
+    pillar: journal
+    format: single
+    title: Seven nights to start an inner life habit.
+    facts: [product.starter, store.where]
+    hashtags: ["#journaling", "#printable", "#selfcare"]
+    caption: |-
+      Want to start, but don't know where? 📖
+
+      The 7-Night Inner Life Starter is a free printable journal: one short practice for each night of the week, drawn from Stoic and Eastern wisdom.
+
+      Print it, keep it by your bed, and give yourself 8 minutes before sleep.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "Free printable", title: "Seven nights to start an [[inner life]] habit.", sub: "The 7-Night Inner Life Starter. Free on our store."}
+
+  - id: impermanence
+    pillar: reflection
+    format: single
+    title: This too is changing.
+    facts: [store.tagline]
+    hashtags: ["#buddhism", "#mindfulness", "#letgo"]
+    caption: |-
+      A reflection from the Buddhist tradition. 🌊
+
+      Everything you're feeling tonight is already changing. The good moments and the hard ones both pass.
+
+      Tonight, name one feeling and simply watch it for a minute, without pushing it away.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "Tonight's reflection", title: "This feeling is already [[changing.]]", sub: "Name it. Watch it for one minute. Let it move."}
+
+  - id: thirty-days
+    pillar: journal
+    format: carousel
+    title: 30 days of Stoic and Eastern wisdom.
+    facts: [product.journal, store.tagline, store.where]
+    hashtags: ["#journaling", "#stoicism", "#taoism"]
+    caption: |-
+      One practice a night, for a month. 📖
+
+      The Inner Life Journal: 30 Days of Stoic & Eastern Wisdom is a printable PDF. Each night has a short teaching and a practice you can do in about 8 minutes.
+
+      It's on the Ancient Mind Co store.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "The Inner Life Journal", title: "[[30 days]] of Stoic and Eastern wisdom.", sub: "A printable PDF. One practice a night."}
+      - {t: tip, eyebrow: "How it works", num: "01", title: "Read a short [[teaching.]]", body: "Stoic, Buddhist, Taoist and Sanskrit traditions."}
+      - {t: tip, eyebrow: "How it works", num: "02", title: "Do the [[practice.]]", body: "About 8 minutes, before bed."}
+      - {t: cta, title: "Start with the free [[7 nights.]]", lines: ["The 7-Night Inner Life Starter", "Free printable", "Link in bio"]}
+
+  - id: wu-wei
+    pillar: practice
+    format: single
+    title: Do one thing tonight without forcing it.
+    facts: [store.tagline]
+    hashtags: ["#taoism", "#slowliving", "#calm"]
+    caption: |-
+      An idea from the Taoist tradition: wu wei, acting without forcing. 🍃
+
+      Tonight, do one ordinary thing slowly and easily: making tea, washing a cup, folding a shirt. Let it take the time it takes.
+
+      Notice how it feels to stop pushing.
+
+      Free 7-night starter journal: ancientmindco.gumroad.com
+    slides:
+      - {t: hook, eyebrow: "Tonight's practice", title: "Do one thing without [[forcing it.]]", sub: "Wu wei, from the Taoist tradition. Let it take the time it takes."}

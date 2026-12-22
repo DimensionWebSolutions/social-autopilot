@@ -67,13 +67,14 @@ def events(settings, t_now=None):
     """Returns {step: due_time} for the next time each step is due.
     A due_time at or before now means "due now"."""
     t_now = t_now or now(settings)
-    store = Store(settings)
     out = {}
+    accounts = [config.load(data_dir=settings.data_dir, account=n, now=settings.now_override)
+                for n in config.account_names(settings.raw)] or [settings]
 
-    # publish: earliest approved post (by slot or retry time), or a post left mid-publish
+    # publish: earliest approved post (by slot or retry time), or a post left mid-publish, on any account
     if not stopped():
         best = None
-        for _, p in store.all_posts():
+        for _, p in (x for a in accounts for x in Store(a).all_posts()):
             st = p.get("status")
             if st == "publishing":
                 due = t_now
@@ -87,10 +88,10 @@ def events(settings, t_now=None):
         if best is not None:
             out["publish"] = best
 
-    # make-week: after Sunday 18:00, if the following week doesn't exist yet
+    # make-week: after Sunday 18:00, if the following week doesn't exist yet on some account
     last_sun = _last_weekly(t_now, *MAKE_WEEK_AT)
     target = (last_sun.date() + timedelta(days=7)).isoformat()
-    if store.post_dirs(target):
+    if all(Store(a).post_dirs(target) for a in accounts):
         out["make-week"] = last_sun + timedelta(days=7)
     else:
         out["make-week"] = last_sun

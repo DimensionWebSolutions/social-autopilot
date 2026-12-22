@@ -41,14 +41,32 @@ def library(settings):
     return {p["id"]: p for p in yaml.safe_load(settings.path(settings.get("brand.library_file")).read_text())["posts"]}
 
 
-def merge_tags(extra, limit):
-    out = list(dict.fromkeys([t if t.startswith("#") else "#" + t for t in extra] + CORE_TAGS))
+def merge_tags(extra, limit, core=None):
+    core = CORE_TAGS if core is None else core
+    out = list(dict.fromkeys([t if t.startswith("#") else "#" + t for t in extra] + list(core)))
     return out[:limit]
+
+
+PLATFORM_LABEL = {"instagram": "Instagram", "facebook": "Facebook Page", "threads": "Threads"}
+
+
+def quote_rules(settings, item):
+    """Extra prompt text for accounts that post word-for-word quotes."""
+    if not settings.get("brand.quote_sources"):
+        return ""
+    from .. import quotes
+    b = quotes.bank(settings, k=20, seed=f"{item.get('when')}-{item.get('n')}")
+    if not b:
+        return "\nNo quote sources are downloaded, so don't use the quote template.\n"
+    return ("\n- quote: quote, author, cite. The quote must be copied EXACTLY, word for word, from this list "
+            "(you may use one whole passage; don't shorten, join or reword it). Use the author and cite given.\n"
+            "Quote bank:\n" + json.dumps(b, ensure_ascii=False) + "\n")
 
 
 def write_ai(settings, llm, facts, item, examples, fix_notes=None):
     ex = [{k: e[k] for k in ("title", "caption", "hashtags", "slides")} for e in examples]
-    prompt = f"""Write this Instagram post.
+    platform = PLATFORM_LABEL.get(settings.platform, "social")
+    prompt = f"""Write this {platform} post.
 
 Brief: {json.dumps({k: item.get(k) for k in ('format', 'pillar', 'title', 'angle', 'fact_ids')})}
 Format rules: {item['format']} post, {SLIDE_COUNT[item['format']]}. Images are 1080x1350.
@@ -60,12 +78,12 @@ Slide templates you can use (field "t"):
 - tip: eyebrow, num ("01".."09" or ""), title, body
 - rows: eyebrow, title, rows [[figure, label]] (max 4, figure at most 12 characters), optional note
 - cta: title, lines (max 3)
-Wrap 1-3 key words of each title or label in [[double brackets]] to draw them in the brand gradient.
+{quote_rules(settings, item)}Wrap 1-3 key words of each title or label in [[double brackets]] to draw them in the brand gradient.
 Keep slide titles under 60 characters and bodies under 110.
 
 Voice: {settings.get('brand.voice')}
 Caption: 400-900 characters, short paragraphs, end with "{facts.brand.get('cta')}".
-Hashtags: 6-8 topic hashtags (the core set is added automatically).
+Hashtags: {settings.get('brand.hashtag_rule', '6-8 topic hashtags (the core set is added automatically).')}
 voiceover: for reels, 25-40 words read over the slides; for other formats, "".
 
 Use ONLY these approved facts, and list the ids you used in fact_ids. Don't add any other number,
@@ -77,7 +95,8 @@ Style examples (match the tone, don't copy):
 """
     if fix_notes:
         prompt += "\nThe reviewer rejected the previous draft. Fix these problems:\n- " + "\n- ".join(fix_notes)
-    return llm.json("You write and lay out Instagram posts for a small SaaS brand.", prompt, POST_SCHEMA)
+    role = settings.get("brand.writer_role", "You write and lay out Instagram posts for a small SaaS brand.")
+    return llm.json(role, prompt, POST_SCHEMA)
 
 
 def voiceover_mp3(settings, text, out_path, log):
@@ -101,6 +120,8 @@ def voiceover_mp3(settings, text, out_path, log):
 
 
 def design(settings, post, post_dir, log):
+    from ..render.design import set_theme
+    set_theme(settings.get("brand.theme", "launchpad"))
     slides = post["slides"]
     imgs, files, fit = [], [], True
     for i, s in enumerate(slides, 1):
@@ -126,7 +147,8 @@ def make_one(settings, store, facts, item, llm, lib, week, log, fix_notes=None):
     post_id = f"{item['n']:02d}-{item['topic']}"[:60]
     post_dir = store.week_dir(week) / "posts" / post_id
     post_dir.mkdir(parents=True, exist_ok=True)
-    limit = int(settings.get("platforms.instagram.max_hashtags", 18))
+    limit = int(settings.get("brand.max_hashtags") or settings.get("platforms.instagram.max_hashtags", 18))
+    core = settings.get("brand.core_tags", CORE_TAGS)
     content, mode = None, "library"
     if llm.available and item.get("source") == "ai" or (llm.available and fix_notes):
         examples = [p for p in lib.values() if p["format"] == item["format"]][:2]
@@ -142,7 +164,7 @@ def make_one(settings, store, facts, item, llm, lib, week, log, fix_notes=None):
     post = {
         "id": post_id, "week": week, "n": item["n"], "when": item["when"], "format": item["format"],
         "pillar": item["pillar"], "topic": item["topic"], "title": content["title"],
-        "caption": content["caption"].strip(), "hashtags": merge_tags(content["hashtags"], limit),
+        "caption": content["caption"].strip(), "hashtags": merge_tags(content["hashtags"], limit, core),
         "fact_ids": content["fact_ids"], "slides": content["slides"], "voiceover": content.get("voiceover", ""),
         "written_by": mode, "made_at": now(settings).isoformat(), "status": "made",
         "review": None, "approval": None, "publish": None, "insights": None,

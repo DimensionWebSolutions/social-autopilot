@@ -153,15 +153,40 @@ def t_cta(c, s, n):
         c.check(M, y + 6, 28)
         y += c.rich(M + 52, y, ln, font("medium", 34), CW - 52, lh=1.3) + 22
     y += 30
-    c.rect(M, y, 470, 84, fill=CARD, outline=LINE, r=12)
-    c.text(M + 24, y + 42, "github.com/you/your-app", font("regular", 26), fill=(160, 156, 150), anchor="lm")
-    c.rect(M + 486, y, CW - 486, 84, fill=INK, r=12)
-    c.text(M + 486 + (CW - 486) / 2, y + 42, s.get("button", "Check my app, free"), font("semi", 30), fill=BG, anchor="mm")
-    c.text(M, y + 124, "Link in bio  ·  launchpad.axonscape.com", font("mono", 24), fill=c.muted)
-    return ok and y + 150 <= BOTTOM + 40
+    from . import design
+    if design.THEME.get("cta_box", True):
+        c.rect(M, y, 470, 84, fill=CARD, outline=LINE, r=12)
+        c.text(M + 24, y + 42, "github.com/you/your-app", font("regular", 26), fill=(160, 156, 150), anchor="lm")
+        c.rect(M + 486, y, CW - 486, 84, fill=INK, r=12)
+        c.text(M + 486 + (CW - 486) / 2, y + 42, s.get("button", "Check my app, free"), font("semi", 30), fill=BG, anchor="mm")
+        y += 124
+    else:
+        y += 10
+    c.text(M, y, design.THEME["cta_line"], font("mono", 24), fill=c.muted)
+    return ok and y + 26 <= BOTTOM + 40
 
 
-TEMPLATES = {"hook": t_hook, "stat": t_stat, "myth": t_myth, "tip": t_tip, "rows": t_rows, "cta": t_cta}
+def t_quote(c, s, n):
+    """A quotation, copied word for word from a public-domain source.
+    Fields: quote, author, cite (e.g. "Meditations, tr. George Long")."""
+    _counter(c, n)
+    c.eyebrow(M, 92, s.get("eyebrow", ""))
+    c.grad_text(M - 6, 150, "\u201c", font("display", 220))
+    size, h, ok = _fit(c, s["quote"], "display", [72, 64, 58, 52, 46, 42, 38], CW, 640, lh=1.22)
+    top = 330
+    c.rich(M, top, s["quote"], font("display", size), CW, lh=1.22)
+    y = top + h + 50
+    c.accent_bar(M, y)
+    y += 40
+    c.text(M, y, s.get("author", ""), font("semi", 34), anchor="la")
+    if s.get("cite"):
+        y += 52
+        y += c.rich(M, y, s["cite"], font("regular", 26), CW, lh=1.3, fill=c.muted)
+    return ok and y + 60 <= BOTTOM
+
+
+TEMPLATES = {"hook": t_hook, "stat": t_stat, "myth": t_myth, "tip": t_tip, "rows": t_rows, "cta": t_cta,
+             "quote": t_quote}
 
 
 def render_slide(spec, index=1, total=1):
@@ -175,7 +200,7 @@ def render_slide(spec, index=1, total=1):
     if total > 1 and index == 1:
         c.footer(spec.get("footer", "Swipe →"))
     else:
-        c.footer(spec.get("footer", "Free launch check · link in bio"))
+        c.footer(spec.get("footer"))
     import tempfile, os
     with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as tmp:
         img = c.save(tmp.name)
@@ -202,6 +227,9 @@ SLIDE_SCHEMA = {
         "rows": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
         "lines": {"type": "array", "items": {"type": "string"}},
         "footer": {"type": "string"},
+        "quote": {"type": "string"},
+        "author": {"type": "string"},
+        "cite": {"type": "string"},
     },
     "required": ["t"],
     "additionalProperties": False,

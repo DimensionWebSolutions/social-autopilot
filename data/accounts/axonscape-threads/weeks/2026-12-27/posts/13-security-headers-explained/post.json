@@ -1,0 +1,43 @@
+{
+  "id": "13-security-headers-explained",
+  "week": "2026-12-27",
+  "n": 13,
+  "when": "2027-01-02T11:30:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "security-headers-explained",
+  "title": "Security headers, explained in one sentence",
+  "caption": "Security headers are small instructions your app sends with every page. They tell the browser to block clickjacking, mixed content and some script attacks. 🛡️\n\nThey're easy to miss, because an app looks and works the same without them.\n\nOn 19 December 2026 we ran our launch check on 222 public AI-built apps. 76% had no security headers. The check reads code only, so headers set in a hosting dashboard wouldn't show up.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "general.headers",
+    "study.headers",
+    "study.method",
+    "study.caveat",
+    "deploy.https",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/13-security-headers-explained/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "13-security-headers-explained"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.006827+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.006917+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

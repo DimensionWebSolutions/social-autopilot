@@ -1,0 +1,41 @@
+{
+  "id": "10-forms-without-bot-check",
+  "week": "2026-12-27",
+  "n": 10,
+  "when": "2026-12-31T22:00:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "forms-without-bot-check",
+  "title": "62% had forms with no bot check",
+  "caption": "Does your sign-up form have a bot check? 🤖\n\nIt's an easy one to miss. The form works, you test it yourself, and you move on to the next thing.\n\nOn 19 December 2026 we ran our launch check on 222 public AI-built apps. 62% had forms with no bot check.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "study.bots",
+    "study.method",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/10-forms-without-bot-check/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "10-forms-without-bot-check"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.004716+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.004776+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

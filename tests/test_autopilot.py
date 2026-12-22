@@ -191,3 +191,58 @@ class ReliabilityTest(unittest.TestCase):
             Instagram.find_by_caption, Instagram.publish = orig_find, orig_pub
             for k in ("AUTOPILOT_LIVE", "IG_USER_ID", "IG_ACCESS_TOKEN"):
                 os.environ.pop(k, None)
+
+
+class MultiAccountTest(unittest.TestCase):
+    def test_accounts_load_with_their_own_settings(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            fb = config.load(data_dir=tmp, account="ancientmind-facebook")
+            self.assertEqual(fb.platform, "facebook")
+            self.assertEqual(fb.get("brand.theme"), "ancientmind")
+            self.assertEqual(fb.data_dir, tmp / "accounts" / "ancientmind-facebook")
+            self.assertEqual(fb.media_prefix(), "accounts/ancientmind-facebook/")
+            ig = config.load(data_dir=tmp)
+            self.assertEqual(ig.platform, "instagram")
+            self.assertEqual(ig.media_prefix(), "")
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_threads_text_fits_and_uses_real_link(self):
+        from autopilot.agents.crosspost import threads_text
+        cap = ("Hook line here. 👀\n\n" + "A long paragraph of detail. " * 30 +
+               "\n\nShort one.\n\nFree launch check: link in bio\n\n#vibecoding #aicoding")
+        t = threads_text(cap, "launchpad.axonscape.com")
+        self.assertLessEqual(len(t), 500)
+        self.assertTrue(t.endswith("Free launch check: launchpad.axonscape.com"))
+        self.assertNotIn("#vibecoding", t)
+
+    def test_quotes_must_be_word_for_word(self):
+        from autopilot import quotes
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            s = config.load(data_dir=tmp, account="ancientmind-facebook")
+            d = quotes.source_dir(s)
+            d.mkdir(parents=True)
+            (d / "x.txt").write_text("You have power over your mind,\nnot outside events. Realize this.\n")
+            from autopilot.store import write_json
+            write_json(d / "index.json", {"x": {"author": "Marcus Aurelius", "cite": "Test", "url": ""}})
+            self.assertTrue(quotes.verify(s, "You have power over your mind, not outside events.", "Marcus Aurelius"))
+            self.assertFalse(quotes.verify(s, "You have power over your mind, not over events.", "Marcus Aurelius"))
+            self.assertFalse(quotes.verify(s, "You have power over your mind, not outside events.", "Seneca"))
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_facebook_and_threads_dry_run(self):
+        from autopilot.platforms.base import get_platform
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            post = {"id": "p", "week": "2026-12-27", "format": "carousel", "caption": "Hello", "hashtags": ["#a"]}
+            fb = get_platform(config.load(data_dir=tmp, account="ancientmind-facebook"))
+            res = fb.publish(post, ["https://x/1.jpg", "https://x/2.jpg"], dry_run=True)
+            self.assertEqual([c["url"].rsplit("/", 1)[-1] for c in res["calls"]], ["photos", "photos", "feed"])
+            th = get_platform(config.load(data_dir=tmp, account="axonscape-threads"))
+            res = th.publish(dict(post, format="single"), ["https://x/1.jpg"], dry_run=True)
+            self.assertTrue(res["calls"][-1]["url"].endswith("threads_publish"))
+        finally:
+            shutil.rmtree(tmp)

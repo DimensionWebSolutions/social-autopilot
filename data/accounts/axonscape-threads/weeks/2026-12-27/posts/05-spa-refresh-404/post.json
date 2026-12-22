@@ -1,0 +1,44 @@
+{
+  "id": "05-spa-refresh-404",
+  "week": "2026-12-27",
+  "n": 5,
+  "when": "2026-12-29T11:30:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "spa-refresh-404",
+  "title": "Your app works until someone hits refresh",
+  "caption": "Your home page loads. You click around. Everything works. Then someone refreshes an inner page and gets a 404. 😅\n\nIf your app is a single-page app, the page isn't really missing. The host just doesn't know where to send the request.\n\nThere's one real file: index.html. Click a link inside the app and your code swaps the page. Hit refresh and the browser asks the host for that path instead. With no rewrite rule, the host finds nothing there.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "general.spa",
+    "check.flags"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/05-spa-refresh-404/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "05-spa-refresh-404"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.000762+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.000849+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

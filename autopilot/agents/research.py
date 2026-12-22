@@ -50,6 +50,9 @@ SCHEMA = {
 
 
 def run(settings, log=print):
+    from .. import quotes
+    if settings.get("brand.quote_sources"):
+        quotes.fetch(settings, log=log)
     store = Store(settings)
     snap_dir = store.root / "facts_snapshot"
     reads, failures = {}, {}
@@ -82,7 +85,8 @@ def run(settings, log=print):
         log(f"  research: AI comparison failed ({e})")
         return {"changes": [], "failures": failures}
     changes = out["changes"]
-    proposed = settings.path("brand/facts.proposed.yaml")
+    from pathlib import Path
+    proposed = Path(settings.path(settings.get("brand.facts_file"))).with_name("facts.proposed.yaml")
     proposed.write_text(yaml.safe_dump({"proposed_on": stamp, "changes": changes}, sort_keys=False, allow_unicode=True))
-    log(f"  research: {len(changes)} proposed fact changes written to brand/facts.proposed.yaml")
+    log(f"  research: {len(changes)} proposed fact changes written to {proposed.name} next to the facts file")
     return {"changes": changes, "failures": failures}

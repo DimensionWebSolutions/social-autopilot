@@ -124,7 +124,8 @@ def plan_ai(settings, store, llm, start, slots, formats, weights):
     used = sorted(recent_topics(store, start, int(settings.get("schedule.repeat_after_weeks", 3))))
     learned = read_json(store.learnings_file, {}) or {}
     slot_lines = "\n".join(f"{i}. {w.strftime('%a %d %b %H:%M')} · {f}" for i, (w, f) in enumerate(zip(slots, formats), 1))
-    prompt = f"""Plan next week's Instagram posts for {facts.brand.get('name')} ({facts.brand.get('handle')}).
+    platform = {"facebook": "Facebook Page", "threads": "Threads"}.get(settings.platform, "Instagram")
+    prompt = f"""Plan next week's {platform} posts for {facts.brand.get('name')} ({facts.brand.get('handle')}).
 
 Slots and formats (fixed, one post each):
 {slot_lines}
@@ -138,7 +139,10 @@ Approved facts (use only these; cite their ids):
 
 Return one item per slot, numbered 1-{len(slots)}. Mix pillars to match the weights, vary hooks,
 and spread similar topics apart. Use only fact ids from the list."""
-    out = llm.json("You are the content planner for a small SaaS brand's Instagram account.", prompt, PLAN_SCHEMA)
+    if settings.get("brand.planner_notes"):
+        prompt += "\n\nAccount notes: " + settings.get("brand.planner_notes")
+    role = settings.get("brand.planner_role", "You are the content planner for a small SaaS brand's Instagram account.")
+    out = llm.json(role, prompt, PLAN_SCHEMA)
     items = []
     for it, when, fmt in zip(out["items"], slots, formats):
         ids = [f for f in it["fact_ids"] if facts.get(f)]

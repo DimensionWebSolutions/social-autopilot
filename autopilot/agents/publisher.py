@@ -17,7 +17,8 @@ Safety:
 import os
 from datetime import datetime, timedelta
 
-from ..platforms.instagram import Instagram, InstagramError
+from ..platforms.base import get_platform
+from ..platforms.instagram import InstagramError, media_base
 from ..store import Store, append_jsonl, now
 
 LATE_WINDOW_HOURS = 6
@@ -26,8 +27,11 @@ RETRY_MINUTES = 10
 
 
 def media_urls(settings, post):
-    base = settings.get("platforms.instagram.media_base_url", "").rstrip("/") + "/"
-    rel = f"weeks/{post['week']}/posts/{post['id']}/"
+    base = media_base(settings)
+    # Derived posts (e.g. Threads copies of Instagram posts) reuse the source's files.
+    rel = post.get("media_rel") or f"{settings.media_prefix()}weeks/{post['week']}/posts/{post['id']}/"
+    if post.get("text_only"):
+        return []
     if post["format"] == "reel":
         return [base + rel + post["video"], base + rel + post["cover"]]
     return [base + rel + f for f in post["files"]]
@@ -47,7 +51,7 @@ def effective_time(post):
 
 
 def caption_of(post):
-    return post["caption"] + "\n\n" + " ".join(post["hashtags"])
+    return post["caption"] + ("\n\n" + " ".join(post["hashtags"]) if post.get("hashtags") else "")
 
 
 def run(settings, simulate=False, log=print, only=None, problems=None):
@@ -57,7 +61,7 @@ def run(settings, simulate=False, log=print, only=None, problems=None):
     problems = problems if problems is not None else []
     store = Store(settings)
     live = settings.is_live and not simulate
-    ig = Instagram(settings)
+    ig = get_platform(settings)
     t_now = now(settings)
     if stopped() and not simulate:
         log("  publisher: STOP switch is on (an open 'stop' issue). Nothing is posted.")
@@ -108,7 +112,7 @@ def run(settings, simulate=False, log=print, only=None, problems=None):
             continue
         urls = media_urls(settings, post)
         entry = {"at": t_now.isoformat(), "post": post["id"], "week": post["week"], "live": live,
-                 "simulated": simulate, "platform": "instagram"}
+                 "simulated": simulate, "platform": settings.platform, "account": settings.account}
         if live:
             post["status"] = "publishing"
             post["attempts"] = int(post.get("attempts", 0)) + 1

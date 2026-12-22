@@ -1,0 +1,40 @@
+{
+  "id": "07-own-your-accounts",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2026-12-30T11:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "own-your-accounts",
+  "title": "Leave Launchpad. Your app stays up.",
+  "caption": "\"What happens to my app if I stop using you?\"\n\nFair question. You should ask it of any tool you build on. Here's our answer.\n\nYour app runs on your own accounts, not ours. So leaving Launchpad doesn't stop your app. It stays right where it is. 🔑\n\nThe bills work the same way. Providers charge you directly, at their own prices. Launchpad adds no markup.\n\nWe'd like you to stay because Launchpad is useful to you, not because leaving is hard.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "deploy.own",
+    "deploy.nomarkup",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/07-own-your-accounts/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "07-own-your-accounts"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.002464+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.002547+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

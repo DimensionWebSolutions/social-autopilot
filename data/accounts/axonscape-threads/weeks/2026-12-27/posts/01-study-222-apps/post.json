@@ -1,0 +1,47 @@
+{
+  "id": "01-study-222-apps",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T11:30:00+05:30",
+  "format": "carousel",
+  "pillar": "proof",
+  "topic": "study-222-apps",
+  "title": "We checked 222 public AI-built apps. Here's what we found.",
+  "caption": "We ran our launch check on 222 public AI-built apps. Here's what we found. 🔍\n\nThe study ran on 19 December 2026. Every app had been updated since 20 October 2026.\n\n• 22% had at least one thing to fix before launch\n• 21% were launch-ready, scoring 90 or more\n\nNow the limits, because they matter. A public repo isn't always a launched app. And the check reads code only, so it doesn't see settings made in a dashboard.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "study.method",
+    "study.mustfix",
+    "study.ready",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/01-study-222-apps/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "01-study-222-apps"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:50.997869+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:50.997950+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

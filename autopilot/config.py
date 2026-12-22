@@ -15,6 +15,7 @@ class Settings:
     root: Path
     data_dir: Path
     live_flag: bool = False  # --live on the command line
+    account: str = "axonscape"  # which account these settings are for
     now_override: str | None = None  # for simulations: ISO time to treat as "now"
     log: list = field(default_factory=list)
 
@@ -56,10 +57,58 @@ class Settings:
         }
 
 
-def load(config_path=None, data_dir=None, live=False, now=None):
+    @property
+    def platform(self):
+        return self.get("platform", "instagram")
+
+    @property
+    def is_default_account(self):
+        return self.account == DEFAULT_ACCOUNT
+
+    def media_prefix(self):
+        """Where this account's files sit on the public media site."""
+        return "" if self.is_default_account else f"accounts/{self.account}/"
+
+    def account_secret(self, key):
+        """A secret named in this account's `secrets:` map (e.g. token -> THREADS_ACCESS_TOKEN)."""
+        name = (self.get("secrets") or {}).get(key)
+        return self.secret(name) if name else None
+
+
+DEFAULT_ACCOUNT = "axonscape"
+
+
+def deep_merge(base, over):
+    out = dict(base)
+    for k, v in (over or {}).items():
+        out[k] = deep_merge(out[k], v) if isinstance(v, dict) and isinstance(out.get(k), dict) else v
+    return out
+
+
+def account_names(raw, enabled_only=True):
+    accts = raw.get("accounts") or {DEFAULT_ACCOUNT: {"enabled": True}}
+    names = [n for n, a in accts.items() if not enabled_only or (a or {}).get("enabled", False)]
+    # derived accounts (e.g. Threads copies of Instagram posts) come after their source
+    return sorted(names, key=lambda n: 1 if (accts.get(n) or {}).get("derive_from") else 0)
+
+
+def load(config_path=None, data_dir=None, live=False, now=None, account=None):
+    """Settings for one account. The default account (axonscape) uses the top-level
+    settings and data/. Any other account deep-merges its `overrides` over the
+    top-level settings and keeps its files in data/accounts/<name>/."""
     root = ROOT
     cfg_file = Path(config_path) if config_path else root / "config.yaml"
     raw = yaml.safe_load(cfg_file.read_text())
-    dd = Path(data_dir) if data_dir else root / "data"
+    name = account or DEFAULT_ACCOUNT
+    accts = raw.get("accounts") or {}
+    if name != DEFAULT_ACCOUNT and name not in accts:
+        raise SystemExit(f"Unknown account '{name}'. Accounts in config.yaml: {', '.join(accts) or DEFAULT_ACCOUNT}")
+    acct = accts.get(name) or {}
+    merged = deep_merge(raw, acct.get("overrides") or {})
+    for k, v in acct.items():
+        if k != "overrides":
+            merged[k] = v
+    base = Path(data_dir) if data_dir else root / "data"
+    dd = base if name == DEFAULT_ACCOUNT else base / "accounts" / name
     dd.mkdir(parents=True, exist_ok=True)
-    return Settings(raw=raw, root=root, data_dir=dd, live_flag=live, now_override=now)
+    return Settings(raw=merged, root=root, data_dir=dd, live_flag=live, now_override=now, account=name)

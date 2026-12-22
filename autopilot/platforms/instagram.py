@@ -29,6 +29,15 @@ class InstagramError(Exception):
     pass
 
 
+PlatformError = InstagramError
+
+
+def media_base(settings):
+    """Public address of the media site (GitHub Pages), ending in a slash."""
+    b = settings.get("media_base_url") or settings.get("platforms.instagram.media_base_url", "")
+    return b.rstrip("/") + "/" if b else ""
+
+
 @register
 class Instagram(Platform):
     name = "instagram"
@@ -36,8 +45,9 @@ class Instagram(Platform):
     def __init__(self, settings):
         self.s = settings
         self.version = settings.get("platforms.instagram.api_version", "v27.0")
-        self.user_id = settings.secret("IG_USER_ID")
-        self.token = settings.secret("IG_ACCESS_TOKEN")
+        default = settings.is_default_account
+        self.user_id = settings.account_secret("user_id") or (settings.secret("IG_USER_ID") if default else None)
+        self.token = settings.account_secret("token") or (settings.secret("IG_ACCESS_TOKEN") if default else None)
         # Tokens from "API setup with Instagram login" start with IG and use
         # graph.instagram.com. Tokens from Meta's newer "Unified login" setup can be
         # Facebook-style tokens (EA...) that use graph.facebook.com instead.
@@ -108,7 +118,7 @@ class Instagram(Platform):
             problems.append("IG_USER_ID secret is not set")
         if not self.token:
             problems.append("IG_ACCESS_TOKEN secret is not set")
-        base = self.s.get("platforms.instagram.media_base_url", "")
+        base = media_base(self.s)
         if not base.startswith("https://") or "YOUR-GITHUB-NAME" in base:
             problems.append("platforms.instagram.media_base_url in config.yaml isn't set to your public media address")
         return problems

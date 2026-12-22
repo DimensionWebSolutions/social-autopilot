@@ -1,0 +1,40 @@
+{
+  "id": "04-works-on-my-mac",
+  "week": "2026-12-27",
+  "n": 4,
+  "when": "2026-12-28T22:00:00+05:30",
+  "format": "single",
+  "pillar": "relatable",
+  "topic": "works-on-my-mac",
+  "title": "My Mac: looks fine. The build server: what file?",
+  "caption": "Works on my laptop. Fails on the server. Same code. 🙃\n\nHere's what's going on. Your file is called header.tsx, but your import says Header.tsx. Mac and Windows ignore capital letters in file names, so they shrug and open it anyway.\n\nLinux build servers don't ignore them. To Linux, those are two different files, and one of them doesn't exist. So the build stops.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "general.case",
+    "check.flags",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/04-works-on-my-mac/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "04-works-on-my-mac"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.000171+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.000272+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

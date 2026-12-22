@@ -19,6 +19,7 @@ from datetime import date, timedelta
 from . import config
 from .agents import analyst, creator, planner, publisher, research, reviewer
 from . import relay
+from .platforms.base import get_platform
 from .platforms.instagram import Instagram, InstagramError
 from .render.sheet import contact_sheet, summary_md
 from .store import Store, now, read_json, write_json
@@ -53,9 +54,13 @@ def finish_week(settings, week, research_out=None):
 def cmd_week(settings, args):
     week = args.week or planner.next_week_start(settings).isoformat()
     if getattr(args, "if_missing", False) and Store(settings).post_dirs(week):
-        log(f"The week of {week} already exists; not making it again. Use redo-posts to change posts.")
+        log(f"[{settings.account}] The week of {week} already exists; not making it again. Use redo-posts to change posts.")
         return week
-    log(f"== Week of {week} ==")
+    log(f"== [{settings.account}] Week of {week} ==")
+    if settings.get("derive_from"):
+        from .agents import crosspost
+        crosspost.run(settings, week, log=log)
+        return week
     res = None
     if not args.skip_research:
         log("Research agent")
@@ -88,13 +93,14 @@ def cmd_approve(settings, args):
 
 def cmd_publish(settings, args):
     locks = settings.live_lock_report()
-    log("Live locks: " + ", ".join(f"{k}: {'open' if v else 'closed'}" for k, v in locks.items()))
-    log("Mode: LIVE" if settings.is_live else "Mode: dry run (nothing is sent to Instagram)")
+    log(f"[{settings.account} · {settings.platform}] live locks: " + ", ".join(f"{k}: {'open' if v else 'closed'}" for k, v in locks.items()))
+    log("Mode: LIVE" if settings.is_live else "Mode: dry run (nothing is sent)")
     problems = []
     publisher.run(settings, simulate=args.simulate, log=log, problems=problems)
     if problems:
-        write_alert("Publishing problems", problems)
-        sys.exit(1)
+        write_alert(f"Publishing problems ({settings.account})", problems)
+        return 1
+    return 0
 
 
 def cmd_publish_now(settings, args):
@@ -125,7 +131,8 @@ def cmd_health(settings, args):
     closed = [k for k, v in locks.items() if not v]
     if closed:
         problems.append("Live posting is off (closed: " + ", ".join(closed) + ")")
-    ig = Instagram(settings)
+    ig = get_platform(settings)
+    log(f"== [{settings.account} · {settings.platform}] ==")
     setup = ig.check_ready()
     problems += setup
     if not setup:
@@ -156,7 +163,7 @@ def cmd_health(settings, args):
         if info is None:
             # Meta only shows this key's expiry to the app's owner, so fall back to the
             # date the key was added (config.yaml) and assume Meta's usual 60 days.
-            added = settings.get("platforms.instagram.token_added")
+            added = settings.get("token_added") or (settings.get("platforms.instagram.token_added") if settings.is_default_account else None)
             if added:
                 from datetime import date
                 exp = date.fromisoformat(str(added)) + timedelta(days=60)
@@ -164,7 +171,7 @@ def cmd_health(settings, args):
                 line = f"Key added {added}; if it's a 60-day key it expires about {exp:%a %d %b %Y} ({days} days)"
                 (problems if days < 10 else notes).append(line + (": replace it soon" if days < 10 else ""))
             else:
-                notes.append("Key expiry unknown: set platforms.instagram.token_added in config.yaml")
+                notes.append("Key expiry unknown: set token_added for this account in config.yaml")
         try:
             lim = ig.publishing_limit().get("data", [{}])
             if lim:
@@ -198,15 +205,17 @@ def cmd_health(settings, args):
             problems.append(f"The relay scheduler last ran {int(age.total_seconds() // 60)} minutes ago; restarting it")
         else:
             notes.append(f"Relay scheduler last started {int(age.total_seconds() // 60)} minutes ago")
-    relay.mark(settings, "last_health_at")
+    if settings.is_default_account:
+        relay.mark(settings, "last_health_at")
     log("Health check " + t_now.strftime("%a %d %b %Y %H:%M %Z"))
     for n in notes:
         log("  ok: " + n)
     for p in problems:
         log("  PROBLEM: " + p)
     if problems:
-        write_alert("Daily health check found problems", problems)
-        sys.exit(1)
+        write_alert(f"Daily health check found problems ({settings.account})", problems)
+        return 1
+    return 0
 
 
 def cmd_status(settings, args):
@@ -223,7 +232,7 @@ def cmd_status(settings, args):
 
 
 def cmd_check_setup(settings, args):
-    problems = Instagram(settings).check_ready()
+    problems = get_platform(settings).check_ready()
     if not settings.secret("ANTHROPIC_API_KEY"):
         problems.append("ANTHROPIC_API_KEY not set: agents will reuse the offline content bank instead of writing new posts")
     if settings.get("voice.elevenlabs_voice_id") and not settings.secret("ELEVENLABS_API_KEY"):
@@ -270,7 +279,7 @@ def cmd_rerender(settings, args):
 
 def cmd_verify_instagram(settings, args):
     """Checks the Instagram secrets work, without posting anything."""
-    ig = Instagram(settings)
+    ig = get_platform(settings)
     missing = [p for p in ig.check_ready() if "secret" in p]
     if missing:
         log("Can't check yet: " + "; ".join(missing))
@@ -335,6 +344,7 @@ def main(argv=None):
     ap.add_argument("--config", help="path to config.yaml")
     ap.add_argument("--data", help="data folder (default: data/)")
     ap.add_argument("--live", action="store_true", help="allow live posting (also needs config + AUTOPILOT_LIVE=yes)")
+    ap.add_argument("--account", help="one account from config.yaml (default: every enabled account for week, publish, learn, health and status; axonscape for the rest)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     w = sub.add_parser("week"); w.add_argument("--week"); w.add_argument("--skip-research", action="store_true")
     w.add_argument("--if-missing", action="store_true", help="skip if the week already exists (used by the schedulers)")
@@ -355,9 +365,32 @@ def main(argv=None):
     if args.cmd == "demo" and not args.data:
         args.data = "demo/data"
     settings = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live)
-    {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
-     "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
-     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
+    cmds = {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
+            "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
+            "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo,
+            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health,
+            "research": lambda s, a: research.run(s, log=log)}
+    # These run for every enabled account unless --account names one.
+    per_account = {"week", "publish", "learn", "health", "status"}
+    if args.cmd in per_account and not args.account and args.cmd != "demo":
+        names = config.account_names(settings.raw)
+    else:
+        names = [args.account or config.DEFAULT_ACCOUNT]
+    failed = 0
+    for name in names:
+        s = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live, account=name)
+        if args.cmd == "week" and s.get("derive_from") and s.get("derive_from") not in names and not args.account:
+            log(f"[{name}] skipped: its source account isn't enabled")
+            continue
+        try:
+            rc = cmds[args.cmd](s, args)
+        except SystemExit as e:  # one account's failure shouldn't stop the others
+            rc = e.code if isinstance(e.code, int) else 1
+            if len(names) == 1:
+                raise
+        failed += 1 if isinstance(rc, int) and rc else 0
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

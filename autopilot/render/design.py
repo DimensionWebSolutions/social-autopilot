@@ -1,4 +1,5 @@
-"""Launchpad / Axonscape Instagram design system, rendered with Pillow."""
+"""Brand design systems (Launchpad by Axonscape, Ancient Mind Co), rendered with Pillow.
+set_theme(name) switches colours, display font, logo and footer for an account."""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, re
 
@@ -25,6 +26,42 @@ FD = os.path.join(os.path.dirname(__file__), "fonts") + "/"
 FM = FD
 _cache = {}
 
+THEMES = {
+    "launchpad": {"brand": "launchpad", "by": "by Axonscape", "cta": "Free launch check · link in bio",
+                  "cta_line": "Link in bio  ·  launchpad.axonscape.com", "logo": "a-mark", "fonts": {}},
+    "ancientmind": {
+        "brand": "Ancient Mind Co", "by": "", "cta": "8-minute practices · link in bio",
+        "cta_line": "Link in bio  ·  ancientmindco.gumroad.com", "logo": "moon", "cta_box": False,
+        "colors": {"BG": (16, 20, 32), "INK": (241, 233, 214), "MUTED": (164, 156, 138), "LINE": (52, 58, 78),
+                   "CARD": (26, 31, 47), "DARK": (10, 12, 20), "DARK2": (34, 40, 58), "CYAN": (231, 190, 110),
+                   "VIOLET": (201, 120, 64), "GREEN": (150, 190, 140), "RED": (214, 110, 90),
+                   "REDBG": (60, 36, 36), "GREENBG": (30, 52, 44)},
+        "fonts": {"display": "serif_b", "display_x": "serif_b"},
+    },
+}
+THEME = THEMES["launchpad"]
+_DEFAULT_COLORS = None
+
+
+def set_theme(name):
+    """Switches the whole design system (both this module and the slide templates)."""
+    global THEME, _DEFAULT_COLORS
+    import sys
+    mod = sys.modules[__name__]
+    names = ["BG", "INK", "MUTED", "LINE", "CARD", "DARK", "DARK2", "CYAN", "VIOLET", "RED", "AMBER", "GREEN", "REDBG", "GREENBG"]
+    if _DEFAULT_COLORS is None:
+        _DEFAULT_COLORS = {n: getattr(mod, n) for n in names}
+    THEME = THEMES.get(name or "launchpad", THEMES["launchpad"])
+    colors = dict(_DEFAULT_COLORS, **THEME.get("colors", {}))
+    tmpl = sys.modules.get(__package__ + ".templates")
+    for n, v in colors.items():
+        setattr(mod, n, v)
+        if tmpl is not None and hasattr(tmpl, n):
+            setattr(tmpl, n, v)
+    gradient.__defaults__ = (colors["CYAN"], colors["VIOLET"], 35)
+    _cache.clear()
+    _grad_cache.clear()
+
 
 def font(kind, size):
     size = int(size * SS)
@@ -39,7 +76,10 @@ def font(kind, size):
             "regular": FD + "Inter-Regular.otf",
             "mono": FM + "DejaVuSansMono.ttf",
             "mono_b": FM + "DejaVuSansMono-Bold.ttf",
-        }[kind]
+            "serif": FD + "Caladea-Regular.ttf",
+            "serif_b": FD + "Caladea-Bold.ttf",
+            "serif_i": FD + "Caladea-Italic.ttf",
+        }[THEME.get("fonts", {}).get(kind, kind)]
         _cache[key] = ImageFont.truetype(path, size)
     return _cache[key]
 
@@ -60,6 +100,42 @@ def gradient(w, h, c1=CYAN, c2=VIOLET, angle=35):
 
 
 _grad_cache = {}
+
+THEMES = {
+    "launchpad": {"brand": "launchpad", "by": "by Axonscape", "cta": "Free launch check · link in bio",
+                  "cta_line": "Link in bio  ·  launchpad.axonscape.com", "logo": "a-mark", "fonts": {}},
+    "ancientmind": {
+        "brand": "Ancient Mind Co", "by": "", "cta": "8-minute practices · link in bio",
+        "cta_line": "Link in bio  ·  ancientmindco.gumroad.com", "logo": "moon", "cta_box": False,
+        "colors": {"BG": (16, 20, 32), "INK": (241, 233, 214), "MUTED": (164, 156, 138), "LINE": (52, 58, 78),
+                   "CARD": (26, 31, 47), "DARK": (10, 12, 20), "DARK2": (34, 40, 58), "CYAN": (231, 190, 110),
+                   "VIOLET": (201, 120, 64), "GREEN": (150, 190, 140), "RED": (214, 110, 90),
+                   "REDBG": (60, 36, 36), "GREENBG": (30, 52, 44)},
+        "fonts": {"display": "serif_b", "display_x": "serif_b"},
+    },
+}
+THEME = THEMES["launchpad"]
+_DEFAULT_COLORS = None
+
+
+def set_theme(name):
+    """Switches the whole design system (both this module and the slide templates)."""
+    global THEME, _DEFAULT_COLORS
+    import sys
+    mod = sys.modules[__name__]
+    names = ["BG", "INK", "MUTED", "LINE", "CARD", "DARK", "DARK2", "CYAN", "VIOLET", "RED", "AMBER", "GREEN", "REDBG", "GREENBG"]
+    if _DEFAULT_COLORS is None:
+        _DEFAULT_COLORS = {n: getattr(mod, n) for n in names}
+    THEME = THEMES.get(name or "launchpad", THEMES["launchpad"])
+    colors = dict(_DEFAULT_COLORS, **THEME.get("colors", {}))
+    tmpl = sys.modules.get(__package__ + ".templates")
+    for n, v in colors.items():
+        setattr(mod, n, v)
+        if tmpl is not None and hasattr(tmpl, n):
+            setattr(tmpl, n, v)
+    gradient.__defaults__ = (colors["CYAN"], colors["VIOLET"], 35)
+    _cache.clear()
+    _grad_cache.clear()
 
 
 def grad_tile(w, h):
@@ -199,13 +275,25 @@ class Canvas:
         self.circle(x + w * 0.88, y + h * 0.88, r, VIOLET)
         return w
 
-    def footer(self, cta="Free launch check · link in bio"):
+    def moon(self, x, y, h=34):
+        """Ancient Mind Co mark: a crescent moon over a small flame dot."""
+        r = h * 0.42
+        cx, cy = x + r, y + h * 0.45
+        self.circle(cx, cy, r, CYAN)
+        self.circle(cx + r * 0.45, cy - r * 0.25, r * 0.86, BG)
+        self.circle(cx + r * 0.25, y + h * 0.95, h * 0.07, VIOLET)
+        return r * 2
+
+    def footer(self, cta=None):
+        cta = cta or THEME["cta"]
         y = H - 92
         self.d.line([(self.s(72), self.s(y - 28)), (self.s(W - 72), self.s(y - 28))], fill=self.line, width=self.s(2))
-        lw = self.logo(72, y - 4, 34)
-        self.text(72 + lw + 14, y + 13, "launchpad", font("semi", 30), anchor="lm")
-        self.text(72 + lw + 14 + self.tlen("launchpad", font("semi", 30)) + 10, y + 15, "by Axonscape",
-                  font("regular", 20), fill=self.muted, anchor="lm")
+        lw = (self.moon if THEME.get("logo") == "moon" else self.logo)(72, y - 4, 34)
+        bf = font("serif_b", 30) if THEME.get("logo") == "moon" else font("semi", 30)
+        self.text(72 + lw + 14, y + 13, THEME["brand"], bf, anchor="lm")
+        if THEME.get("by"):
+            self.text(72 + lw + 14 + self.tlen(THEME["brand"], bf) + 10, y + 15, THEME["by"],
+                      font("regular", 20), fill=self.muted, anchor="lm")
         self.text(W - 72, y + 13, cta, font("medium", 22), fill=self.muted, anchor="rm")
 
     def eyebrow(self, x, y, s, fill=None):

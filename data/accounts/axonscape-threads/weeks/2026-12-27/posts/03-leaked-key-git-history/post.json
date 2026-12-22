@@ -1,0 +1,41 @@
+{
+  "id": "03-leaked-key-git-history",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-28T11:30:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "leaked-key-git-history",
+  "title": "Deleted the API key from your code? It's still in Git.",
+  "caption": "You spot an API key in your code. You delete it, commit and move on. Easy mistake to make. 🔑\n\nBut Git keeps history. The key is gone from the latest version, and it can still be found in your earlier commits.\n\nThe fix: revoke the key and replace it.\n\nRevoke the old key with the provider that gave it to you, then create a new one. Once it's revoked, the copy in your history is just a dead string. Keep the new key out of your code.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "general.git",
+    "check.flags",
+    "check.fixes",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/03-leaked-key-git-history/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "03-leaked-key-git-history"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:50.999416+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:50.999481+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

@@ -26,3 +26,12 @@ REGISTRY = {}
 def register(cls):
     REGISTRY[cls.name] = cls
     return cls
+
+
+def get_platform(settings):
+    """The publisher plugin for this account's platform (instagram, facebook, threads)."""
+    from . import facebook, instagram, threads  # noqa: F401  (registers the plugins)
+    name = settings.platform
+    if name not in REGISTRY:
+        raise SystemExit(f"No publisher for platform '{name}'")
+    return REGISTRY[name](settings)

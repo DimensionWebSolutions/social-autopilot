@@ -171,6 +171,30 @@ everything at once, set `AUTOPILOT_LIVE` back to `no`.
 
 ---
 
+## Accounts (added 22 Dec 2026)
+
+The autopilot runs every account listed under `accounts:` in `config.yaml`.
+An account posts only when it's `enabled: true`, its keys are in GitHub secrets,
+and its week is approved (Actions > Run workflow > approve-week with the
+account name, or `approval: auto`).
+
+| Account | Platform | What it posts | Keys (GitHub secrets) |
+|---|---|---|---|
+| `axonscape` | Instagram | 2 posts a day, as before | `IG_USER_ID`, `IG_ACCESS_TOKEN` |
+| `axonscape-threads` | Threads | A Threads copy of each Axonscape post, 90 minutes later: same images, text cut to 500 characters, the real link instead of "link in bio" | `THREADS_USER_ID`, `THREADS_ACCESS_TOKEN` |
+| `ancientmind-facebook` | Facebook Page | 1 post a night at 9 PM IST: quotes, practices, reflections and the journals, in a night-time design | `AMC_FB_PAGE_ID`, `AMC_FB_PAGE_TOKEN` |
+
+Ancient Mind Co quotes come word for word from public-domain books on Project
+Gutenberg (Marcus Aurelius tr. Long, Epictetus, the Bhagavad Gita tr. Arnold,
+the Dhammapada, the Tao Te Ching tr. Legge). The research step downloads them,
+the writer picks from a sample, and the reviewer blocks any quote that isn't
+found word for word in the book.
+
+To add an account: add an entry under `accounts:` (see the examples), its brand
+files under `brands/<name>/` if it has its own brand, and its secrets.
+
+---
+
 ## Changing things
 
 - **Facts**: `brand/facts.yaml`. Every number in a post must be here. When the

@@ -42,6 +42,9 @@ on:
       note:
         description: "redo-posts only: what to change"
         required: false
+      account:
+        description: "Account from config.yaml (empty = axonscape; make-week and publish run every enabled account)"
+        required: false
 
 permissions:
   contents: write
@@ -61,6 +64,7 @@ env:
   AUTOPILOT_LIVE: ${{ secrets.AUTOPILOT_LIVE }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
   ALERT_FILE: ${{ github.workspace }}/../alert.md
+  ACCOUNT: ${{ github.event.inputs.account }}
 
 jobs:
   run:
@@ -102,7 +106,7 @@ jobs:
 
       - name: Make next week
         if: steps.pick.outputs.action == 'make-week'
-        run: python -m autopilot week --if-missing | tee run.log
+        run: python -m autopilot ${ACCOUNT:+--account "$ACCOUNT"} week --if-missing | tee run.log
 
       - name: Rewrite chosen posts
         if: steps.pick.outputs.action == 'redo-posts'
@@ -110,17 +114,17 @@ jobs:
           POSTS: ${{ github.event.inputs.posts }}
           NOTE: ${{ github.event.inputs.note }}
           WEEK: ${{ github.event.inputs.week }}
-        run: python -m autopilot redo --week "$WEEK" --posts "$POSTS" --note "$NOTE"
+        run: python -m autopilot --account "${ACCOUNT:-axonscape}" redo --week "$WEEK" --posts "$POSTS" --note "$NOTE"
 
       - name: Redraw a week's images
         if: steps.pick.outputs.action == 'rerender-week'
         env:
           WEEK: ${{ github.event.inputs.week }}
-        run: python -m autopilot rerender --week "$WEEK"
+        run: python -m autopilot --account "${ACCOUNT:-axonscape}" rerender --week "$WEEK"
 
       - name: Approve a week
         if: steps.pick.outputs.action == 'approve-week'
-        run: python -m autopilot approve --week "${{ github.event.inputs.week }}" --by "${{ github.actor }}"
+        run: python -m autopilot --account "${ACCOUNT:-axonscape}" approve --week "${{ github.event.inputs.week }}" --by "${{ github.actor }}"
 
       - name: Publish what's due
         if: steps.pick.outputs.action == 'publish'
@@ -130,7 +134,7 @@ jobs:
         if: steps.pick.outputs.action == 'publish-now'
         env:
           POST: ${{ github.event.inputs.posts }}
-        run: python -m autopilot --live publish-now --post "$POST"
+        run: python -m autopilot --live --account "${ACCOUNT:-axonscape}" publish-now --post "$POST"
 
       - name: Learn from results
         if: steps.pick.outputs.action == 'learn'
@@ -160,11 +164,11 @@ jobs:
 
       - name: Check setup
         if: steps.pick.outputs.action == 'check-setup'
-        run: python -m autopilot --live check-setup
+        run: python -m autopilot --live --account "${ACCOUNT:-axonscape}" check-setup
 
       - name: Verify the Instagram connection (posts nothing)
         if: steps.pick.outputs.action == 'verify-instagram'
-        run: python -m autopilot verify-instagram
+        run: python -m autopilot --account "${ACCOUNT:-axonscape}" verify-instagram
 
       - name: Demo (dry run, simulated results)
         if: steps.pick.outputs.action == 'demo'
@@ -220,21 +224,27 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          WEEK=$(ls -1 data/weeks | sort | tail -1)
-          if gh issue list -R "$GITHUB_REPOSITORY" --state all --search "Approve posts for the week of ${WEEK} in:title" --json number --jq 'length' | grep -qv '^0$'; then
-            echo "Approval issue for ${WEEK} already exists."; exit 0
-          fi
           BASE=$(python -c "import yaml;print(yaml.safe_load(open('config.yaml'))['platforms']['instagram']['media_base_url'])")
-          {
-            echo "Next week's posts are ready to review."
-            echo
-            echo "![contact sheet](${BASE}weeks/${WEEK}/contact-sheet.jpg)"
-            echo
-            echo "To approve: Actions tab > Social Autopilot > Run workflow > approve-week, week = ${WEEK}."
-            echo
-            echo "Full copy: data/weeks/${WEEK}/summary.md"
-          } > issue.md
-          gh issue create --title "Approve posts for the week of ${WEEK}" --body-file issue.md
+          for DIR in data $(ls -d data/accounts/* 2>/dev/null); do
+            [ -d "$DIR/weeks" ] || continue
+            WEEK=$(ls -1 "$DIR/weeks" | sort | tail -1)
+            [ -n "$WEEK" ] || continue
+            grep -lq '"status": "ready"' "$DIR"/weeks/"$WEEK"/posts/*/post.json 2>/dev/null || continue
+            if [ "$DIR" = data ]; then NAME=axonscape; TITLE="Approve posts for the week of ${WEEK}"; PREFIX=""
+            else NAME=$(basename "$DIR"); TITLE="Approve ${NAME} posts for the week of ${WEEK}"; PREFIX="accounts/${NAME}/"; fi
+            if gh issue list -R "$GITHUB_REPOSITORY" --state all --search "\"${TITLE}\" in:title" --json title --jq ".[] | select(.title == \"${TITLE}\") | .title" | grep -q .; then
+              echo "Approval issue for ${NAME} ${WEEK} already exists."; continue
+            fi
+            {
+              echo "${NAME}: next week's posts are ready to review."
+              echo
+              [ -f "$DIR/weeks/${WEEK}/contact-sheet.jpg" ] && echo "![contact sheet](${BASE}${PREFIX}weeks/${WEEK}/contact-sheet.jpg)" && echo
+              echo "To approve: Actions tab > Social Autopilot > Run workflow > approve-week, week = ${WEEK}, account = ${NAME}."
+              echo
+              echo "Full copy: ${DIR}/weeks/${WEEK}/"
+            } > issue.md
+            gh issue create -R "$GITHUB_REPOSITORY" --title "${TITLE}" --body-file issue.md
+          done
 
   # Puts rendered images and videos online, where Instagram downloads them from.
   pages:
@@ -248,7 +258,12 @@ jobs:
         with:
           ref: ${{ github.ref }}
       - run: git pull --ff-only
-      - run: mkdir -p site && cp -r data/weeks site/weeks && touch site/.nojekyll
+      - run: |
+          mkdir -p site && cp -r data/weeks site/weeks && touch site/.nojekyll
+          for d in data/accounts/*/; do
+            [ -d "$d/weeks" ] || continue
+            n=$(basename "$d"); mkdir -p "site/accounts/$n"; cp -r "$d/weeks" "site/accounts/$n/weeks"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

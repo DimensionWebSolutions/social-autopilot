@@ -83,3 +83,78 @@ research:
     - https://launchpad.axonscape.com/pricing
     - https://launchpad.axonscape.com/report
     - https://launchpad.axonscape.com/changelog
+
+# ---------------------------------------------------------------------------
+# Accounts. "axonscape" is the original account and uses the settings above
+# and the data/ folder. Every other account keeps its posts in
+# data/accounts/<name>/, takes its own `overrides` on top of the settings above,
+# and reads its keys from the GitHub secrets named under `secrets`.
+# An account only posts when enabled: true AND its week is approved.
+accounts:
+  axonscape:
+    enabled: true
+
+  # Threads copies of each Axonscape Instagram post (same images, shorter text,
+  # real link instead of "link in bio"), 90 minutes after the Instagram post.
+  axonscape-threads:
+    enabled: false          # turn on once THREADS_* secrets are added
+    platform: threads
+    derive_from: axonscape
+    slot_offset_minutes: 90
+    approval: manual
+    secrets: {user_id: THREADS_USER_ID, token: THREADS_ACCESS_TOKEN}
+
+  # The Ancient Mind co Facebook Page: one post a night, quotes checked word for
+  # word against public-domain books, plus practices and the journals.
+  ancientmind-facebook:
+    enabled: false          # turn on once AMC_FB_* secrets are added
+    platform: facebook
+    approval: manual
+    secrets: {page_id: AMC_FB_PAGE_ID, token: AMC_FB_PAGE_TOKEN}
+    overrides:
+      brand:
+        facts_file: brands/ancientmind/facts.yaml
+        library_file: brands/ancientmind/library.yaml
+        facts_max_age_days: 60
+        theme: ancientmind
+        max_hashtags: 5
+        core_tags: ["#ancientwisdom", "#innerlife"]
+        hashtag_rule: "2-3 topic hashtags (2 brand hashtags are added automatically)."
+        writer_role: >-
+          You write calm, warm Facebook posts for Ancient Mind Co, a small brand of
+          printable journals drawn from Stoic, Buddhist, Taoist and Sanskrit wisdom.
+        planner_role: You plan a small philosophy brand's Facebook Page posts.
+        checker_role: >-
+          You check posts for a small philosophy and journaling brand. Be strict about
+          product claims and respectful treatment of every tradition; relaxed about style.
+        planner_notes: >-
+          Pillars: quote (a word-for-word passage from the quote bank, shown on a quote
+          slide, with a short reflection in the caption), practice (an 8-minute practice in
+          our own words), reflection (a question to sit with), journal (the free starter or
+          the 30-day journal). Treat every tradition and religion with respect; never mock,
+          rank or dispute a faith. No health or medical claims.
+        voice: >-
+          Calm, warm and plain, like a friend who reads philosophy. Short sentences.
+          At most one emoji. Never preachy, never a guru. Respect every tradition.
+          Every product claim must come from the facts file. End with the call to action.
+        blocked_phrases: ["cure", "anxiety disorder", "depression", "guaranteed"]
+        allowed_domains: [ancientmindco.gumroad.com]
+        quote_sources:
+          - {id: aurelius-long, author: Marcus Aurelius, expect: Marcus Aurelius,
+             url: "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"}
+          - {id: epictetus, author: Epictetus, expect: Epictetus,
+             url: "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"}
+          - {id: gita-arnold, author: Bhagavad Gita, expect: Arnold,
+             url: "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"}
+          - {id: dhammapada, author: The Dhammapada, expect: Dhammapada,
+             url: "https://www.gutenberg.org/cache/epub/2017/pg2017.txt"}
+          - {id: tao-legge, author: Lao Tzu, expect: Tao,
+             url: "https://www.gutenberg.org/cache/epub/216/pg216.txt"}
+      schedule:
+        slots: ["21:00"]
+        formats: {single: 5, carousel: 2}
+        pillars: {quote: 0.4, practice: 0.25, reflection: 0.2, journal: 0.15}
+        repeat_after_weeks: 4
+      research:
+        sources: ["https://ancientmindco.gumroad.com/"]
+

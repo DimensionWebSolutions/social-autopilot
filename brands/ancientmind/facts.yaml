@@ -1,0 +1,32 @@
+# Approved facts for Ancient Mind Co posts (Facebook Page "Ancient Mind co").
+# Every product claim in a post must come from here. Quotations don't go here:
+# they come word for word from the public-domain books in config.yaml
+# (quote_sources), and the reviewer checks each one against the book.
+#
+# Read from the public store page ancientmindco.gumroad.com (copy dated
+# 21 Nov 2026). Prices weren't shown on that page, so posts name no prices.
+# The research agent re-reads the store page each week and proposes changes.
+
+brand:
+  name: Ancient Mind Co
+  url: ancientmindco.gumroad.com
+  handle: "Ancient Mind co"
+  cta: "Free 7-night starter journal: ancientmindco.gumroad.com"
+
+facts:
+  - id: store.tagline
+    text: "Ancient wisdom for modern nights. Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day."
+    source: ancientmindco.gumroad.com
+    checked: 2026-11-21
+  - id: product.starter
+    text: The 7-Night Inner Life Starter is a free printable journal.
+    source: ancientmindco.gumroad.com
+    checked: 2026-11-21
+  - id: product.journal
+    text: "The Inner Life Journal: 30 Days of Stoic & Eastern Wisdom is a printable PDF journal."
+    source: ancientmindco.gumroad.com
+    checked: 2026-11-21
+  - id: store.where
+    text: Both journals are on the Ancient Mind Co store at ancientmindco.gumroad.com.
+    source: ancientmindco.gumroad.com
+    checked: 2026-11-21

@@ -1,0 +1,41 @@
+{
+  "id": "06-missing-health-check",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2026-12-29T22:00:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "missing-health-check",
+  "title": "85% had no health check URL",
+  "caption": "If your app went down right now, how would you find out? 🩺\n\nA health check URL is a small page that answers OK when the app is running. Uptime monitors visit it, so they can tell when the app isn't.\n\nOn 19 December 2026, we ran Launchpad's launch check on 222 public AI-built apps. 85% had no health check URL.\n\nTwo honest notes. A public repo isn't always a launched app. And the check reads code only, so it can't see settings made in a dashboard.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "study.health",
+    "study.method",
+    "study.caveat",
+    "general.health"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/06-missing-health-check/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "06-missing-health-check"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.001579+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.001682+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

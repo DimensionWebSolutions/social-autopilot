@@ -1,0 +1,45 @@
+{
+  "id": "02-launch-check-demo",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-27T22:00:00+05:30",
+  "format": "reel",
+  "pillar": "product",
+  "topic": "launch-check-demo",
+  "title": "Is your app ready to launch? Find out in about 30 seconds.",
+  "caption": "Is your AI-built app ready to launch? You can find out in about 30 seconds. ⏱️\n\nOpen a terminal and run:\nnpx @axonscape/launchpad launch-check\n\nRun this way, the check happens on your own computer and uploads nothing. It's free, and you don't need an account.\n\nEvery finding comes with a fix. You also get one request to copy and paste into the AI tool that built your app. So if you built it by chatting, you can start fixing it the same way.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "check.speed",
+    "check.free",
+    "check.cli",
+    "check.fixes"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "media_rel": "weeks/2026-12-27/posts/02-launch-check-demo/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "02-launch-check-demo"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:50.998587+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:50.998666+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

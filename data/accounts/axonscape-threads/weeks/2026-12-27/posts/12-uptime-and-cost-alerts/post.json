@@ -1,0 +1,40 @@
+{
+  "id": "12-uptime-and-cost-alerts",
+  "week": "2026-12-27",
+  "n": 12,
+  "when": "2027-01-01T22:00:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "uptime-and-cost-alerts",
+  "title": "Know when your app goes down or a free tier is running out",
+  "caption": "Two messages worth getting early: \"your app is down\" and \"your free tier is almost used up.\" 🔔\n\nLaunchpad can send you both.\n\nUptime checks run every 5 minutes. If your app stops responding, you get an alert by email, Slack or Discord. Pick the one you actually read.\n\nOn paid plans, Cost guard shows this month's bill across your providers in one place. It also warns you before a provider's free tier runs out, so you have time to decide what to do next.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "monitor.uptime",
+    "monitor.cost",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "weeks/2026-12-27/posts/12-uptime-and-cost-alerts/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "12-uptime-and-cost-alerts"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.006207+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.006332+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

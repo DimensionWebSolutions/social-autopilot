@@ -1,0 +1,44 @@
+{
+  "id": "09-plan-before-deploy",
+  "week": "2026-12-27",
+  "n": 9,
+  "when": "2026-12-31T11:30:00+05:30",
+  "format": "reel",
+  "pillar": "product",
+  "topic": "plan-before-deploy",
+  "title": "See everything it will create before it creates anything",
+  "caption": "Before a tool sets things up on your accounts, you should get to see the list. 👀\n\nSo Launchpad works in two steps.\n\nFirst, run `launchpad plan`. It previews every service it will create, and which of your accounts each one goes on. Nothing changes yet.\n\nRead it through. When you're happy, run `launchpad up` and it creates what you saw.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [],
+  "fact_ids": [
+    "deploy.plan",
+    "deploy.services",
+    "check.free"
+  ],
+  "slides": [],
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "media_rel": "weeks/2026-12-27/posts/09-plan-before-deploy/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "09-plan-before-deploy"
+  },
+  "written_by": "crosspost",
+  "made_at": "2026-12-22T23:01:51.004013+05:30",
+  "review": {
+    "at": "2026-12-22T23:01:51.004085+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

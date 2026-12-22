@@ -12,7 +12,8 @@ import random
 from datetime import datetime, timedelta
 from statistics import mean
 
-from ..platforms.instagram import Instagram, InstagramError
+from ..platforms.base import get_platform
+from ..platforms.instagram import InstagramError
 from ..store import Store, now, read_json, write_json
 
 MIN_AGE_HOURS = 48
@@ -38,7 +39,7 @@ def simulated_metrics(post):
 
 def run(settings, simulate=False, log=print):
     store = Store(settings)
-    ig = Instagram(settings)
+    ig = get_platform(settings)
     t_now = now(settings)
     fresh = 0
     for pd, post in store.all_posts():
