@@ -53,11 +53,12 @@ def write_ai(settings, llm, facts, item, examples, fix_notes=None):
 Brief: {json.dumps({k: item.get(k) for k in ('format', 'pillar', 'title', 'angle', 'fact_ids')})}
 Format rules: {item['format']} post, {SLIDE_COUNT[item['format']]}. Images are 1080x1350.
 Slide templates you can use (field "t"):
-- hook: eyebrow, title, optional sub, optional items [["check"|"x", text]] (max 3), optional chip
+- hook: eyebrow, title, optional sub, optional items [["check"|"x", text]] (max 3), optional chip.
+  Use "check" for anything good or reassuring (even when worded "No markup"), "x" only for a problem.
 - stat: eyebrow, big (a figure like "22%"), label, optional note
 - myth: myth, fact
 - tip: eyebrow, num ("01".."09" or ""), title, body
-- rows: eyebrow, title, rows [[figure, label]] (max 4), optional note
+- rows: eyebrow, title, rows [[figure, label]] (max 4, figure at most 12 characters), optional note
 - cta: title, lines (max 3)
 Wrap 1-3 key words of each title or label in [[double brackets]] to draw them in the brand gradient.
 Keep slide titles under 60 characters and bodies under 110.

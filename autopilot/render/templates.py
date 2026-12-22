@@ -123,14 +123,23 @@ def t_rows(c, s, n):
     c.eyebrow(M, 92, s.get("eyebrow", ""))
     c.accent_bar(M, 200)
     y = 240 + c.rich(M, 240, s["title"], font("display", 64), CW, lh=1.1) + 50
-    for big, label in s["rows"]:
+    rows = s["rows"]
+    # size the left column so the widest figure fits, shrinking it if needed
+    bsize = 64
+    while bsize > 34 and max(c.tlen(b, font("display_x", bsize)) for b, _ in rows) > 300:
+        bsize -= 4
+    col = max(190, max(c.tlen(b, font("display_x", bsize)) for b, _ in rows)) + 60
+    ok = True
+    for big, label in rows:
+        lsize, lh_, fits = _fit(c, label, "medium", [32, 28, 26, 24], CW - col - 60, 80, lh=1.25)
+        ok = ok and fits
         c.rect(M, y, CW, 128, fill=CARD, outline=LINE, r=18)
-        c.grad_text(M + 32, y + 64, big, font("display_x", 64), anchor="lm")
-        c.rich(M + 250, y + 46, label, font("medium", 32), CW - 290, lh=1.25)
+        c.grad_text(M + 32, y + 64, big, font("display_x", bsize), anchor="lm")
+        c.rich(M + 32 + col, y + 64 - lh_ / 2, label, font("medium", lsize), CW - col - 60, lh=1.25)
         y += 148
     if s.get("note"):
         y += c.rich(M, y + 10, s["note"], font("regular", 24), CW, lh=1.4, fill=c.muted)
-    return y <= BOTTOM
+    return ok and y <= BOTTOM
 
 
 def t_cta(c, s, n):
