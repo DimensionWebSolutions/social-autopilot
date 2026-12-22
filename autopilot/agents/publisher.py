@@ -20,7 +20,7 @@ def media_urls(settings, post):
     return [base + rel + f for f in post["files"]]
 
 
-def run(settings, simulate=False, log=print):
+def run(settings, simulate=False, log=print, only=None):
     """simulate=True (demo only) marks posts as posted with fake ids so the
     analyst can be shown end to end. It never touches the network."""
     store = Store(settings)
@@ -36,10 +36,12 @@ def run(settings, simulate=False, log=print):
     for pd, post in store.all_posts():
         if post.get("status") != "approved":
             continue
-        when = datetime.fromisoformat(post["when"])
-        if when > t_now:
+        if only and post["id"] != only:
             continue
-        if t_now - when > timedelta(hours=LATE_WINDOW_HOURS) and not simulate:
+        when = datetime.fromisoformat(post["when"])
+        if when > t_now and not only:
+            continue
+        if t_now - when > timedelta(hours=LATE_WINDOW_HOURS) and not simulate and not only:
             post["status"] = "missed"
             store.save_post(pd, post)
             log(f"  publisher: post {post['id']} missed its slot by more than {LATE_WINDOW_HOURS} h; skipped")

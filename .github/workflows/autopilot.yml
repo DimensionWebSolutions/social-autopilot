@@ -22,13 +22,13 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, redo-posts, rerender-week, publish, learn, check-setup, verify-instagram, demo]
+        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, check-setup, verify-instagram, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
         required: false
       posts:
-        description: "redo-posts only: post numbers to rewrite, like 3,12"
+        description: "redo-posts: post numbers like 3,12. publish-now: one post id, like 14-example-score-35"
         required: false
       note:
         description: "redo-posts only: what to change"
@@ -104,6 +104,12 @@ jobs:
       - name: Publish what's due
         if: steps.pick.outputs.action == 'publish'
         run: python -m autopilot --live publish
+
+      - name: Publish one post now
+        if: steps.pick.outputs.action == 'publish-now'
+        env:
+          POST: ${{ github.event.inputs.posts }}
+        run: python -m autopilot --live publish-now --post "$POST"
 
       - name: Learn from results
         if: steps.pick.outputs.action == 'learn'

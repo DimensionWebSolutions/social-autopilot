@@ -78,6 +78,15 @@ def cmd_publish(settings, args):
     publisher.run(settings, simulate=args.simulate, log=log)
 
 
+def cmd_publish_now(settings, args):
+    """Posts one approved post right away, ahead of its slot (it won't post again later)."""
+    log("Mode: LIVE" if settings.is_live else "Mode: dry run (nothing is sent to Instagram)")
+    done = publisher.run(settings, log=log, only=args.post)
+    if not done:
+        log(f"Nothing posted: {args.post} isn't an approved post that's waiting.")
+        sys.exit(1)
+
+
 def cmd_learn(settings, args):
     analyst.run(settings, simulate=args.simulate, log=log)
 
@@ -219,6 +228,7 @@ def main(argv=None):
     sub.add_parser("research")
     sub.add_parser("refresh-token")
     sub.add_parser("verify-instagram")
+    pn = sub.add_parser("publish-now"); pn.add_argument("--post", required=True)
     rr = sub.add_parser("rerender"); rr.add_argument("--week", required=True)
     r = sub.add_parser("redo"); r.add_argument("--week", required=True); r.add_argument("--posts", required=True); r.add_argument("--note")
     args = ap.parse_args(argv)
@@ -227,7 +237,7 @@ def main(argv=None):
     settings = config.load(args.config, (config.ROOT / args.data) if args.data else None, live=args.live)
     {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
      "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
-     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "rerender": cmd_rerender, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
+     "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo, "publish-now": cmd_publish_now, "rerender": cmd_rerender, "research": lambda s, a: research.run(s, log=log)}[args.cmd](settings, args)
 
 
 if __name__ == "__main__":
