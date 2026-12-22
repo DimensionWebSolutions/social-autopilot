@@ -1,0 +1,49 @@
+{
+  "id": "06-seven-night-starter",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2027-01-01T21:00:00+05:30",
+  "format": "single",
+  "pillar": "journal",
+  "topic": "seven-night-starter",
+  "title": "No big resolution. Just seven nights.",
+  "caption": "The new year can arrive with a long list of things to fix. You don't have to pick one up. 🌙\n\nIf you'd like a smaller way to begin, we made the 7-Night Inner Life Starter. It's a free printable journal from Ancient Mind Co, where we draw on Stoic, Buddhist, Taoist and Sanskrit wisdom.\n\nSeven nights. Some paper. A pen you like.\n\nWe won't promise you a new self by the end of it. It's simply a quiet place to start.\n\nPrint it and begin tonight. Or on Thursday. Or whenever the house finally goes still. Any night can be the first one.\n\nYou'll find it on our store at the address below.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#journaling",
+    "#newyear",
+    "#eveningroutine",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "product.starter",
+    "store.where"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "A small way to begin",
+      "title": "No big resolution. Just [[seven nights.]]",
+      "sub": "The 7-Night Inner Life Starter is a free printable journal. Print it and begin tonight, or any night.",
+      "chip": "ancientmindco.gumroad.com"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:11:17.056561+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:11:38.373641+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

@@ -1,0 +1,91 @@
+{
+  "id": "01-quiet-breath-sitting",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T21:00:00+05:30",
+  "format": "carousel",
+  "pillar": "practice",
+  "topic": "quiet-breath-sitting",
+  "title": "8 minutes of quiet for the in-between days",
+  "caption": "The week between holidays has no shape. Give tonight eight minutes of one. 🌙\n\nThis is a simple sit, in our own words, inspired by Buddhist sitting practice:\n\n• 1 minute to settle in\n• 3 minutes with the breath\n• 3 minutes noticing thoughts, and coming back\n• 1 minute for one kind wish\n\nA chair is fine. So is the edge of the bed. You don't need an empty mind, or a tidy room.\n\nIf you drift off into leftovers and plans, that's all right. Noticing you've wandered is part of the practice. Then you come back, as many times as you need.\n\nSave this for tomorrow night, so the steps are there when the house goes quiet.\n\nAnd if you'd like something to print and keep nearby, our 7-Night Inner Life Starter is free.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#buddhism",
+    "#meditation",
+    "#mindfulness",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "store.tagline",
+    "product.starter",
+    "store.where"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "For the in-between days",
+      "title": "The week between holidays has [[no shape.]]",
+      "sub": "Give tonight eight minutes of one."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Minute 1",
+      "num": "01",
+      "title": "[[Settle in]]",
+      "body": "Sit somewhere comfortable. Rest your hands. Let the day be finished, even if the list isn't."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Minutes 2 to 4",
+      "num": "02",
+      "title": "Notice the [[breath]]",
+      "body": "Feel it come in. Feel it go out. No need to change it. Just keep it company."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Minutes 5 to 7",
+      "num": "03",
+      "title": "Notice thoughts, and [[return]]",
+      "body": "A thought will come. Notice it, let it be, and come back to the breath. Repeat, gently."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Minute 8",
+      "num": "04",
+      "title": "Close with one [[kind wish]]",
+      "body": "Think of someone, or yourself. Quietly say: may you be well. Then get up slowly."
+    },
+    {
+      "t": "cta",
+      "title": "Save this for [[tomorrow night.]]",
+      "lines": [
+        "Eight minutes, four small steps",
+        "Free 7-night starter journal",
+        "ancientmindco.gumroad.com"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:10:45.887674+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:11:27.997146+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

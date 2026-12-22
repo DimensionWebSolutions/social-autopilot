@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "week": "2026-12-27",
+    "post": "01-quiet-breath-sitting",
+    "topic": "quiet-breath-sitting",
+    "pillar": "practice",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "02-stoic-what-is-ours",
+    "topic": "stoic-what-is-ours",
+    "pillar": "quote",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "03-unnoticed-kindness",
+    "topic": "unnoticed-kindness",
+    "pillar": "reflection",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "04-taoist-softness",
+    "topic": "taoist-softness",
+    "pillar": "quote",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "05-year-end-evening-review",
+    "topic": "year-end-evening-review",
+    "pillar": "practice",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "06-seven-night-starter",
+    "topic": "seven-night-starter",
+    "pillar": "journal",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "07-sanskrit-steady-action",
+    "topic": "sanskrit-steady-action",
+    "pillar": "quote",
+    "format": "single"
+  }
+]

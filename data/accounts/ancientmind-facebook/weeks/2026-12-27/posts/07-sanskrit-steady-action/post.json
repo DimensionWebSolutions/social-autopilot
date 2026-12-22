@@ -1,0 +1,47 @@
+{
+  "id": "07-sanskrit-steady-action",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2027-01-02T21:00:00+05:30",
+  "format": "single",
+  "pillar": "quote",
+  "topic": "sanskrit-steady-action",
+  "title": "Day two: do the small thing anyway",
+  "caption": "The second day is quieter than the first. The newness has worn off a little, and the small task is still there, waiting.\n\nThese lines come from the Bhagavad Gita, a sacred text that many Hindus read, recite and live by today. They finish a thought: just before them, Krishna speaks of the person who does the work that is theirs to do, without seeking gain from it. That person, he says, is both sanyasi (one who renounces) and yogi.\n\nThere is a lot in that verse, and we're only sitting with one part of it. Setting a hand to the task.\n\nSo pick one small thing today. Wash the cup. Write the line. Answer the letter. Do it with care, and let the result be whatever it will be. 🌿\n\nIf you'd like some company, we share Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#bhagavadgita",
+    "#journaling",
+    "#dailypractice",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "store.tagline"
+  ],
+  "slides": [
+    {
+      "t": "quote",
+      "quote": "Is Sanyasi and Yogi--both in one And he is neither who lights not the flame Of sacrifice, nor setteth hand to task.",
+      "author": "Bhagavad Gita",
+      "cite": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata), tr. Sir Edwin Arnold"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:11:25.598813+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:11:40.839803+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

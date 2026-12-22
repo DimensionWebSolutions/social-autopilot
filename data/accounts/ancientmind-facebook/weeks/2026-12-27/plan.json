@@ -1,0 +1,110 @@
+{
+  "week": "2026-12-27",
+  "made_at": "2026-12-22T23:10:38.253297+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "quote": 0.4,
+    "practice": 0.25,
+    "reflection": 0.2,
+    "journal": 0.15
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2026-12-27T21:00:00+05:30",
+      "format": "carousel",
+      "pillar": "practice",
+      "topic": "quiet-breath-sitting",
+      "title": "8 minutes of quiet for the in-between days",
+      "angle": "Step-by-step carousel in our own words, inspired by Buddhist sitting practice. Hook: 'The week between holidays has no shape. Give tonight eight minutes of one.' Slides: settle in (1 min), notice the breath (3 min), notice thoughts and return (3 min), close with one kind wish (1 min). End with a prompt to save it for tomorrow night. Make no health or sleep claims.",
+      "fact_ids": [
+        "store.tagline"
+      ],
+      "source": "ai",
+      "why": "A timed practice suits swipeable steps, and it opens the week with the brand's 8-minute promise."
+    },
+    {
+      "n": 2,
+      "when": "2026-12-28T21:00:00+05:30",
+      "format": "single",
+      "pillar": "quote",
+      "topic": "stoic-what-is-ours",
+      "title": "What is yours to carry tonight?",
+      "angle": "Choose a word-for-word Stoic passage from the quote bank on what is and isn't in our control, and show it with its attribution on the quote slide. The caption opens with a small everyday scene, such as replaying a conversation at 9pm, then reflects briefly on setting down one thing that isn't ours.",
+      "fact_ids": [
+        "store.tagline"
+      ],
+      "source": "ai",
+      "why": "A short, relatable quote suits a single image and moves from Sunday's Buddhist theme to a Stoic one."
+    },
+    {
+      "n": 3,
+      "when": "2026-12-29T21:00:00+05:30",
+      "format": "single",
+      "pillar": "reflection",
+      "topic": "unnoticed-kindness",
+      "title": "Who made your year lighter without knowing it?",
+      "angle": "Put one question on a plain background. The caption invites readers to picture one person and one specific moment, then share a first name or a single word in the comments if they wish. Keep it gentle, with no pressure to reply.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "An easy, personal question invites comments and brings warmth between two quote posts."
+    },
+    {
+      "n": 4,
+      "when": "2026-12-30T21:00:00+05:30",
+      "format": "single",
+      "pillar": "quote",
+      "topic": "taoist-softness",
+      "title": "The case for not forcing it",
+      "angle": "Choose a word-for-word Taoist passage from the quote bank on softness, water or yielding, and show it with its attribution on the quote slide. The caption opens with a contrast: this week is full of talk about pushing harder, and here is a quieter voice. Close by asking where readers could ease their grip by one notch.",
+      "fact_ids": [
+        "store.tagline"
+      ],
+      "source": "ai",
+      "why": "It offers a calm counterpoint to resolution season and adds a third tradition to the week."
+    },
+    {
+      "n": 5,
+      "when": "2026-12-31T21:00:00+05:30",
+      "format": "carousel",
+      "pillar": "practice",
+      "topic": "year-end-evening-review",
+      "title": "Before midnight: an 8-minute review of your year",
+      "angle": "Carousel in our own words, inspired by Stoic self-examination. Hook: 'Before the countdown, three honest questions.' Slides: get pen and paper (1 min), what did I do well? (2 min), what would I do differently? (2 min), what am I ready to leave here? (2 min), write one line to carry forward (1 min). Keep the tone fair and kind, not self-critical.",
+      "fact_ids": [
+        "store.tagline"
+      ],
+      "source": "ai",
+      "why": "The New Year's Eve timing makes it useful that night, and the written review differs clearly from Sunday's breath practice."
+    },
+    {
+      "n": 6,
+      "when": "2027-01-01T21:00:00+05:30",
+      "format": "single",
+      "pillar": "journal",
+      "topic": "seven-night-starter",
+      "title": "No big resolution. Just seven nights.",
+      "angle": "Introduce the free 7-Night Inner Life Starter as a small way to begin the year. Say plainly that it is a free printable journal and give the store address, ancientmindco.gumroad.com. Invite readers to print it and begin tonight or any night. Promise no results and don't describe contents beyond the approved facts.",
+      "fact_ids": [
+        "product.starter",
+        "store.where"
+      ],
+      "source": "ai",
+      "why": "New Year's Day is a natural time to start a journal, and a free offer is an easy first step for the week's only product post."
+    },
+    {
+      "n": 7,
+      "when": "2027-01-02T21:00:00+05:30",
+      "format": "single",
+      "pillar": "quote",
+      "topic": "sanskrit-steady-action",
+      "title": "Day two: do the small thing anyway",
+      "angle": "Choose a word-for-word passage from a Sanskrit text in the quote bank on action, effort or steadiness, and show it with its source on the quote slide. The caption opens with 'The second day is quieter than the first', then reflects on doing one small task with care and without fixing on the outcome. Treat the text respectfully as part of a living tradition.",
+      "fact_ids": [
+        "store.tagline"
+      ],
+      "source": "ai",
+      "why": "It closes the week with a fourth tradition and follows the New Year's start with a theme of steadiness. The final mix is 3 quotes, 2 practices, 1 reflection and 1 journal, the closest whole-post fit to the weights."
+    }
+  ]
+}

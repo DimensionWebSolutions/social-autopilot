@@ -1,0 +1,46 @@
+{
+  "id": "03-unnoticed-kindness",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-29T21:00:00+05:30",
+  "format": "single",
+  "pillar": "reflection",
+  "topic": "unnoticed-kindness",
+  "title": "Who made your year lighter without knowing it?",
+  "caption": "Some people help us and never find out. 🌿\n\nTake a slow breath and picture one person who made your year lighter. Maybe a friend. Maybe a neighbor, or someone whose name you never learned.\n\nNow picture one specific moment. Where were you? What did they say or do? It can be very small. A door held open. A message that came on the right day.\n\nStay with it for a little while. There's nothing you need to do with it.\n\nIf you'd like to, leave a first name or a single word in the comments. If you'd rather keep it to yourself, that's just as good.\n\nAnd if you'd like a quiet place to write it down, our starter journal is free and printable.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#gratitude",
+    "#reflection",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "product.starter",
+    "store.where"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "A quiet question",
+      "title": "Who made your year [[lighter]] without knowing it?"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:10:57.287455+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:11:31.475044+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

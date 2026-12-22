@@ -1,0 +1,48 @@
+{
+  "id": "02-stoic-what-is-ours",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-28T21:00:00+05:30",
+  "format": "single",
+  "pillar": "quote",
+  "topic": "stoic-what-is-ours",
+  "title": "What is yours to carry tonight?",
+  "caption": "It's 9pm. The dishes are done, and you're replaying a conversation from this afternoon. What you said. What they might have meant by that pause.\n\nEpictetus offers a picture for nights like this: an actor in a play. We don't choose the drama, or how long it runs. Our part is to play the role we're given, as well as we can.\n\nSo the kind word you could offer tomorrow is yours. What they thought of you on the drive home isn't.\n\nMaybe tonight, name one thing that was never yours to carry. Write it down, and let the page hold it for a while. 🌙\n\nThat's the spirit of what we make: Stoic, Buddhist, Taoist and Sanskrit practices you can do in 8 minutes a day.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#stoicism",
+    "#epictetus",
+    "#journaling",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "store.tagline",
+    "product.starter"
+  ],
+  "slides": [
+    {
+      "t": "quote",
+      "quote": "Remember that you are an actor in a drama of such sort as the Author chooses—if short, then in a short one; if long, then in a long one.",
+      "author": "Epictetus",
+      "cite": "The Enchiridion, tr. Thomas Wentworth Higginson"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:10:53.676963+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:11:30.382005+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
