@@ -1,0 +1,27 @@
+{
+  "aurelius-long": {
+    "author": "Marcus Aurelius",
+    "cite": "Thoughts of Marcus Aurelius Antoninus, tr. George Long",
+    "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"
+  },
+  "epictetus": {
+    "author": "Epictetus",
+    "cite": "The Enchiridion, tr. Thomas Wentworth Higginson",
+    "url": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"
+  },
+  "gita-arnold": {
+    "author": "Bhagavad Gita",
+    "cite": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata), tr. Sir Edwin Arnold",
+    "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"
+  },
+  "dhammapada": {
+    "author": "The Dhammapada",
+    "cite": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists, tr. F. Max Müller",
+    "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt"
+  },
+  "tao-legge": {
+    "author": "Lao Tzu",
+    "cite": "The Tao Teh King, or the Tao and its Characteristics, tr. James Legge",
+    "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+  }
+}

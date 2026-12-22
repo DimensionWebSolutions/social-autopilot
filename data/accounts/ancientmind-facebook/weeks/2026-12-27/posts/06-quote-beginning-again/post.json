@@ -1,0 +1,77 @@
+{
+  "id": "06-quote-beginning-again",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2027-01-01T21:00:00+05:30",
+  "format": "reel",
+  "pillar": "quote",
+  "topic": "quote-beginning-again",
+  "title": "The first night of the year deserves a slow sentence",
+  "caption": "The first night of the year can feel loud, even when the house is quiet. So many plans. So much to become by morning.\n\nHere is a slower sentence, from James Legge's translation of the Tao Teh King:\n\n\"He in the unchanging excellence arrayed, Endless return to man's first state has made.\"\n\nThe wording is old, so give it a second read. The word we keep coming back to is \"return\". Perhaps a beginning isn't always a leap forward. Sometimes it's a quiet way back to something simple.\n\nSo start small tonight. One slow breath. One honest line on paper. If you miss tomorrow, you can return the night after.\n\nIf you'd like a gentle place to begin, our starter journal is free to print. 🌙\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#TaoTehKing",
+    "#LaoTzu",
+    "#NewYearReflection",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "product.starter",
+    "store.where"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "New Year's night",
+      "title": "The first night deserves a [[slow sentence]]",
+      "sub": "Stay for one old line from the Tao Teh King."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Before you read",
+      "num": "",
+      "title": "Let the year [[wait]] a moment",
+      "body": "Nothing to fix tonight. Just one breath, and a few old words."
+    },
+    {
+      "t": "quote",
+      "quote": "He in the unchanging excellence arrayed, Endless return to man's first state has made.",
+      "author": "Lao Tzu",
+      "cite": "The Tao Teh King, or the Tao and its Characteristics, tr. James Legge"
+    },
+    {
+      "t": "cta",
+      "title": "Begin [[small]] tonight",
+      "lines": [
+        "Free 7-night starter journal",
+        "Printable, for quiet evenings",
+        "ancientmindco.gumroad.com"
+      ]
+    }
+  ],
+  "voiceover": "The first night of the year. One slow sentence, from the Tao Teh King. He in the unchanging excellence arrayed, endless return to man's first state has made. Begin small tonight. The free starter journal is waiting.",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:07:31.225021+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:07:47.163799+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 13.2,
+  "voiceover_used": false
+}

@@ -1,0 +1,82 @@
+{
+  "id": "05-free-seven-night-starter",
+  "week": "2026-12-27",
+  "n": 5,
+  "when": "2026-12-31T21:00:00+05:30",
+  "format": "carousel",
+  "pillar": "journal",
+  "topic": "free-seven-night-starter",
+  "title": "No big resolution. Just seven nights.",
+  "caption": "January can feel like a test. New year, new you, all by Monday. 🌙\n\nIf that feels heavy this year, you could begin with something smaller. Not a whole new life. Just seven nights.\n\nThe 7-Night Inner Life Starter is a free printable journal from Ancient Mind Co. Print it, keep a pen close, and start on whichever night suits you. It doesn't have to be the first of January.\n\nAnd if you miss a night, nothing is ruined. Pick up the pen again when you're ready.\n\nYou'll find it on our store, whenever you'd like a quiet place to begin.\n\nFree 7-night starter journal: ancientmindco.gumroad.com",
+  "hashtags": [
+    "#newyear",
+    "#journaling",
+    "#smallsteps",
+    "#ancientwisdom",
+    "#innerlife"
+  ],
+  "fact_ids": [
+    "product.starter",
+    "store.where"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "A quieter new year",
+      "title": "No big resolution. Just [[seven nights.]]",
+      "sub": "A smaller way to begin."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "The pressure",
+      "num": "",
+      "title": "A new year can feel [[heavy.]]",
+      "body": "New habits, new goals, a whole new you. It's a lot to ask of one month."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "A smaller beginning",
+      "num": "",
+      "title": "What if you only began with [[a week?]]",
+      "body": "Seven nights. A pen, some paper, and a little quiet."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Free printable journal",
+      "num": "",
+      "title": "Meet the [[7-Night]] Inner Life Starter.",
+      "body": "A free journal to print at home and start on any night you like."
+    },
+    {
+      "t": "cta",
+      "title": "Begin with [[seven nights.]]",
+      "lines": [
+        "The 7-Night Inner Life Starter",
+        "Free printable journal",
+        "ancientmindco.gumroad.com"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-22T23:07:17.755454+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-22T23:07:44.324883+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}
