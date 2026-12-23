@@ -1,0 +1,88 @@
+{
+  "id": "01-negative-keywords-basics",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-29T18:00:00+05:30",
+  "format": "carousel",
+  "pillar": "ads",
+  "topic": "negative-keywords-basics",
+  "title": "Your search ad may be showing to the wrong people. Start a \"no thanks\" list",
+  "caption": "Your search ad may be showing to people who want something else. A \"no thanks\" list can help. 📝\n\nIts proper name is a negative keyword list. You choose the words, and your search ads stop showing for searches that contain them.\n\nMade-up example: a shop sells new shoes. Someone searching for \"shoe repair\" wants a fix, not a new pair. So the shop adds \"repair\" to its list.\n\nTry it today:\n\n1. Write down what you sell.\n2. List words people might search when they want something else.\n3. Check each word, so you don't block searches you do want.\n\nThen come back to your list regularly. Improvement takes time and results will vary, so treat it as a habit, not a quick fix.\n\nFollow Dimension Marketing Experts to learn one marketing skill at a time.",
+  "hashtags": [
+    "#searchads",
+    "#negativekeywords",
+    "#digitalmarketing",
+    "#learnmarketing"
+  ],
+  "fact_ids": [
+    "mkt.negative_keywords"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Search ads for beginners",
+      "title": "Is your search ad showing to the [[wrong people?]]",
+      "sub": "Start a \"no thanks\" list."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Plain words",
+      "num": "",
+      "title": "What is a [[negative keyword?]]",
+      "body": "A word you choose so your ad stops showing for searches that contain it."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Made-up example",
+      "num": "",
+      "title": "New shoes? Say no thanks to [[\"repair\"]]",
+      "body": "A shop sells only new shoes. It adds \"repair\" so its ad skips searches like \"shoe repair\"."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Try it today",
+      "num": "01",
+      "title": "Write your [[first list]]",
+      "body": "Note what you sell. Then list words people might search when they want something else."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Before you add them",
+      "num": "02",
+      "title": "[[Check]] each word",
+      "body": "Could a buyer use this word too? If so, leave it out so you don't block searches you want."
+    },
+    {
+      "t": "cta",
+      "title": "Review your list [[regularly]]",
+      "lines": [
+        "Improvement takes time",
+        "Results will vary",
+        "Follow to learn one skill at a time"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:07:57.038974+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:08:00.677811+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

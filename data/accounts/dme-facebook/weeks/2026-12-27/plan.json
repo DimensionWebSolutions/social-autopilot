@@ -1,0 +1,56 @@
+{
+  "week": "2026-12-27",
+  "made_at": "2026-12-23T06:07:33.036562+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "seo": 0.2,
+    "ads": 0.25,
+    "email": 0.15,
+    "content": 0.2,
+    "affiliate": 0.2
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2026-12-29T18:00:00+05:30",
+      "format": "carousel",
+      "pillar": "ads",
+      "topic": "negative-keywords-basics",
+      "title": "Your search ad may be showing to the wrong people. Start a \"no thanks\" list",
+      "angle": "Carousel that teaches one skill: building a first negative keyword list. Slide 1: the hook. Slide 2: what a negative keyword is, in plain words. Slide 3: a made-up example, labelled as such: a shop selling new shoes adds the word \"repair\". Slide 4: try it today by writing down what you sell, then listing words people might search when they want something else. Slide 5: check each word so you don't block searches you do want. Slide 6: review the list regularly, as improvement takes time and results aren't guaranteed. Say \"search ads\" in the post rather than naming the platform.",
+      "fact_ids": [
+        "mkt.negative_keywords"
+      ],
+      "source": "ai",
+      "why": "Ads has the highest pillar weight, and a step-by-step list suits the carousel format. A beginner can draft the list on paper without running an ad."
+    },
+    {
+      "n": 2,
+      "when": "2026-12-31T18:00:00+05:30",
+      "format": "single",
+      "pillar": "content",
+      "topic": "one-question-one-post",
+      "title": "Stuck on what to post in the new year? Answer one question",
+      "angle": "Single image with a fill-in-the-blank prompt: \"A beginner once asked me ___. My simple answer is ___.\" The caption walks through one skill: pick one real question, answer it in a few plain sentences, and end by inviting the next question. Close with a reminder that content takes time and steady practice, with no promised results. Invite readers to share their question in the comments.",
+      "fact_ids": [
+        "brand.what"
+      ],
+      "source": "ai",
+      "why": "New Year's Eve suits a light post with one small action. It covers the content pillar, separates the two more technical topics, and the approved brand fact supports the Page's simple-steps approach without adding outside claims."
+    },
+    {
+      "n": 3,
+      "when": "2027-01-02T18:00:00+05:30",
+      "format": "single",
+      "pillar": "affiliate",
+      "topic": "affiliate-marketing-explained",
+      "title": "Affiliate marketing in one sentence, and a first step that isn't sharing a link",
+      "angle": "Single image showing a simple flow: you share a link, someone buys through it, you earn a commission. The caption explains the definition, then gives one exercise: choose a product you know well and write one honest reason to recommend it, one drawback and who it isn't for. State plainly that commission depends on sales, income is not guaranteed and results take time.",
+      "fact_ids": [
+        "mkt.affiliate"
+      ],
+      "source": "ai",
+      "why": "Affiliate is a weighted pillar with a directly relevant approved fact. The definition-led hook differs from the week's other two, and the honest framing sets realistic expectations at the start of the year. SEO and email are left for later weeks because there are only three slots."
+    }
+  ]
+}

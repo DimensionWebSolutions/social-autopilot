@@ -1,0 +1,47 @@
+{
+  "id": "02-one-question-one-post",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-31T18:00:00+05:30",
+  "format": "single",
+  "pillar": "content",
+  "topic": "one-question-one-post",
+  "title": "Stuck on what to post in the new year? Answer one question",
+  "caption": "Stuck on what to post in the new year? Start with one real question. ✏️\n\nFill in the blanks: \"A beginner once asked me ___. My simple answer is ___.\"\n\nHere's how to turn that into a post:\n\nFirst, pick one question someone has really asked you. Check your messages, emails and comments.\n\nNext, answer it in a few plain sentences. Write the way you would explain it to a friend, and skip the jargon.\n\nThen, end by inviting the next question. The replies can give you an idea for another post.\n\nContent takes time and steady practice, and no single post can promise results. Just work on making each answer a little clearer than the last.\n\nWhat question do beginners ask you? Or what would you like to ask about SEO, ads, email, content or affiliate marketing? Share it in the comments.\n\nFollow Dimension Marketing Experts to learn one marketing skill at a time.",
+  "hashtags": [
+    "#contentmarketing",
+    "#contentideas",
+    "#digitalmarketing",
+    "#learnmarketing"
+  ],
+  "fact_ids": [
+    "brand.what"
+  ],
+  "slides": [
+    {
+      "t": "tip",
+      "eyebrow": "Fill in the blanks",
+      "num": "",
+      "title": "Stuck on what to post? [[Answer one question]]",
+      "body": "\"A beginner once asked me ___. My simple answer is ___.\""
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:07:45.229934+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:08:01.432310+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "03-affiliate-marketing-explained",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2027-01-02T18:00:00+05:30",
+  "format": "single",
+  "pillar": "affiliate",
+  "topic": "affiliate-marketing-explained",
+  "title": "Affiliate marketing in one sentence, and a first step that isn't sharing a link",
+  "caption": "Affiliate marketing in one sentence: you promote another company's product and earn a commission on sales made through your link.\n\nBefore you share any link, try this short exercise. 📝\n\nChoose a product you know well and write down:\n\n1. One honest reason you'd recommend it\n2. One drawback\n3. Who it isn't for\n\nFor example, a backpack might have handy pockets but feel heavy when full, so it isn't for someone who likes to travel light.\n\nThose notes help people decide if the product suits them, and they give you a fair starting point for your first post.\n\nPlease keep in mind: commission depends on sales. No sales means no commission, there is no promise of income, and results take time.\n\nFollow Dimension Marketing Experts to learn one marketing skill at a time.",
+  "hashtags": [
+    "#affiliatemarketing",
+    "#digitalmarketing",
+    "#learnmarketing"
+  ],
+  "fact_ids": [
+    "mkt.affiliate"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "Affiliate marketing basics",
+      "title": "How [[affiliate marketing]] works",
+      "rows": [
+        [
+          "Step 1",
+          "You share a [[link]]"
+        ],
+        [
+          "Step 2",
+          "Someone [[buys]] through it"
+        ],
+        [
+          "Step 3",
+          "You earn a [[commission]]"
+        ]
+      ],
+      "note": "Commission depends on sales. Income is not assured, and results take time."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:08:05.618211+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:08:06.613092+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
