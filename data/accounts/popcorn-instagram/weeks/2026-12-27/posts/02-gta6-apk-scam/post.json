@@ -1,0 +1,63 @@
+{
+  "id": "02-gta6-apk-scam",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-28T19:00:00+05:30",
+  "format": "single",
+  "pillar": "myth",
+  "topic": "gta6-apk-scam",
+  "title": "'GTA 6 APK' mil gaya? Stop. Don't install it.",
+  "caption": "\"Bhai, GTA 6 ka APK mil gaya!\" Ruko, install mat karna! 🛑\n\nSeedhi baat: GTA VI ka Android ya iPhone version hai hi nahi. Game 19 November 2026 ko sirf PS5 aur Xbox Series X|S par launch hua hai. 🎮\n\nToh phir woh \"GTA 6 APK\" wali sites? Woh Rockstar ki nahi hain, aur scam ho sakti hain. ⚠️\n\nHype hum sab samajhte hain, par phone par GTA VI ka wada dikhe toh seedha ignore karo.\n\nGroup mein ek dost toh hoga jo abhi bhi APK search kar raha hai. 😅 Yeh post usko bhejo, scam se bachne mein madad milegi. 🙏\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#scamalert",
+    "#gamingindia",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.mobile",
+    "gta6.release"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Scam alert",
+      "title": "'GTA 6 APK' mil gaya? [[Install mat karo]]",
+      "sub": "GTA VI ka Android ya iPhone version hai hi nahi.",
+      "items": [
+        [
+          "x",
+          "APK sites Rockstar ki nahi hain"
+        ],
+        [
+          "x",
+          "Yeh sites scam ho sakti hain"
+        ],
+        [
+          "check",
+          "Game sirf PS5 aur Xbox Series X|S par hai"
+        ]
+      ],
+      "chip": "APK dhoondhne wale dost ko bhejo"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:05:50.377894+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:05:51.573648+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

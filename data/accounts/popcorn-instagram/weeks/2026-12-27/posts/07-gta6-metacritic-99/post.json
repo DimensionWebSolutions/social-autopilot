@@ -1,0 +1,48 @@
+{
+  "id": "07-gta6-metacritic-99",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2027-01-02T19:00:00+05:30",
+  "format": "single",
+  "pillar": "news",
+  "topic": "gta6-metacritic-99",
+  "title": "99 on Metacritic. Only one game stands level.",
+  "caption": "99. Haan bhai, sahi padha! 🤯\n\nGTA VI ka Metacritic score hai 99, aur yeh site ka sabse highest score hai.\n\nLekin is top spot par GTA VI akela nahi hai. The Legend of Zelda: Ocarina of Time bhi 99 par hai, yaani dono games tied hain. 🤝\n\nEk taraf Zelda ka legend, doosri taraf Rockstar ka GTA VI. Dono ek hi level par! 🔥\n\nNote: yeh score humne teis December 2026 ko check kiya tha.\n\nAb critics ki baat chhodo, tumhari baari! Sau mein se kitne number doge GTA VI ko? Apna score comment karo, honest wala. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#metacritic",
+    "#zelda",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.metacritic"
+  ],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "GTA VI on Metacritic",
+      "big": "99",
+      "label": "Zelda: Ocarina of Time ke saath [[tied for highest]]",
+      "note": "Score checked: teis December 2026. Sau mein se tumhara score? 👇"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:06:30.307439+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:06:31.332658+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

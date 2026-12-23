@@ -1,0 +1,117 @@
+{
+  "week": "2026-12-27",
+  "made_at": "2026-12-23T06:04:52.430481+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "news": 0.35,
+    "myth": 0.25,
+    "question": 0.2,
+    "list": 0.2
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2026-12-27T19:00:00+05:30",
+      "format": "carousel",
+      "pillar": "list",
+      "topic": "gta6-2026-recap",
+      "title": "GTA VI's 2026 in 3 big moments",
+      "angle": "Year-end carousel with one moment per slide: the 19 November launch on PS5 and Xbox Series X|S, $3.79 billion in first-day retail sales according to Take-Two, and Game of the Year on 10 December. The last slide asks fans to pick their biggest moment. Use original graphics only.",
+      "fact_ids": [
+        "gta6.release",
+        "gta6.sales",
+        "gta6.goty"
+      ],
+      "source": "ai",
+      "why": "A year-end recap suits the last Sunday of 2026, and the swipeable format is easy to save and share."
+    },
+    {
+      "n": 2,
+      "when": "2026-12-28T19:00:00+05:30",
+      "format": "single",
+      "pillar": "myth",
+      "topic": "gta6-apk-scam",
+      "title": "'GTA 6 APK' mil gaya? Stop. Don't install it.",
+      "angle": "Scam alert: GTA VI has no Android or iPhone version, and sites offering an APK are not from Rockstar and can be scams. Ask followers to send the post to a friend who is searching for one. Do not name or link to any site.",
+      "fact_ids": [
+        "gta6.mobile",
+        "gta6.release"
+      ],
+      "source": "ai",
+      "why": "A clear safety warning is useful to mobile gamers and gives followers a reason to share it."
+    },
+    {
+      "n": 3,
+      "when": "2026-12-29T19:00:00+05:30",
+      "format": "single",
+      "pillar": "news",
+      "topic": "lucia-best-performance",
+      "title": "The voice behind Lucia just won big",
+      "angle": "Spotlight Manni L. Perez, who won Best Performance at The Game Awards 2026 for playing Lucia. Keep the focus on the performer and invite fans to congratulate her in the comments. Use a text-led design with no game art.",
+      "fact_ids": [
+        "gta6.lucia"
+      ],
+      "source": "ai",
+      "why": "A human story adds variety after the recap and the scam warning."
+    },
+    {
+      "n": 4,
+      "when": "2026-12-30T19:00:00+05:30",
+      "format": "single",
+      "pillar": "myth",
+      "topic": "gta6-pc-claims",
+      "title": "GTA VI on PC: confirmed or cap?",
+      "angle": "Myth vs fact: posts may claim a PC release is confirmed, but Rockstar has not announced a PC version. The game is on PS5 and Xbox Series X|S. Make clear that this does not mean a PC version will never come, and do not speculate on dates.",
+      "fact_ids": [
+        "gta6.pc",
+        "gta6.release"
+      ],
+      "source": "ai",
+      "why": "It gives PC players a straight answer and is spaced two days from the APK myth."
+    },
+    {
+      "n": 5,
+      "when": "2026-12-31T19:00:00+05:30",
+      "format": "carousel",
+      "pillar": "list",
+      "topic": "gta6-india-starter-guide",
+      "title": "Starting GTA VI this New Year? Read this first",
+      "angle": "Beginner carousel for Indian players: slide 1 hook, slide 2 supported consoles, slide 3 India launch prices (Standard Rs 5,999, Ultimate Rs 7,499), slide 4 leads Lucia and Jason, slide 5 the state of Leonida, home to Vice City. Label the prices as launch prices.",
+      "fact_ids": [
+        "gta6.release",
+        "gta6.india_price",
+        "gta6.leads"
+      ],
+      "source": "ai",
+      "why": "It is a practical, saveable guide for New Year's Eve, with local pricing that makes it relevant to Indian fans."
+    },
+    {
+      "n": 6,
+      "when": "2027-01-01T19:00:00+05:30",
+      "format": "single",
+      "pillar": "question",
+      "topic": "gta-online-2027-wishlist",
+      "title": "2027 wish: what's the first thing you want in GTA Online on GTA VI?",
+      "angle": "New Year wishlist prompt asking fans for one feature in the comments. State clearly that Rockstar has not announced a date for GTA Online on GTA VI, and frame every reply as a wish, not a leak.",
+      "fact_ids": [
+        "gta6.online"
+      ],
+      "source": "ai",
+      "why": "New Year's Day suits a wishlist, and a one-answer question is easy to reply to."
+    },
+    {
+      "n": 7,
+      "when": "2027-01-02T19:00:00+05:30",
+      "format": "single",
+      "pillar": "news",
+      "topic": "gta6-metacritic-99",
+      "title": "99 on Metacritic. Only one game stands level.",
+      "angle": "Explain one stat with energy: GTA VI's score of 99 ties The Legend of Zelda: Ocarina of Time for the highest on the site. Say 'tied', never 'beat', and note that the score was checked on 23 December 2026. Close by asking fans for their own score out of 100.",
+      "fact_ids": [
+        "gta6.metacritic"
+      ],
+      "source": "ai",
+      "why": "A bold number works well as a single image, and the comparison with a classic can start a weekend debate."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "06-gta-online-2027-wishlist",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2027-01-01T19:00:00+05:30",
+  "format": "single",
+  "pillar": "question",
+  "topic": "gta-online-2027-wishlist",
+  "title": "2027 wish: GTA Online on GTA VI mein sabse pehle kya chahiye?",
+  "caption": "New Year aa raha hai, toh ek wish toh banti hai! 🎉\n\nSocho, GTA VI par GTA Online aa gaya. Sabse pehli cheez kya chahiye tumhe? 🎮\n\nDoston ke saath naye heists? Apna khud ka crew hangout? Ya bas Vice City mein raat bhar cruising? 🌴\n\nPehle ek baat clear kar dein: Rockstar ne GTA VI ke liye GTA Online ki koi date announce nahi ki hai. Upar ke ideas bhi sirf hamari wishes hain, koi leak ya confirmed feature nahi. 🙏\n\nAb tumhari baari! Comment mein apni sirf EK wish likho, aur us dost ko tag karo jiske saath sabse pehle online jaoge. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gtaonline",
+    "#gamingindia",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.online"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "2027 Wishlist",
+      "title": "GTA VI par GTA Online: tumhari [[pehli wish]] kya hai?",
+      "sub": "Rockstar ne abhi tak iski koi date announce nahi ki hai.",
+      "items": [
+        [
+          "check",
+          "Comment mein sirf ek feature likho"
+        ],
+        [
+          "check",
+          "Yeh fan wishes hain, leaks nahi"
+        ]
+      ],
+      "chip": "Apni wish comment karo 👇"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:05:33.569442+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:06:20.272510+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

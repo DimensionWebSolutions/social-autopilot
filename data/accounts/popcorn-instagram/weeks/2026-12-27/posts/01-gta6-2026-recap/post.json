@@ -1,0 +1,83 @@
+{
+  "id": "01-gta6-2026-recap",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T19:00:00+05:30",
+  "format": "carousel",
+  "pillar": "list",
+  "topic": "gta6-2026-recap",
+  "title": "GTA VI's 2026 in 3 big moments",
+  "caption": "2026 GTA fans ke liye kaisa saal tha? Teen moments mein poori kahani. 🎮🔥\n\n1️⃣ 19 November: GTA VI launch hua PS5 aur Xbox Series X|S par. Wait finally khatam!\n\n2️⃣ Pehla din: Take-Two ke mutabik $3.79 billion ki retail sales. Haan bhai, sirf first day par. 🤯\n\n3️⃣ 10 December: The Game Awards mein GTA VI bana Game of the Year. 🏆\n\nAb tumhari baari. Launch, sales ya GOTY, tumhare liye sabse bada moment kaunsa tha? Comment mein 1, 2 ya 3 likho, aur us dost ko tag karo jiske saath tumne ye saal GTA ki baatein karte hue nikala. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#rockstargames",
+    "#gameoftheyear",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.release",
+    "gta6.sales",
+    "gta6.goty"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "GTA VI · 2026 Recap",
+      "title": "GTA VI ka 2026, [[3 bade moments]] mein",
+      "sub": "Swipe karo, phir apna favourite chuno. 🎮"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Moment 1 · Launch",
+      "num": "01",
+      "title": "19 November: [[GTA VI aa gaya!]]",
+      "body": "PS5 aur Xbox Series X|S par launch. Wait finally khatam! 🔥"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Moment 2 · Pehla din",
+      "big": "$3.79B",
+      "label": "First-day [[retail sales]]",
+      "note": "Yaani $3.79 billion, Take-Two ke mutabik. 🤯"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Moment 3 · The Game Awards",
+      "num": "03",
+      "title": "GTA VI bana [[Game of the Year]]",
+      "body": "10 December 2026 ko mili sabse badi trophy wali feeling. 🏆"
+    },
+    {
+      "t": "cta",
+      "title": "Tumhara [[sabse bada moment]] kaunsa?",
+      "lines": [
+        "Comment karo: 1, 2 ya 3",
+        "GTA 6 updates ke liye follow karo",
+        "YouTube: @popcorngaminghindi"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:05:00.358810+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:05:40.328091+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}

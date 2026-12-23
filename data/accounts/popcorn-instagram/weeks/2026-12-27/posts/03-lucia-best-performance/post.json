@@ -1,0 +1,48 @@
+{
+  "id": "03-lucia-best-performance",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-29T19:00:00+05:30",
+  "format": "single",
+  "pillar": "news",
+  "topic": "lucia-best-performance",
+  "title": "The voice behind Lucia just won big",
+  "caption": "Lucia ko awaaz dene wali Manni L. Perez ne jeet liya Best Performance! 🏆\n\nThe Game Awards 2026 mein unhe yeh award GTA VI mein Lucia ka role play karne ke liye mila.\n\nHum log aksar game ki baat karte hain, par character ke peeche jo artist hota hai, uska naam kam hi lete hain. Toh aaj ka post sirf Manni ke liye. ❤️\n\nLucia ka role, Manni ki performance, aur ab yeh award. Respect toh banta hai! 🙌\n\nComments mein Manni ko ek \"Congratulations\" zaroor likho, aur batao Lucia ke baare mein tumhe sabse zyada kya pasand hai. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#thegameawards",
+    "#mannilperez",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.lucia"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "The Game Awards 2026",
+      "title": "Lucia ki awaaz, [[Manni L. Perez]] jeet gayi!",
+      "sub": "GTA VI mein Lucia ke role ke liye mila Best Performance award. Comments mein congratulate karo!",
+      "chip": "Best Performance Winner"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:05:12.681453+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:05:53.934169+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

@@ -1,0 +1,47 @@
+{
+  "id": "04-gta6-pc-claims",
+  "week": "2026-12-27",
+  "n": 4,
+  "when": "2026-12-30T19:00:00+05:30",
+  "format": "single",
+  "pillar": "myth",
+  "topic": "gta6-pc-claims",
+  "title": "GTA VI on PC: confirmed or cap?",
+  "caption": "\"GTA VI ka PC version confirmed hai!\" Aisi post dikhi kya? Ruko, yeh cap hai! 🧢\n\nFact yeh hai: Rockstar ne abhi tak GTA VI ka PC version announce nahi kiya hai. Game 19 November 2026 ko PS5 aur Xbox Series X|S par launch hua.\n\nPar iska matlab yeh nahi ki PC version kabhi nahi aayega. Bas abhi kuch official nahi hai, toh hum koi date guess nahi karenge. 🙏\n\nJab tak Rockstar khud na bole, \"confirmed\" wali posts par bharosa mat karo. Apne PC gamer dost ko yeh post bhej do! 🎮\n\nTum PC ka wait kar rahe ho ya console par khel rahe ho? 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#pcgaming",
+    "#rockstargames",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.pc",
+    "gta6.release"
+  ],
+  "slides": [
+    {
+      "t": "myth",
+      "myth": "Myth: \"GTA VI ka PC version [[confirmed]] hai\"",
+      "fact": "Fact: Rockstar ne PC version [[announce nahi kiya]]. Iska matlab \"kabhi nahi\" bhi nahi hai."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:06:03.231672+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:06:05.522007+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
