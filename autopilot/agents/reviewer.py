@@ -91,7 +91,7 @@ def check(settings, facts, post, post_dir, llm=None, today=None):
         if settings.get("brand.quote_sources") and not quotes.verify(settings, q):
             problems.append(f"Quoted text in the caption isn't word for word in a source book: '{q[:60]}'")
 
-    for fig in dict.fromkeys(figures(body)):
+    for fig in dict.fromkeys(figures(norm(body))):  # "Rs 5,999" is one figure, not 5 and 999
         if not re.search(r"(?<![\d.])" + re.escape(norm(fig)) + r"(?!\d)", allowed_text):
             problems.append(f"Figure '{fig}' isn't in the approved facts")
     max_age = int(settings.get("brand.facts_max_age_days", 30))

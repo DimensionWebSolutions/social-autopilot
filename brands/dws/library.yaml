@@ -16,7 +16,7 @@ posts:
 
       Two minutes now, no panic later.
 
-      Follow Dimension Web Solutions for a web tip every week. Questions? Send us a message.
+      Follow Dimension Web Solutions for more practical web tips. Questions? Send us a message.
     slides:
       - {t: hook, eyebrow: "Web tip of the week", title: "Turn on [[auto-renew]] for your domain.", sub: "An expired domain takes your website and email down with it."}
 
@@ -33,9 +33,9 @@ posts:
 
       Open your site, look at the address bar, and if you see "Not secure", ask your host to set up a free SSL certificate.
 
-      Follow Dimension Web Solutions for a web tip every week. Questions? Send us a message.
+      Follow Dimension Web Solutions for more practical web tips. Questions? Send us a message.
     slides:
       - {t: hook, eyebrow: "Quick check", title: "Does your site say [[Not secure?]]", sub: "Look at the address bar right now."}
       - {t: tip, eyebrow: "What it means", num: "01", title: "No [[HTTPS]] yet.", body: "The connection to your site isn't encrypted."}
       - {t: tip, eyebrow: "What to do", num: "02", title: "Ask for an [[SSL certificate.]]", body: "Most hosts can set one up for free."}
-      - {t: cta, title: "One fix, more [[trust.]]", lines: ["A web tip every week", "Questions? Send us a message"]}
+      - {t: cta, title: "One fix, more [[trust.]]", lines: ["Practical web tips", "Questions? Send us a message"]}
