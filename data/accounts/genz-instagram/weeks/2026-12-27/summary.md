@@ -1,14 +1,10 @@
 # Week of 2026-12-27: 7 posts
 
-Planned in **ai** mode. Status: 1 blocked, 6 ready
+Planned in **ai** mode. Status: 7 ready
 
 Pillar weights used: mindset 0.30, discipline 0.30, self-respect 0.20, focus 0.20
 
 ![contact sheet](contact-sheet.jpg)
-
-## Blocked by the reviewer
-
-- **07 If you only finish one thing today, what should it be?**: AI fact check: "it'll feel a lot lighter": states an emotional result as certain, and the approved facts don't support it. This is a mild, borderline case, but it breaks the no-guaranteed-results rule. Suggested fix: "it might feel a little lighter."
 
 ## Posts
 
@@ -179,20 +175,20 @@ Follow @genzmotivation_official for daily motivation. 🔥
 ### 07 · Sat 02 Jan, 08:00 · single · focus
 
 **If you only finish one thing today, what should it be?**  
-Status: blocked · written by: ai · facts: 
+Status: ready · written by: ai · facts: 
 
 ```
-Your brain has too many tabs open, and every single one says "urgent." 🧠
+Homework. Texts. Laundry. That thing you said you'd do last week. When everything feels important, it's hard to start anything. 😮‍💨
 
-So you jump between all of them, and end the day tired with nothing actually done. We've all been there.
+So don't start yet. Choose first.
 
-You're not lazy. You just haven't chosen yet.
+Grab some paper or open your notes app. Write down everything on your mind, big or small, in any order.
 
-Try this: grab some paper and write down everything on your mind. The big stuff, the tiny stuff, the text you still haven't answered.
+Now circle one. Not the easiest one by default, and not the loudest. The one you'd most like to have done by tonight.
 
-Now circle one. Not the perfect one. Just the one you'd be glad to have finished tonight.
+Begin there, before you touch the rest. The other stuff is on the list, so you can come back to it.
 
-Start there before you touch the rest. The list will still be waiting, but it'll feel a lot lighter.
+It won't clear your whole plate, but picking one thing can help you get moving.
 
 What are you circling today? Tell us below. 👇
 
