@@ -339,6 +339,18 @@ def cmd_demo(settings, args):
     log(f"\nDemo finished. Look in {out}/weeks/{week}/ (summary.md, contact-sheet.jpg, posts/).")
 
 
+def cmd_verify_youtube(settings, args):
+    """Checks a YouTube account's key and shows its channel. Uploads nothing."""
+    yt = get_platform(settings)
+    problems = yt.check_ready()
+    if problems:
+        log("Not ready: " + "; ".join(problems))
+        return 1
+    me = yt.whoami()
+    log(f"Key works for the YouTube channel '{me['username']}' ({me['media_count']} videos, id {me.get('id')})")
+    return 0
+
+
 def cmd_meta_check(settings, args):
     """Checks the permanent Meta key and lists the Pages it can post to. Posts nothing."""
     import json
@@ -376,6 +388,7 @@ def main(argv=None):
     sub.add_parser("refresh-token")
     sub.add_parser("verify-instagram")
     sub.add_parser("meta-check")
+    sub.add_parser("verify-youtube")
     pn = sub.add_parser("publish-now"); pn.add_argument("--post", required=True)
     rr = sub.add_parser("rerender"); rr.add_argument("--week", required=True)
     r = sub.add_parser("redo"); r.add_argument("--week", required=True); r.add_argument("--posts", required=True); r.add_argument("--note")
@@ -386,7 +399,7 @@ def main(argv=None):
     cmds = {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
             "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
             "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo,
-            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "meta-check": cmd_meta_check,
+            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "meta-check": cmd_meta_check, "verify-youtube": cmd_verify_youtube,
             "research": lambda s, a: research.run(s, log=log)}
     # These run for every enabled account unless --account names one.
     per_account = {"week", "publish", "learn", "health", "status"}

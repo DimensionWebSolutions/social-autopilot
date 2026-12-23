@@ -38,6 +38,12 @@ class Settings:
     @staticmethod
     def secret(name):
         v = os.environ.get(name, "").strip()
+        if not v and os.environ.get("ALL_SECRETS"):
+            import json
+            try:
+                v = str(json.loads(os.environ["ALL_SECRETS"]).get(name) or "").strip()
+            except ValueError:
+                v = ""
         return v or None
 
     @property

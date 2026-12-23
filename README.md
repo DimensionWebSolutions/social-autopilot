@@ -235,3 +235,26 @@ demo/                       the dry-run demo
 ```
 
 Fonts: Inter and DejaVu Sans Mono, both under open licences (see `autopilot/render/fonts/`).
+
+## YouTube Shorts (Phase 2, switched off)
+
+Each Axonscape Reel can also go to a YouTube channel as a Short, 2 hours after
+Instagram (account `axonscape-youtube` in config.yaml). Only Reels become Shorts.
+Nothing uploads until the account is switched on and its week is approved.
+
+One-time setup (the Google account owner does this; it involves Google's terms):
+1. In Google Cloud Console, create a project (for example "social-autopilot") and
+   turn on **YouTube Data API v3**.
+2. OAuth consent screen: type External, add your email as a test user, then press
+   **Publish app** so it's "In production". (In Testing, keys stop after 7 days.)
+   Google will say the app is unverified; that's fine for your own channels.
+3. Credentials: create an **OAuth client ID** of type Web application with the
+   redirect URI `https://developers.google.com/oauthplayground`.
+4. Save the client ID and secret as GitHub secrets `YT_CLIENT_ID` and `YT_CLIENT_SECRET`.
+5. For each channel: open the OAuth Playground, tick "Use your own OAuth credentials"
+   (gear icon), paste the client ID and secret, authorise the scopes
+   `https://www.googleapis.com/auth/youtube.upload` and
+   `https://www.googleapis.com/auth/youtube.readonly`, pick the channel, exchange
+   the code, and save the **refresh token** as the GitHub secret named in that
+   account's `secrets:` (for example `YT_AXONSCAPE_REFRESH_TOKEN`).
+6. Run the workflow with action `verify-youtube` (uploads nothing) to check it.

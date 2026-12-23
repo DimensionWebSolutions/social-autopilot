@@ -246,3 +246,18 @@ class MultiAccountTest(unittest.TestCase):
             self.assertTrue(res["calls"][-1]["url"].endswith("threads_publish"))
         finally:
             shutil.rmtree(tmp)
+
+
+class YouTubeTest(unittest.TestCase):
+    def test_shorts_metadata_and_dry_run(self):
+        from autopilot import config
+        from autopilot.platforms.base import get_platform
+        s = config.load(account="axonscape-youtube")
+        yt = get_platform(s)
+        post = {"title": "Ship it safely", "caption": "Body", "hashtags": ["#ai"], "format": "reel"}
+        res = yt.publish(post, ["https://x/v.mp4", "https://x/c.jpg"], dry_run=True)
+        body = res["calls"][0]["body"]
+        self.assertTrue(body["snippet"]["title"].endswith("#Shorts"))
+        self.assertTrue(body["status"]["containsSyntheticMedia"])
+        with self.assertRaises(Exception):
+            yt.publish(dict(post, format="single"), ["https://x/a.jpg"], dry_run=True)

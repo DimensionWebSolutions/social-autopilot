@@ -31,7 +31,7 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, meta-check, demo]
+        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, verify-youtube, meta-check, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
@@ -62,6 +62,9 @@ env:
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
+  # Every other secret (Threads, YouTube and per-account keys) by name, so a new
+  # account only needs its secret added in GitHub, not a new line here.
+  ALL_SECRETS: ${{ toJSON(secrets) }}
   AUTOPILOT_LIVE: ${{ secrets.AUTOPILOT_LIVE }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
   ALERT_FILE: ${{ github.workspace }}/../alert.md
@@ -170,6 +173,10 @@ jobs:
       - name: Verify the Instagram connection (posts nothing)
         if: steps.pick.outputs.action == 'verify-instagram'
         run: python -m autopilot --account "${ACCOUNT:-axonscape}" verify-instagram
+
+      - name: Check a YouTube channel's key (uploads nothing)
+        if: steps.pick.outputs.action == 'verify-youtube'
+        run: python -m autopilot --account "${ACCOUNT:-axonscape-youtube}" verify-youtube
 
       - name: Check the permanent Meta key (posts nothing)
         if: steps.pick.outputs.action == 'meta-check'
