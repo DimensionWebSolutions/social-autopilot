@@ -7,7 +7,7 @@
   "pillar": "tip",
   "topic": "renewal-date-in-calendar",
   "title": "New year, one quick job: put your domain renewal date in your calendar",
-  "caption": "Happy New Year! Here's one small job for your business website, whenever you're ready to look at a screen again. 📅\n\nFind the date your domain expires and put it in your 2027 calendar. Your domain is your web address, the name people type to find you.\n\nLog in to the company where you registered it and look for an \"expiry\" or \"renewal\" date. Add that date to your calendar, then set a reminder well ahead of it so you have plenty of time to renew.\n\nWhy bother? If you miss the renewal, the website and email on that domain stop working.\n\nThat's it. One date, one reminder, and back to the leftovers.\n\nFollow Dimension Web Solutions for more practical web tips. Questions? Send us a message.",
+  "caption": "Happy New Year! Here's one small job for your business website while the calendar is still nice and empty. 📅\n\nFind the date your domain expires. Your domain is your web address, and the expiry date is usually shown in your account with the company you registered it with.\n\nAdd that date to your 2027 calendar, then set a reminder well ahead of it so you have plenty of time to renew.\n\nWhy bother? If the renewal gets missed, the website and email on that domain stop working.\n\nThat's it. One date, one reminder, and you can get back to the leftovers.\n\nFollow Dimension Web Solutions for more practical web tips. Questions? Send us a message.",
   "hashtags": [
     "#smallbusiness",
     "#domains",
@@ -20,7 +20,7 @@
   "slides": [
     {
       "t": "tip",
-      "eyebrow": "New Year web tip",
+      "eyebrow": "New year, one quick job",
       "title": "Put your [[domain renewal date]] in your calendar",
       "num": "",
       "body": "Find the expiry date, add it to your 2027 calendar and set a reminder well ahead of it."
@@ -28,10 +28,10 @@
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-23T06:11:35.432514+05:30",
+  "made_at": "2026-12-23T06:15:01.857182+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-23T06:11:38.177997+05:30",
+    "at": "2026-12-23T06:15:09.116586+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],

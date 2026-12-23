@@ -7,15 +7,14 @@
   "pillar": "security",
   "topic": "not-secure-browser-label",
   "title": "Does your website say 'Not secure'?",
-  "caption": "Open your own website and look at the address bar. Does it say \"Not secure\"? 🔍\n\nBrowsers show that label when a site doesn't use HTTPS. HTTPS encrypts the connection between a visitor's browser and your website. In plain English: it scrambles the information travelling between the two, so it's much harder for anyone in between to read.\n\nHTTPS won't protect your site from every threat. It covers the connection, and that's one important part of website security.\n\nIf you see \"Not secure\", your site may not be using HTTPS, or it may not be set up correctly. Ask your hosting company or web person to check your HTTPS setup.\n\nFollow Dimension Web Solutions for practical web tips. Questions? Send us a message.",
+  "caption": "Does your website say \"Not secure\" next to its address? 🔒\n\nThat label comes from the browser. It shows up when a site doesn't use HTTPS.\n\nHTTPS encrypts the connection between a visitor's browser and your website. In plain English: it scrambles the information travelling between the two, so it's much harder for anyone in between to read.\n\nIt won't protect your site from every threat, but it does cover that connection, and it's a basic every business website should have.\n\nIf you see the label on your site, ask your hosting provider or web person to help you set up HTTPS.\n\nTry it now: open your own website and look at the address bar. What does it say?\n\nFollow Dimension Web Solutions for more practical web tips. Questions? Send us a message.",
   "hashtags": [
     "#smallbusiness",
     "#websitesecurity",
     "#websitetips"
   ],
   "fact_ids": [
-    "web.https",
-    "brand.what"
+    "web.https"
   ],
   "slides": [
     {
@@ -29,15 +28,15 @@
           "Not secure | yourbusiness.com"
         ]
       ],
-      "chip": "Check your HTTPS setup"
+      "chip": "Check your address bar"
     }
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-23T06:11:22.338734+05:30",
+  "made_at": "2026-12-23T06:14:57.658072+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-23T06:11:25.146663+05:30",
+    "at": "2026-12-23T06:15:06.064200+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],
