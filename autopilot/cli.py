@@ -339,6 +339,16 @@ def cmd_demo(settings, args):
     log(f"\nDemo finished. Look in {out}/weeks/{week}/ (summary.md, contact-sheet.jpg, posts/).")
 
 
+def cmd_meta_check(settings, args):
+    """Checks the permanent Meta key and lists the Pages it can post to. Posts nothing."""
+    import json
+    from . import meta
+    res = meta.check(settings.get("platforms.facebook.api_version") or settings.get("platforms.instagram.api_version", "v27.0"))
+    log(json.dumps(res, indent=2))
+    (settings.data_dir / "meta_check.json").write_text(json.dumps(res, indent=2) + "\n")
+    return 0 if res.get("key_set") and res.get("pages") else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="autopilot", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", help="path to config.yaml")
@@ -358,6 +368,7 @@ def main(argv=None):
     sub.add_parser("research")
     sub.add_parser("refresh-token")
     sub.add_parser("verify-instagram")
+    sub.add_parser("meta-check")
     pn = sub.add_parser("publish-now"); pn.add_argument("--post", required=True)
     rr = sub.add_parser("rerender"); rr.add_argument("--week", required=True)
     r = sub.add_parser("redo"); r.add_argument("--week", required=True); r.add_argument("--posts", required=True); r.add_argument("--note")
@@ -368,7 +379,7 @@ def main(argv=None):
     cmds = {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
             "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
             "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo,
-            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health,
+            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "meta-check": cmd_meta_check,
             "research": lambda s, a: research.run(s, log=log)}
     # These run for every enabled account unless --account names one.
     per_account = {"week", "publish", "learn", "health", "status"}

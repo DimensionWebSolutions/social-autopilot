@@ -24,8 +24,14 @@ class Facebook(Instagram):
     def __init__(self, settings):
         self.s = settings
         self.version = settings.get("platforms.facebook.api_version") or settings.get("platforms.instagram.api_version", "v27.0")
-        self.user_id = settings.account_secret("page_id")
+        self.user_id = settings.account_secret("page_id") or (str(settings.get("page_id")) if settings.get("page_id") else None)
         self.token = settings.account_secret("token")
+        if not self.token and self.user_id:
+            from .. import meta  # one permanent system-user key covers every Page
+            try:
+                self.token = meta.page_token(self.user_id, self.version)
+            except RuntimeError:
+                self.token = None
         self.host = FB_HOST
         self.poll_seconds = 10
         self.poll_limit = 15
@@ -34,9 +40,9 @@ class Facebook(Instagram):
         problems = []
         sec = self.s.get("secrets") or {}
         if not self.user_id:
-            problems.append(f"{sec.get('page_id', 'page_id')} secret is not set")
+            problems.append("page_id isn't set for this account")
         if not self.token:
-            problems.append(f"{sec.get('token', 'token')} secret is not set")
+            problems.append(f"no Page key: set META_SYSTEM_TOKEN (with this Page assigned to the system user) or {sec.get('token', 'a token secret')}")
         from .instagram import media_base
         if not media_base(self.s).startswith("https://"):
             problems.append("media_base_url isn't set to your public media address")
