@@ -1,0 +1,72 @@
+{
+  "key_set": true,
+  "system_user": "autopilot",
+  "permissions": [
+    "business_management",
+    "instagram_basic",
+    "instagram_content_publish",
+    "pages_manage_posts",
+    "pages_read_engagement",
+    "pages_show_list",
+    "public_profile"
+  ],
+  "expires": "never",
+  "valid": true,
+  "pages": [
+    {
+      "id": "108532915497175",
+      "name": "The Genz Movies",
+      "tasks": [
+        "ANALYZE",
+        "CREATE_CONTENT"
+      ],
+      "instagram": "genzmotivation_official",
+      "instagram_id": "17841453942951885",
+      "page_key": "ok"
+    },
+    {
+      "id": "100113352977450",
+      "name": "Dimension Marketing Experts",
+      "tasks": [
+        "ANALYZE",
+        "CREATE_CONTENT"
+      ],
+      "instagram": null,
+      "instagram_id": null,
+      "page_key": "ok"
+    },
+    {
+      "id": "108767568597347",
+      "name": "INDIRoute",
+      "tasks": [
+        "ANALYZE",
+        "CREATE_CONTENT"
+      ],
+      "instagram": null,
+      "instagram_id": null,
+      "page_key": "ok"
+    },
+    {
+      "id": "110839444800028",
+      "name": "Dimension Web Solutions",
+      "tasks": [
+        "ANALYZE",
+        "CREATE_CONTENT"
+      ],
+      "instagram": "dimensionwebsolutions",
+      "instagram_id": "17841451152681701",
+      "page_key": "ok"
+    },
+    {
+      "id": "103542261954827",
+      "name": "Popcorn Gaming",
+      "tasks": [
+        "ANALYZE",
+        "CREATE_CONTENT"
+      ],
+      "instagram": "ig_popcorngaming",
+      "instagram_id": "17841442300965841",
+      "page_key": "ok"
+    }
+  ]
+}
