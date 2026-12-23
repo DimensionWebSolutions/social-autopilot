@@ -1,0 +1,82 @@
+{
+  "id": "01-expired-domain-consequences",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-28T11:00:00+05:30",
+  "format": "carousel",
+  "pillar": "domains",
+  "topic": "expired-domain-consequences",
+  "title": "What happens if your domain expires?",
+  "caption": "Your domain name is easy to forget about, right up until it expires. 📅\n\nYour domain is the web address people type to find you. You register it for a set period, and it needs renewing to stay yours.\n\nIf it isn't renewed before it expires, the website on that domain stops working. So does any email that uses it. And eventually, someone else can register the name.\n\nThe good news is that this is easy to avoid. Log in to the company where you registered your domain, find the expiry date and put a reminder in your calendar to renew before then. While you're there, check that your contact details are up to date.\n\nSave this post as a reminder.\n\nFollow Dimension Web Solutions for a web tip every week. Questions? Send us a message.",
+  "hashtags": [
+    "#domainname",
+    "#smallbusinesstips",
+    "#websitetips",
+    "#smallbusiness"
+  ],
+  "fact_ids": [
+    "web.renewal"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Domain basics",
+      "title": "What happens if your [[domain expires?]]",
+      "sub": "Here's what to expect, one step at a time."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "First",
+      "num": "01",
+      "title": "Your [[website]] stops working.",
+      "body": "People who type in your web address can't reach your site."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Also",
+      "num": "02",
+      "title": "Your [[email]] stops too.",
+      "body": "This affects any email address that uses your domain name."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Eventually",
+      "num": "03",
+      "title": "Someone else can [[register the name.]]",
+      "body": "If it isn't renewed, the name can eventually go to a new owner."
+    },
+    {
+      "t": "cta",
+      "title": "Renew [[before the expiry date.]]",
+      "lines": [
+        "Check your domain's expiry date today",
+        "Save this post as a reminder",
+        "Questions? Send us a message"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:11:06.017013+05:30",
+  "status": "blocked",
+  "review": {
+    "at": "2026-12-23T06:11:10.764011+05:30",
+    "passed": false,
+    "problems": [
+      "AI fact check: Caption: \"Follow Dimension Web Solutions for a web tip every week.\" The approved facts say the brand shares practical tips on domains, hosting, website speed and website security, but they don't support a weekly schedule. Remove \"every week\" (e.g. \"Follow Dimension Web Solutions for more practical web tips\") or add an approved fact confirming the frequency."
+    ],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}

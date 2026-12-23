@@ -1,0 +1,23 @@
+[
+  {
+    "week": "2026-12-27",
+    "post": "01-expired-domain-consequences",
+    "topic": "expired-domain-consequences",
+    "pillar": "domains",
+    "format": "carousel"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "02-not-secure-browser-label",
+    "topic": "not-secure-browser-label",
+    "pillar": "security",
+    "format": "single"
+  },
+  {
+    "week": "2026-12-27",
+    "post": "03-renewal-date-in-calendar",
+    "topic": "renewal-date-in-calendar",
+    "pillar": "tip",
+    "format": "single"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "id": "02-not-secure-browser-label",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-30T11:00:00+05:30",
+  "format": "single",
+  "pillar": "security",
+  "topic": "not-secure-browser-label",
+  "title": "Does your website say 'Not secure'?",
+  "caption": "Open your own website and look at the address bar. Does it say \"Not secure\"? 🔍\n\nBrowsers show that label when a site doesn't use HTTPS. HTTPS encrypts the connection between a visitor's browser and your website. In plain English: it scrambles the information travelling between the two, so it's much harder for anyone in between to read.\n\nHTTPS won't protect your site from every threat. It covers the connection, and that's one important part of website security.\n\nIf you see \"Not secure\", your site may not be using HTTPS, or it may not be set up correctly. Ask your hosting company or web person to check your HTTPS setup.\n\nFollow Dimension Web Solutions for practical web tips. Questions? Send us a message.",
+  "hashtags": [
+    "#smallbusiness",
+    "#websitesecurity",
+    "#websitetips"
+  ],
+  "fact_ids": [
+    "web.https",
+    "brand.what"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Website security",
+      "title": "Does your website say [['Not secure']]?",
+      "sub": "Open your site and look at the address bar.",
+      "items": [
+        [
+          "x",
+          "Not secure | yourbusiness.com"
+        ]
+      ],
+      "chip": "Check your HTTPS setup"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:11:22.338734+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:11:25.146663+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

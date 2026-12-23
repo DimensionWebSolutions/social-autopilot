@@ -1,0 +1,47 @@
+{
+  "id": "03-renewal-date-in-calendar",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2027-01-01T11:00:00+05:30",
+  "format": "single",
+  "pillar": "tip",
+  "topic": "renewal-date-in-calendar",
+  "title": "New year, one quick job: put your domain renewal date in your calendar",
+  "caption": "Happy New Year! Here's one small job for your business website, whenever you're ready to look at a screen again. 📅\n\nFind the date your domain expires and put it in your 2027 calendar. Your domain is your web address, the name people type to find you.\n\nLog in to the company where you registered it and look for an \"expiry\" or \"renewal\" date. Add that date to your calendar, then set a reminder well ahead of it so you have plenty of time to renew.\n\nWhy bother? If you miss the renewal, the website and email on that domain stop working.\n\nThat's it. One date, one reminder, and back to the leftovers.\n\nFollow Dimension Web Solutions for more practical web tips. Questions? Send us a message.",
+  "hashtags": [
+    "#smallbusiness",
+    "#domains",
+    "#websitetips",
+    "#smallbusinesstips"
+  ],
+  "fact_ids": [
+    "web.renewal"
+  ],
+  "slides": [
+    {
+      "t": "tip",
+      "eyebrow": "New Year web tip",
+      "title": "Put your [[domain renewal date]] in your calendar",
+      "num": "",
+      "body": "Find the expiry date, add it to your 2027 calendar and set a reminder well ahead of it."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:11:35.432514+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:11:38.177997+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
