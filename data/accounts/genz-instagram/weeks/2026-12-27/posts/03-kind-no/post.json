@@ -1,0 +1,49 @@
+{
+  "id": "03-kind-no",
+  "week": "2026-12-27",
+  "n": 3,
+  "when": "2026-12-29T08:00:00+05:30",
+  "format": "single",
+  "pillar": "self-respect",
+  "topic": "kind-no",
+  "title": "You can say no and still be kind.",
+  "caption": "You're allowed to say no without writing a three-paragraph apology. 💛\n\nMaybe your week is full. Maybe your energy is low. Either way, saying no to a plan you don't have room for isn't rude. It's honest.\n\nA real no is kinder than a yes you'll dread, or a last-minute cancel.\n\nNot sure how to say it? Borrow this line:\n\n\"Thanks for asking, I can't this time.\"\n\nThat's it. Warm, clear, done. No made-up excuse needed.\n\nThe people who care about you can handle an honest answer. And you get to show up fully for the things you do say yes to.\n\nSave this line and use it once today if you need it. 👇\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#selfrespect",
+    "#boundaries",
+    "#mindset",
+    "#personalgrowth",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Self-respect",
+      "title": "You can say no and [[still be kind.]]",
+      "sub": "Try this: \"Thanks for asking, I can't this time.\"",
+      "chip": "Use it once today if you need it"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:17.749901+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:41.203404+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

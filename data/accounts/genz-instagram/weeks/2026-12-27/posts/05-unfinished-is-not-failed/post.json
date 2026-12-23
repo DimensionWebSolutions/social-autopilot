@@ -1,0 +1,62 @@
+{
+  "id": "05-unfinished-is-not-failed",
+  "week": "2026-12-27",
+  "n": 5,
+  "when": "2026-12-31T08:00:00+05:30",
+  "format": "single",
+  "pillar": "mindset",
+  "topic": "unfinished-is-not-failed",
+  "title": "Unfinished doesn't mean failed.",
+  "caption": "That goal you didn't finish this year? It's not proof you failed. It's just still in progress. 🌱\n\nMaybe life got loud. Maybe you changed. Maybe it was always going to need more time than you gave it credit for.\n\nAll of that is allowed.\n\nSo skip the guilt and pick one unfinished thing. Just one. Then make a call:\n\nCarry it forward, because you still want it.\nChange it, because you're not who you were when you started.\nLet it go, because it's not yours anymore.\n\nNone of those is losing. Each one is you choosing on purpose.\n\nWhat's your one thing, and what are you doing with it? 👇\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#mindset",
+    "#growthmindset",
+    "#personalgrowth",
+    "#goals",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Year-end reminder",
+      "title": "Unfinished doesn't mean [[failed.]]",
+      "sub": "Pick one open goal. Then decide what happens next.",
+      "items": [
+        [
+          "check",
+          "Carry it forward"
+        ],
+        [
+          "check",
+          "Change it"
+        ],
+        [
+          "check",
+          "Let it go"
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:26.525390+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:44.333828+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

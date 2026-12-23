@@ -1,0 +1,50 @@
+{
+  "id": "07-choose-top-one",
+  "week": "2026-12-27",
+  "n": 7,
+  "when": "2027-01-02T08:00:00+05:30",
+  "format": "single",
+  "pillar": "focus",
+  "topic": "choose-top-one",
+  "title": "If you only finish one thing today, what should it be?",
+  "caption": "Your brain has too many tabs open, and every single one says \"urgent.\" 🧠\n\nSo you jump between all of them, and end the day tired with nothing actually done. We've all been there.\n\nYou're not lazy. You just haven't chosen yet.\n\nTry this: grab some paper and write down everything on your mind. The big stuff, the tiny stuff, the text you still haven't answered.\n\nNow circle one. Not the perfect one. Just the one you'd be glad to have finished tonight.\n\nStart there before you touch the rest. The list will still be waiting, but it'll feel a lot lighter.\n\nWhat are you circling today? Tell us below. 👇\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#focus",
+    "#mindset",
+    "#productivity",
+    "#personalgrowth",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Focus check",
+      "title": "If you only finish [[one thing]] today, what should it be?",
+      "sub": "Write it all down. Circle one. Begin there before touching the rest."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:50.815913+05:30",
+  "status": "blocked",
+  "review": {
+    "at": "2026-12-23T06:09:54.364476+05:30",
+    "passed": false,
+    "problems": [
+      "AI fact check: \"it'll feel a lot lighter\": states an emotional result as certain, and the approved facts don't support it. This is a mild, borderline case, but it breaks the no-guaranteed-results rule. Suggested fix: \"it might feel a little lighter.\""
+    ],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

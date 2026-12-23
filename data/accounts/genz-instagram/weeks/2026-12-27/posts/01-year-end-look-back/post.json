@@ -1,0 +1,98 @@
+{
+  "id": "01-year-end-look-back",
+  "week": "2026-12-27",
+  "n": 1,
+  "when": "2026-12-27T08:00:00+05:30",
+  "format": "carousel",
+  "pillar": "mindset",
+  "topic": "year-end-look-back",
+  "title": "5 questions to ask before the year ends",
+  "caption": "Before you write a single goal for next year, look back at this one. 📝\n\nNot to judge it. Just to notice what it gave you.\n\nMaybe you handled something that once felt impossible. Maybe a lesson showed up the messy way. Both count.\n\nYou don't need a perfect year to get something good out of it. You just need a quiet moment and an honest answer.\n\nSo swipe through, pick the question that hits hardest, and write your answer in your notes app today. One line is enough.\n\nSave this for a slow evening, or send it to a friend who's had a lot going on.\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#mindset",
+    "#selfreflection",
+    "#personalgrowth",
+    "#yearendreflection",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Year-end check-in",
+      "title": "5 questions to ask before the [[year ends]]",
+      "sub": "No pressure. No perfect answers. Just honest ones."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Ask yourself",
+      "num": "01",
+      "title": "What did I handle [[better than I expected?]]",
+      "body": "You got through things you once worried about. Give yourself credit."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Ask yourself",
+      "num": "02",
+      "title": "What did I learn [[the hard way?]]",
+      "body": "It stung, but it taught you something. Name the lesson, not the shame."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Ask yourself",
+      "num": "03",
+      "title": "What do I want to [[keep?]]",
+      "body": "A habit, a person, a boundary. Not everything needs a reset."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Ask yourself",
+      "num": "04",
+      "title": "What can I [[leave behind?]]",
+      "body": "Old guilt. Old expectations. You don't have to carry it all forward."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Ask yourself",
+      "num": "05",
+      "title": "What is one thing I want to [[try next?]]",
+      "body": "Just one. Small counts. Curious is a great place to start."
+    },
+    {
+      "t": "cta",
+      "title": "Pick one question. [[Answer it today.]]",
+      "lines": [
+        "Open your notes app",
+        "Write one honest line",
+        "@genzmotivation_official"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:07.747832+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:37.618938+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "fit_ok": true
+}

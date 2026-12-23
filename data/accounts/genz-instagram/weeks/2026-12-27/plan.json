@@ -1,0 +1,99 @@
+{
+  "week": "2026-12-27",
+  "made_at": "2026-12-23T06:09:00.981123+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "mindset": 0.3,
+    "discipline": 0.3,
+    "self-respect": 0.2,
+    "focus": 0.2
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2026-12-27T08:00:00+05:30",
+      "format": "carousel",
+      "pillar": "mindset",
+      "topic": "year-end-look-back",
+      "title": "5 questions to ask before the year ends",
+      "angle": "Carousel with a cover, one question per slide, and a closing action. Questions: What did I handle better than I expected? What did I learn the hard way? What do I want to keep? What can I leave behind? What is one thing I want to try next? Final slide: pick one question and write the answer in your notes app today.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "The last Sunday of the year suits reflection, and one question per slide gives people a reason to swipe and save. It opens the week without pressure."
+    },
+    {
+      "n": 2,
+      "when": "2026-12-28T08:00:00+05:30",
+      "format": "single",
+      "pillar": "discipline",
+      "topic": "make-it-smaller",
+      "title": "Too big to start? Make it smaller.",
+      "angle": "Shrink a task you keep putting off until the first step feels almost too easy: open the document, put on the shoes, clear one corner of the desk. Action: do only that first step today.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "A question hook and a tiny action fit a slow Monday between holidays. It treats discipline as starting, not as being hard on yourself."
+    },
+    {
+      "n": 3,
+      "when": "2026-12-29T08:00:00+05:30",
+      "format": "single",
+      "pillar": "self-respect",
+      "topic": "kind-no",
+      "title": "You can say no and still be kind.",
+      "angle": "Saying no to a plan you don't have room for is honest, not rude. Offer a simple line to borrow: \"Thanks for asking, I can't this time.\" Action: use it once today if you need it.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "Invitations can pile up around the holidays, so a ready-made line is useful now. The reassuring statement hook contrasts with Monday's question."
+    },
+    {
+      "n": 4,
+      "when": "2026-12-30T08:00:00+05:30",
+      "format": "single",
+      "pillar": "focus",
+      "topic": "phone-out-of-reach",
+      "title": "Try this: one task, phone in another room.",
+      "angle": "Choose one study or work task, put the phone out of reach, and stay with it until you reach a stopping point you chose beforehand. Action: do one round today, then take a proper break.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "A direct challenge adds a new hook style and brings in the study and work pillar midweek with something easy to test."
+    },
+    {
+      "n": 5,
+      "when": "2026-12-31T08:00:00+05:30",
+      "format": "single",
+      "pillar": "mindset",
+      "topic": "unfinished-is-not-failed",
+      "title": "Unfinished doesn't mean failed.",
+      "angle": "Some goals from this year are still in progress, and that is allowed. Action: choose one unfinished thing and decide whether to carry it forward, change it, or let it go.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "New Year's Eve can bring up comparison and regret, so this offers a calm reframe. It sits four days after the other mindset post and focuses on one decision rather than a full review."
+    },
+    {
+      "n": 6,
+      "when": "2027-01-01T08:00:00+05:30",
+      "format": "single",
+      "pillar": "discipline",
+      "topic": "one-promise-day-one",
+      "title": "Skip the long list. Keep one promise today.",
+      "angle": "Instead of a full page of resolutions, make one promise small enough to keep before bed. Action: write it down this morning and tick it off tonight. Optional caption line: we share one short, original motivation post every day, so come back tomorrow for the next one.",
+      "fact_ids": [
+        "brand.what"
+      ],
+      "source": "ai",
+      "why": "It gives a simple alternative to resolution overload on 1 January. The daily-post fact fits the one-a-day theme and gives new visitors a natural reason to follow."
+    },
+    {
+      "n": 7,
+      "when": "2027-01-02T08:00:00+05:30",
+      "format": "single",
+      "pillar": "focus",
+      "topic": "choose-top-one",
+      "title": "If you only finish one thing today, what should it be?",
+      "angle": "When everything feels important, choosing comes first. Action: write down everything on your mind, circle one item, and begin there before touching the rest.",
+      "fact_ids": [],
+      "source": "ai",
+      "why": "It closes the week with a question people can answer in the comments. It covers choosing priorities, which keeps it distinct from Wednesday's post on removing distractions, and brings the mix to 2 mindset, 2 discipline, 2 focus and 1 self-respect."
+    }
+  ]
+}

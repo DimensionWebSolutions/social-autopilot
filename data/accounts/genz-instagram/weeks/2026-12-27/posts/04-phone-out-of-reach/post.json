@@ -1,0 +1,48 @@
+{
+  "id": "04-phone-out-of-reach",
+  "week": "2026-12-27",
+  "n": 4,
+  "when": "2026-12-30T08:00:00+05:30",
+  "format": "single",
+  "pillar": "focus",
+  "topic": "phone-out-of-reach",
+  "title": "Try this: one task, phone in another room.",
+  "caption": "Your phone doesn't even have to buzz. Just seeing it there can be enough to pull you away. 📱\n\nSo try one round like this today:\n\nPick one task. Not the whole to-do list, just one.\n\nChoose your stopping point before you start. The end of a chapter, one finished draft, one problem set.\n\nPut your phone in another room. Then stay with the task until you get there.\n\nMind wandering? That's normal. Just come back to the next line.\n\nAnd when you reach your stopping point, actually stop. Stretch, grab a snack, get some air. You earned a proper break.\n\nWhat's the one task you're picking today? 👇\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#focus",
+    "#studymotivation",
+    "#mindset",
+    "#growth",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Focus reset",
+      "title": "Try this: [[one task]], phone in [[another room.]]",
+      "sub": "Pick your stopping point first. Get there, then take a proper break."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:22.196175+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:43.652768+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

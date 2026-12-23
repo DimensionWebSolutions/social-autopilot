@@ -1,0 +1,58 @@
+{
+  "id": "06-one-promise-day-one",
+  "week": "2026-12-27",
+  "n": 6,
+  "when": "2027-01-01T08:00:00+05:30",
+  "format": "single",
+  "pillar": "discipline",
+  "topic": "one-promise-day-one",
+  "title": "Skip the long list. Keep one promise today.",
+  "caption": "That full page of resolutions? You can put it down for today. 📝\n\nLong lists feel great to write and heavy to carry. Miss one line and it's easy to drop the whole page.\n\nSo try this instead. Make one promise, small enough to keep before bed.\n\nTidy your desk. Text your grandma back. Read a few pages. It doesn't have to impress anyone.\n\nWrite it down this morning. Tick it off tonight. That little tick is you proving that your word counts, even when nobody's watching.\n\nWhat's your one promise today? Drop it below. 👇\n\nWe share one short, original motivation post every day, so come back tomorrow for the next one.\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#discipline",
+    "#mindset",
+    "#selfgrowth",
+    "#dailyhabits",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [
+    "brand.what"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Today's promise",
+      "title": "Skip the long list. Keep [[one promise]] today.",
+      "sub": "Make it small enough to keep before bed.",
+      "items": [
+        [
+          "check",
+          "Write it down this morning"
+        ],
+        [
+          "check",
+          "Tick it off tonight"
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:30.763174+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:46.650607+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

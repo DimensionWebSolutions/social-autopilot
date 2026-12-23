@@ -1,0 +1,62 @@
+{
+  "id": "02-make-it-smaller",
+  "week": "2026-12-27",
+  "n": 2,
+  "when": "2026-12-28T08:00:00+05:30",
+  "format": "single",
+  "pillar": "discipline",
+  "topic": "make-it-smaller",
+  "title": "Too big to start? Make it smaller.",
+  "caption": "That task you keep moving to tomorrow? It might not be laziness. It might just look too big from where you're standing. 👀\n\nSo shrink it.\n\nNot \"write the essay.\" Just open the document.\nNot \"get in shape.\" Just put on the shoes.\nNot \"clean the whole room.\" Just clear one corner of the desk.\n\nKeep cutting until the first step feels almost too easy to skip. That's the one you want.\n\nYou don't have to feel ready. You don't have to finish it all today. You just have to make starting feel light.\n\nPick the thing you've been putting off, find its tiniest first step, and do only that today. Tell us your step below. 👇\n\nFollow @genzmotivation_official for daily motivation. 🔥",
+  "hashtags": [
+    "#discipline",
+    "#mindset",
+    "#juststart",
+    "#personalgrowth",
+    "#motivation",
+    "#genzmotivation"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Start tiny",
+      "title": "Too big to start? [[Make it smaller.]]",
+      "sub": "Pick one first step. Do only that today.",
+      "items": [
+        [
+          "check",
+          "Open the document"
+        ],
+        [
+          "check",
+          "Put on the shoes"
+        ],
+        [
+          "check",
+          "Clear one corner of the desk"
+        ]
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-23T06:09:13.425011+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-23T06:09:39.605965+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "Cites no facts"
+    ],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}
