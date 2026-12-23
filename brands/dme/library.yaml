@@ -1,0 +1,46 @@
+# Style examples for Dimension Marketing Experts: one clear marketing skill per
+# post, plain words, no income promises.
+posts:
+  - id: negative-keywords
+    pillar: ads
+    format: single
+    title: The Google Ads setting most beginners skip.
+    facts: [mkt.negative_keywords]
+    hashtags: ["#googleads", "#digitalmarketing", "#ppc"]
+    caption: |-
+      Paying for clicks that will never buy? Check this one setting. 💡
+
+      Negative keywords stop your ads from showing for searches that contain words you choose.
+
+      Selling premium shoes? Add "free" and "repair" as negatives, so you don't pay for people who want something else.
+
+      Review your search terms report every week and add new negatives as you spot them.
+
+      Follow Dimension Marketing Experts to learn one marketing skill at a time.
+    slides:
+      - {t: hook, eyebrow: "Google Ads tip", title: "Use [[negative keywords.]]", sub: "Stop paying for searches that will never buy."}
+
+  - id: affiliate-start
+    pillar: affiliate
+    format: carousel
+    title: Affiliate marketing in 3 steps.
+    facts: [mkt.affiliate, brand.what]
+    hashtags: ["#affiliatemarketing", "#digitalmarketing", "#learnmarketing"]
+    caption: |-
+      New to affiliate marketing? Start here. 🚀
+
+      You promote another company's product and earn a commission on sales made through your link.
+
+      1. Pick one topic you actually know.
+      2. Recommend only products you'd use yourself.
+      3. Teach first, sell second. Helpful content earns trust.
+
+      Results take time and there are no shortcuts, so start small and learn as you go.
+
+      Follow Dimension Marketing Experts to learn one marketing skill at a time.
+    slides:
+      - {t: hook, eyebrow: "Beginner guide", title: "Affiliate marketing in [[3 steps.]]"}
+      - {t: tip, eyebrow: "Step", num: "01", title: "Pick one [[topic.]]", body: "Something you actually know and enjoy."}
+      - {t: tip, eyebrow: "Step", num: "02", title: "Recommend what you'd [[use.]]", body: "Trust is the whole business."}
+      - {t: tip, eyebrow: "Step", num: "03", title: "Teach first, [[sell second.]]", body: "Helpful content earns the click."}
+      - {t: cta, title: "Learn one skill at [[a time.]]", lines: ["Simple marketing lessons", "Every week"]}

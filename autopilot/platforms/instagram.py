@@ -48,6 +48,12 @@ class Instagram(Platform):
         default = settings.is_default_account
         self.user_id = settings.account_secret("user_id") or (settings.secret("IG_USER_ID") if default else None)
         self.token = settings.account_secret("token") or (settings.secret("IG_ACCESS_TOKEN") if default else None)
+        if not self.user_id and settings.get("ig_user_id"):
+            # Instagram accounts connected to a Page in the business portfolio post
+            # with the one permanent system-user key (META_SYSTEM_TOKEN).
+            from .. import meta
+            self.user_id = str(settings.get("ig_user_id"))
+            self.token = self.token or meta.system_token()
         # Tokens from "API setup with Instagram login" start with IG and use
         # graph.instagram.com. Tokens from Meta's newer "Unified login" setup can be
         # Facebook-style tokens (EA...) that use graph.facebook.com instead.

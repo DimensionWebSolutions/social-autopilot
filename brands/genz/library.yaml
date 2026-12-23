@@ -1,0 +1,62 @@
+# Style examples for Genz Motivation: short, punchy, original lines. No quotes
+# from famous people, no money or health promises.
+posts:
+  - id: small-wins
+    pillar: discipline
+    format: single
+    title: Small wins every day beat one big plan.
+    facts: [brand.what]
+    hashtags: ["#motivation", "#discipline", "#selfimprovement"]
+    caption: |-
+      Nobody sees the 6 AM alarm. They only see the result. ⏰
+
+      You don't need a perfect plan. You need one small thing done today, and again tomorrow.
+
+      Read 5 pages. Walk 10 minutes. Send that one message you've been avoiding.
+
+      Small wins stack up quietly, until one day they don't look small anymore.
+
+      What's your one small win for today? 👇
+
+      Follow @genzmotivation_official for daily motivation. 🔥
+    slides:
+      - {t: hook, eyebrow: "Daily reminder", title: "Small wins every day beat [[one big plan.]]", sub: "Do one small thing today. Then do it again tomorrow."}
+
+  - id: comparison
+    pillar: mindset
+    format: carousel
+    title: Stop comparing your chapter 1 to their chapter 20.
+    facts: [brand.what]
+    hashtags: ["#mindset", "#genz", "#motivation"]
+    caption: |-
+      Scrolling and feeling behind? Read this. 📵
+
+      Everyone posts the highlight. Nobody posts the years of trying that came first.
+
+      Your only fair comparison is you from last month.
+
+      Save this for the next time the feed gets loud.
+
+      Follow @genzmotivation_official for daily motivation. 🔥
+    slides:
+      - {t: hook, eyebrow: "Read this twice", title: "Stop comparing your chapter 1 to their [[chapter 20.]]"}
+      - {t: tip, eyebrow: "Remember", num: "01", title: "The feed is a [[highlight reel.]]", body: "Nobody posts the years of trying."}
+      - {t: tip, eyebrow: "Remember", num: "02", title: "Compare with [[last month's you.]]", body: "That's the only fair race."}
+      - {t: cta, title: "Save this for [[later.]]", lines: ["Daily motivation", "Original, every day", "@genzmotivation_official"]}
+
+  - id: rest
+    pillar: self-respect
+    format: single
+    title: Rest is part of the work.
+    facts: [brand.what]
+    hashtags: ["#selfrespect", "#motivation", "#growth"]
+    caption: |-
+      Hustle culture won't tell you this: rest is part of the work. 🌙
+
+      A tired mind makes bad choices. Sleep, eat, step outside. Then come back and go hard.
+
+      Taking care of yourself isn't quitting. It's how you last.
+
+      Follow @genzmotivation_official for daily motivation. 🔥
+    slides:
+      - {t: hook, eyebrow: "Real talk", title: "Rest is part of [[the work.]]", sub: "Recharge, then come back stronger."}

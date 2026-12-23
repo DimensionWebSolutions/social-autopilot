@@ -1,0 +1,15 @@
+# Genz Motivation (Instagram @genzmotivation_official, Facebook Page "The Genz Movies").
+# Posts are original motivation lines in our own words. They quote no one, so
+# nothing is attributed to a real person, and they make no claims about money,
+# health or results. Checked 23 Dec 2026.
+brand:
+  name: Genz Motivation
+  url: instagram.com/genzmotivation_official
+  handle: "@genzmotivation_official"
+  cta: "Follow @genzmotivation_official for daily motivation. 🔥"
+
+facts:
+  - id: brand.what
+    text: "Genz Motivation shares one short, original motivation post every day."
+    source: "Brand description (our own)"
+    checked: 2026-12-23

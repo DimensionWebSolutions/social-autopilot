@@ -1,0 +1,53 @@
+# Approved facts for Popcorn Gaming posts (Facebook Page "Popcorn Gaming",
+# Instagram @ig_popcorngaming). Every game fact, number or price in a post must
+# come from here. Checked 23 Dec 2026 from the sources named on each line.
+# Rumours never go here. The research agent re-reads the sources each week
+# and proposes changes; nothing changes without a person.
+
+brand:
+  name: Popcorn Gaming
+  url: youtube.com/@popcorngaminghindi
+  handle: "@ig_popcorngaming"
+  cta: "Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi"
+
+facts:
+  - id: gta6.release
+    text: "GTA VI (Grand Theft Auto VI) launched on 19 November 2026 on PlayStation 5 and Xbox Series X|S."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026); forbes.com, 18 Nov 2026"
+    checked: 2026-12-23
+  - id: gta6.pc
+    text: "Rockstar has not announced a PC version of GTA VI."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.mobile
+    text: "GTA VI has no Android or iPhone version. Sites offering a 'GTA 6 APK' are not from Rockstar and can be scams."
+    source: "Platforms per gizbot.com (PS5 and Xbox Series X|S only)"
+    checked: 2026-12-23
+  - id: gta6.metacritic
+    text: "GTA VI has a Metacritic score of 99, tied with The Legend of Zelda: Ocarina of Time for the highest on the site."
+    source: "forbes.com, 18 Nov 2026"
+    checked: 2026-12-23
+  - id: gta6.sales
+    text: "Take-Two said GTA VI made $3.79 billion in retail sales on its first day."
+    source: "gizbot.com, citing Take-Two (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.goty
+    text: "GTA VI won Game of the Year at The Game Awards on 10 December 2026."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.lucia
+    text: "Manni L. Perez won Best Performance at The Game Awards 2026 for playing Lucia in GTA VI."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.india_price
+    text: "GTA VI's launch price in India: Standard Edition Rs 5,999, Ultimate Edition Rs 7,499."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.online
+    text: "Rockstar has not announced a date for GTA Online on GTA VI."
+    source: "gizbot.com, GTA 6 2026 year in review (Dec 2026)"
+    checked: 2026-12-23
+  - id: gta6.leads
+    text: "GTA VI's two lead characters are Lucia and Jason, and the game is set in the state of Leonida, home to Vice City."
+    source: "Rockstar trailers; gizbot.com"
+    checked: 2026-12-23

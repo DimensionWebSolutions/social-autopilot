@@ -1,6 +1,7 @@
 """Crosspost agent: makes an account's week from another account's week.
 
-Used for Threads: each Axonscape Instagram post becomes a Threads post with the
+Used for Threads and for Facebook Pages that share an Instagram account's posts.
+For Threads: each Axonscape Instagram post becomes a Threads post with the
 same images (or Reel), a shorter text (Threads allows 500 characters) and the
 real link in place of "link in bio", since links work on Threads.
 
@@ -61,7 +62,7 @@ def review(settings, post, facts):
     body = post["caption"]
     if not body:
         problems.append("Empty text")
-    if len(body) > LIMIT:
+    if settings.platform == "threads" and len(body) > LIMIT:
         problems.append(f"Text is {len(body)} characters; Threads allows {LIMIT}")
     low = body.lower()
     for ph in settings.get("brand.blocked_phrases", []) or []:
@@ -96,7 +97,8 @@ def run(settings, week, log=print):
         post = {
             "id": sp["id"], "week": week, "n": sp["n"], "when": when.isoformat(), "format": sp["format"],
             "pillar": sp.get("pillar"), "topic": sp.get("topic"), "title": sp["title"],
-            "caption": threads_text(sp["caption"], url), "hashtags": [],
+            "caption": threads_text(sp["caption"], url) if settings.platform == "threads" else sp["caption"],
+            "hashtags": [] if settings.platform == "threads" else sp.get("hashtags", [])[: int(settings.get("max_hashtags", 3))],
             "fact_ids": sp.get("fact_ids", []), "slides": [], "files": files[:20],
             "video": sp.get("video"), "cover": sp.get("cover"),
             "media_rel": f"{src.media_prefix()}weeks/{week}/posts/{sp['id']}/",

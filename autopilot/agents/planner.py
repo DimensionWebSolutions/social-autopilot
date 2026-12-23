@@ -24,8 +24,12 @@ def next_week_start(settings, today=None):
 
 def slot_times(settings, start: date):
     out = []
+    # schedule.days (optional): which weekdays get posts, e.g. [Mon, Wed, Fri]
+    days = [x[:3].lower() for x in (settings.get("schedule.days") or [])]
     for d in range(7):
         day = start + timedelta(days=d)
+        if days and day.strftime("%a").lower() not in days:
+            continue
         for s in settings.get("schedule.slots", ["10:00", "20:30"]):
             hh, mm = map(int, s.split(":"))
             out.append(datetime.combine(day, time(hh, mm), tzinfo=settings.tz))

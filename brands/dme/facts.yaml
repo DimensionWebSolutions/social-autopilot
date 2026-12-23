@@ -1,0 +1,22 @@
+# Dimension Marketing Experts (Facebook Page). Marketing skills explained in our
+# own words. No tool prices, no income promises, no named-tool feature claims.
+# Checked 23 Dec 2026.
+brand:
+  name: Dimension Marketing Experts
+  url: facebook.com
+  handle: "Dimension Marketing Experts"
+  cta: "Follow Dimension Marketing Experts to learn one marketing skill at a time."
+
+facts:
+  - id: brand.what
+    text: "Dimension Marketing Experts explains digital marketing skills (SEO, ads, email, content and affiliate marketing) in simple steps."
+    source: "Page description: 'Learn New world skills and know more about them.'"
+    checked: 2026-12-23
+  - id: mkt.affiliate
+    text: "In affiliate marketing, a person promotes another company's product and earns a commission on sales made through their link."
+    source: "General definition"
+    checked: 2026-12-23
+  - id: mkt.negative_keywords
+    text: "Negative keywords in Google Ads stop ads from showing for searches that contain words you choose."
+    source: "Google Ads Help"
+    checked: 2026-12-23

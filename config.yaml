@@ -162,3 +162,192 @@ accounts:
       research:
         sources: ["https://ancientmindco.gumroad.com/"]
 
+
+  # ---- Pages and Instagram accounts in the Dimension Web Solutions portfolio ----
+  # All post with the one permanent system-user key (META_SYSTEM_TOKEN secret),
+  # so they need no secrets of their own. Each brand's Instagram account makes the
+  # posts; its Facebook Page shares the same posts 30 minutes later. Every account
+  # starts switched off, and each week waits for approval before anything posts.
+
+  popcorn-instagram:
+    enabled: false
+    platform: instagram
+    ig_user_id: "17841442300965841"     # @ig_popcorngaming
+    approval: manual
+    overrides: &popcorn
+      brand:
+        facts_file: brands/popcorn/facts.yaml
+        library_file: brands/popcorn/library.yaml
+        facts_max_age_days: 30
+        theme: popcorn
+        max_hashtags: 6
+        core_tags: ["#gta6", "#popcorngaming"]
+        hashtag_rule: "3-4 topic hashtags about GTA and gaming (2 brand hashtags are added automatically)."
+        writer_role: >-
+          You write Instagram posts for Popcorn Gaming, an Indian gaming creator who covers
+          GTA VI news in Hinglish (Hindi in Roman letters mixed with English).
+        planner_role: You plan an Indian gaming creator's GTA VI posts for Instagram and Facebook.
+        checker_role: >-
+          You check gaming news posts. Be strict that every game fact, date, score, sales figure
+          and price comes from the approved facts, and that no rumour is stated as fact.
+        planner_notes: >-
+          Pillars: news (one approved fact, explained with energy), myth (a common
+          misunderstanding or scam, such as APK downloads or PC release claims, corrected with
+          approved facts), question (ask fans something, using facts for context), list (a short
+          carousel recap of several approved facts). Never present leaks or rumours as facts,
+          never link to downloads, mods or cheats, never use Rockstar's art or logos.
+        voice: >-
+          Hinglish, like a friendly Indian gamer talking to friends: energetic, honest, a few emojis.
+          Short lines. Hype is fine, but every game fact must come from the facts file. No piracy,
+          no cheats, no downloads. End with the call to action.
+        blocked_phrases: ["apk download", "free download", "leaked", "mod apk", "crack", "guaranteed"]
+        allowed_domains: [youtube.com]
+      schedule:
+        slots: ["19:00"]
+        formats: {single: 5, carousel: 2}
+        pillars: {news: 0.35, myth: 0.25, question: 0.2, list: 0.2}
+        repeat_after_weeks: 2
+      research:
+        sources: ["https://www.rockstargames.com/newswire"]
+
+  popcorn-facebook:
+    enabled: false
+    platform: facebook
+    page_id: "103542261954827"          # Popcorn Gaming
+    derive_from: popcorn-instagram
+    slot_offset_minutes: 30
+    approval: manual
+    overrides: *popcorn
+
+  genz-instagram:
+    enabled: false
+    platform: instagram
+    ig_user_id: "17841453942951885"     # @genzmotivation_official
+    approval: manual
+    overrides: &genz
+      brand:
+        facts_file: brands/genz/facts.yaml
+        library_file: brands/genz/library.yaml
+        facts_max_age_days: 365
+        theme: genz
+        max_hashtags: 6
+        core_tags: ["#motivation", "#genzmotivation"]
+        hashtag_rule: "3-4 topic hashtags about mindset and growth (2 brand hashtags are added automatically)."
+        writer_role: >-
+          You write short, original motivation posts for Genz Motivation, an Instagram page for
+          young people. Every line is in our own words.
+        planner_role: You plan a daily motivation page's posts for young people.
+        checker_role: >-
+          You check motivation posts. Be strict that nothing is attributed to a real person and that
+          there are no promises about money, health or guaranteed results; relaxed about style.
+        planner_notes: >-
+          Pillars: mindset, discipline, self-respect, focus (study and work). One idea per post,
+          something a young person can act on today. Never quote or name famous people, never
+          promise money, fame or results, no medical or mental-health advice, no shaming.
+        voice: >-
+          Punchy, warm English for Gen Z. Short lines, real talk, one or two emojis. Encouraging,
+          never preachy or toxic. End with the call to action.
+        blocked_phrases: ["get rich", "guaranteed", "millionaire", "cure", "depression", "said:"]
+        allowed_domains: [instagram.com]
+      schedule:
+        slots: ["08:00"]
+        formats: {single: 6, carousel: 1}
+        pillars: {mindset: 0.3, discipline: 0.3, self-respect: 0.2, focus: 0.2}
+        repeat_after_weeks: 4
+      research:
+        sources: []
+
+  genz-facebook:
+    enabled: false
+    platform: facebook
+    page_id: "108532915497175"          # The Genz Movies
+    derive_from: genz-instagram
+    slot_offset_minutes: 30
+    approval: manual
+    overrides: *genz
+
+  dws-instagram:
+    enabled: false
+    platform: instagram
+    ig_user_id: "17841451152681701"     # @dimensionwebsolutions
+    approval: manual
+    overrides: &dws
+      brand:
+        facts_file: brands/dws/facts.yaml
+        library_file: brands/dws/library.yaml
+        facts_max_age_days: 365
+        theme: dws
+        max_hashtags: 6
+        core_tags: ["#smallbusiness", "#websitetips"]
+        hashtag_rule: "3-4 topic hashtags about websites and small business (2 brand hashtags are added automatically)."
+        writer_role: >-
+          You write practical web tips for Dimension Web Solutions, for small business owners who
+          aren't technical.
+        planner_role: You plan a web company's weekly tips for small business owners.
+        checker_role: >-
+          You check web tips. Be strict that nothing is sold, no price, plan or offer is named and no
+          link is given, and that technical advice is correct and safe.
+        planner_notes: >-
+          Pillars: tip (one quick fix a non-technical owner can do), security (simple website and
+          email safety), domains (owning and renewing a domain), speed (making a site load faster).
+          The company's website is offline, so sell nothing: no prices, plans, offers or links.
+        voice: >-
+          Clear, friendly and practical, like a helpful web developer friend. Plain words, no
+          jargon without explaining it. At most one emoji. End with the call to action.
+        blocked_phrases: ["discount", "% off", "₹", "guaranteed", "dimensionwebsolutions.in"]
+        allowed_domains: []
+      schedule:
+        slots: ["11:00"]
+        days: [Mon, Wed, Fri]
+        formats: {single: 2, carousel: 1}
+        pillars: {tip: 0.35, security: 0.25, domains: 0.2, speed: 0.2}
+        repeat_after_weeks: 6
+      research:
+        sources: []
+
+  dws-facebook:
+    enabled: false
+    platform: facebook
+    page_id: "110839444800028"          # Dimension Web Solutions
+    derive_from: dws-instagram
+    slot_offset_minutes: 30
+    approval: manual
+    overrides: *dws
+
+  dme-facebook:
+    enabled: false
+    platform: facebook
+    page_id: "100113352977450"          # Dimension Marketing Experts
+    approval: manual
+    overrides:
+      brand:
+        facts_file: brands/dme/facts.yaml
+        library_file: brands/dme/library.yaml
+        facts_max_age_days: 365
+        theme: dme
+        max_hashtags: 5
+        core_tags: ["#digitalmarketing", "#learnmarketing"]
+        hashtag_rule: "2-3 topic hashtags about marketing (2 brand hashtags are added automatically)."
+        writer_role: >-
+          You write Facebook posts for Dimension Marketing Experts, which teaches digital marketing
+          skills to beginners in simple steps.
+        planner_role: You plan a marketing education Page's weekly lessons for beginners.
+        checker_role: >-
+          You check marketing lessons. Be strict about income promises, named-tool claims and
+          prices (there must be none); relaxed about style.
+        planner_notes: >-
+          Pillars: seo, ads, email, content, affiliate. One skill per post, explained so a beginner
+          can try it today. Don't name tools or their prices or features, never promise income or
+          results, say plainly that results take time.
+        voice: >-
+          Friendly teacher: plain words, short steps, one emoji at most. End with the call to action.
+        blocked_phrases: ["guaranteed", "passive income", "get rich", "overnight", "make money fast"]
+        allowed_domains: []
+      schedule:
+        slots: ["18:00"]
+        days: [Tue, Thu, Sat]
+        formats: {single: 2, carousel: 1}
+        pillars: {seo: 0.2, ads: 0.25, email: 0.15, content: 0.2, affiliate: 0.2}
+        repeat_after_weeks: 6
+      research:
+        sources: []

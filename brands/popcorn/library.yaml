@@ -1,0 +1,62 @@
+# Style examples for Popcorn Gaming: Hinglish (Roman Hindi + English), hype but
+# honest, facts only from facts.yaml, no rumours stated as fact, no download links.
+posts:
+  - id: apk-warning
+    pillar: myth
+    format: single
+    title: GTA 6 APK? Pehle yeh dekho.
+    facts: [gta6.mobile, gta6.release]
+    hashtags: ["#gta6", "#gtavi", "#scamalert"]
+    caption: |-
+      GTA 6 ka APK dhoondh rahe ho? Ruko! ⚠️
+
+      GTA VI sirf PS5 aur Xbox Series X|S par aaya hai. Android ya iPhone version hai hi nahi.
+
+      Jo sites "GTA 6 APK" de rahi hain, woh Rockstar ki nahi hain. Inse phone mein virus aa sakta hai ya account hack ho sakta hai.
+
+      Apne doston ko bhi share karo, taaki koi scam mein na phase. 🙏
+
+      Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi
+    slides:
+      - {t: myth, myth: "GTA 6 ka APK phone par chalega.", fact: "GTA VI ka Android ya iPhone version hai hi nahi. APK sites scam ho sakti hain."}
+
+  - id: awards-recap
+    pillar: news
+    format: carousel
+    title: GTA 6 ka record saal, 3 slides mein.
+    facts: [gta6.metacritic, gta6.goty, gta6.lucia]
+    hashtags: ["#gta6", "#thegameawards", "#rockstargames"]
+    caption: |-
+      GTA 6 ne 2026 mein kya kya jeeta? 🏆
+
+      Metacritic par 99, jo site ka sabse top score hai (Ocarina of Time ke saath tie).
+      The Game Awards mein Game of the Year.
+      Aur Lucia ke role ke liye Manni L. Perez ko Best Performance.
+
+      Tumhara favourite moment kaunsa tha? Comment mein batao. 👇
+
+      Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi
+    slides:
+      - {t: hook, eyebrow: "GTA 6 · 2026", title: "Ek saal, [[teen bade records.]]", sub: "Swipe karo aur dekho."}
+      - {t: stat, eyebrow: "Metacritic", big: "99", label: "Site ka [[sabse top]] score", note: "Ocarina of Time ke saath tie."}
+      - {t: tip, eyebrow: "The Game Awards", num: "", title: "[[Game of the Year]]", body: "10 December 2026."}
+      - {t: cta, title: "Tumhara [[favourite moment?]]", lines: ["Comment mein batao", "Daily GTA 6 updates", "YouTube: @popcorngaminghindi"]}
+
+  - id: pc-question
+    pillar: question
+    format: single
+    title: GTA 6 PC par kab?
+    facts: [gta6.pc, gta6.release]
+    hashtags: ["#gta6", "#pcgaming", "#gtavi"]
+    caption: |-
+      Sabse bada sawaal: GTA 6 PC par kab aayega? 🤔
+
+      Abhi tak Rockstar ne PC version announce nahi kiya hai. Game abhi sirf PS5 aur Xbox Series X|S par hai.
+
+      Jab bhi official news aayegi, hum yahan sabse pehle batayenge.
+
+      Tum PC ka wait kar rahe ho ya console le liya? 👇
+
+      Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi
+    slides:
+      - {t: hook, eyebrow: "Sabse bada sawaal", title: "GTA 6 [[PC par kab?]]", sub: "Rockstar ne abhi tak PC version announce nahi kiya."}

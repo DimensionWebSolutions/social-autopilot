@@ -1,0 +1,23 @@
+# Dimension Web Solutions (Facebook Page and Instagram @dimensionwebsolutions).
+# The website dimensionwebsolutions.in did not load on 23 Dec 2026, so posts
+# sell nothing, name no prices or plans and give no link. They share practical
+# web tips for small businesses in our own words. Checked 23 Dec 2026.
+brand:
+  name: Dimension Web Solutions
+  url: instagram.com/dimensionwebsolutions
+  handle: "@dimensionwebsolutions"
+  cta: "Follow Dimension Web Solutions for a web tip every week. Questions? Send us a message."
+
+facts:
+  - id: brand.what
+    text: "Dimension Web Solutions shares practical tips on domains, hosting, website speed and website security for small businesses."
+    source: "Brand description (our own)"
+    checked: 2026-12-23
+  - id: web.https
+    text: "HTTPS encrypts the connection between a visitor's browser and a website, and browsers mark sites without it as 'Not secure'."
+    source: "General web standard (MDN, browser vendors)"
+    checked: 2026-12-23
+  - id: web.renewal
+    text: "If a domain registration isn't renewed before it expires, the website and email on that domain stop working, and the name can eventually be registered by someone else."
+    source: "General domain registration practice (ICANN)"
+    checked: 2026-12-23

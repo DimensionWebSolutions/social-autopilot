@@ -39,6 +39,33 @@ THEMES = {
         "fonts": {"display": "serif_b", "display_x": "serif_b"},
     },
 }
+def _brand_theme(brand, cta, cta_line, initial, colors):
+    return {"brand": brand, "by": "", "cta": cta, "cta_line": cta_line, "logo": "badge", "initial": initial,
+            "cta_box": False, "colors": colors, "fonts": {}}
+
+
+THEMES.update({
+    "popcorn": _brand_theme("Popcorn Gaming", "GTA 6 news · Hindi + English", "YouTube  ·  @popcorngaminghindi", "P",
+                            {"BG": (18, 12, 30), "INK": (255, 246, 230), "MUTED": (176, 160, 190), "LINE": (60, 44, 84),
+                             "CARD": (30, 22, 48), "DARK": (10, 6, 18), "DARK2": (40, 28, 62), "CYAN": (255, 196, 40),
+                             "VIOLET": (236, 72, 153), "GREEN": (120, 220, 140), "RED": (255, 92, 92),
+                             "REDBG": (66, 24, 40), "GREENBG": (24, 56, 40)}),
+    "genz": _brand_theme("Genz Motivation", "Daily motivation", "Follow  ·  @genzmotivation_official", "G",
+                         {"BG": (12, 12, 12), "INK": (250, 250, 245), "MUTED": (160, 160, 152), "LINE": (48, 48, 48),
+                          "CARD": (24, 24, 24), "DARK": (6, 6, 6), "DARK2": (34, 34, 34), "CYAN": (198, 255, 60),
+                          "VIOLET": (60, 220, 200), "GREEN": (160, 230, 120), "RED": (255, 100, 90),
+                          "REDBG": (60, 26, 24), "GREENBG": (28, 52, 30)}),
+    "dws": _brand_theme("Dimension Web Solutions", "Web tips for small businesses", "Follow for weekly web tips", "D",
+                        {"BG": (244, 247, 252), "INK": (14, 24, 44), "MUTED": (92, 104, 128), "LINE": (214, 222, 236),
+                         "CARD": (255, 255, 255), "DARK": (14, 24, 44), "DARK2": (30, 44, 74), "CYAN": (37, 99, 235),
+                         "VIOLET": (14, 165, 233), "GREEN": (22, 163, 74), "RED": (220, 38, 38),
+                         "REDBG": (254, 226, 226), "GREENBG": (220, 252, 231)}),
+    "dme": _brand_theme("Dimension Marketing Experts", "Marketing skills, one tip at a time", "Follow for marketing tips", "M",
+                        {"BG": (250, 246, 240), "INK": (30, 26, 22), "MUTED": (110, 100, 90), "LINE": (228, 218, 204),
+                         "CARD": (255, 255, 255), "DARK": (30, 26, 22), "DARK2": (60, 50, 40), "CYAN": (234, 88, 12),
+                         "VIOLET": (219, 39, 119), "GREEN": (22, 163, 74), "RED": (220, 38, 38),
+                         "REDBG": (254, 226, 226), "GREENBG": (220, 252, 231)}),
+})
 THEME = THEMES["launchpad"]
 _DEFAULT_COLORS = None
 
@@ -114,6 +141,33 @@ THEMES = {
         "fonts": {"display": "serif_b", "display_x": "serif_b"},
     },
 }
+def _brand_theme(brand, cta, cta_line, initial, colors):
+    return {"brand": brand, "by": "", "cta": cta, "cta_line": cta_line, "logo": "badge", "initial": initial,
+            "cta_box": False, "colors": colors, "fonts": {}}
+
+
+THEMES.update({
+    "popcorn": _brand_theme("Popcorn Gaming", "GTA 6 news · Hindi + English", "YouTube  ·  @popcorngaminghindi", "P",
+                            {"BG": (18, 12, 30), "INK": (255, 246, 230), "MUTED": (176, 160, 190), "LINE": (60, 44, 84),
+                             "CARD": (30, 22, 48), "DARK": (10, 6, 18), "DARK2": (40, 28, 62), "CYAN": (255, 196, 40),
+                             "VIOLET": (236, 72, 153), "GREEN": (120, 220, 140), "RED": (255, 92, 92),
+                             "REDBG": (66, 24, 40), "GREENBG": (24, 56, 40)}),
+    "genz": _brand_theme("Genz Motivation", "Daily motivation", "Follow  ·  @genzmotivation_official", "G",
+                         {"BG": (12, 12, 12), "INK": (250, 250, 245), "MUTED": (160, 160, 152), "LINE": (48, 48, 48),
+                          "CARD": (24, 24, 24), "DARK": (6, 6, 6), "DARK2": (34, 34, 34), "CYAN": (198, 255, 60),
+                          "VIOLET": (60, 220, 200), "GREEN": (160, 230, 120), "RED": (255, 100, 90),
+                          "REDBG": (60, 26, 24), "GREENBG": (28, 52, 30)}),
+    "dws": _brand_theme("Dimension Web Solutions", "Web tips for small businesses", "Follow for weekly web tips", "D",
+                        {"BG": (244, 247, 252), "INK": (14, 24, 44), "MUTED": (92, 104, 128), "LINE": (214, 222, 236),
+                         "CARD": (255, 255, 255), "DARK": (14, 24, 44), "DARK2": (30, 44, 74), "CYAN": (37, 99, 235),
+                         "VIOLET": (14, 165, 233), "GREEN": (22, 163, 74), "RED": (220, 38, 38),
+                         "REDBG": (254, 226, 226), "GREENBG": (220, 252, 231)}),
+    "dme": _brand_theme("Dimension Marketing Experts", "Marketing skills, one tip at a time", "Follow for marketing tips", "M",
+                        {"BG": (250, 246, 240), "INK": (30, 26, 22), "MUTED": (110, 100, 90), "LINE": (228, 218, 204),
+                         "CARD": (255, 255, 255), "DARK": (30, 26, 22), "DARK2": (60, 50, 40), "CYAN": (234, 88, 12),
+                         "VIOLET": (219, 39, 119), "GREEN": (22, 163, 74), "RED": (220, 38, 38),
+                         "REDBG": (254, 226, 226), "GREENBG": (220, 252, 231)}),
+})
 THEME = THEMES["launchpad"]
 _DEFAULT_COLORS = None
 
@@ -275,6 +329,12 @@ class Canvas:
         self.circle(x + w * 0.88, y + h * 0.88, r, VIOLET)
         return w
 
+    def badge(self, x, y, h=34):
+        """A rounded square in the brand colour with the brand's initial."""
+        self.rect(x, y, h, h, fill=CYAN, r=int(h * 0.24))
+        self.text(x + h / 2, y + h / 2 + 1, THEME.get("initial", "•"), font("bold", int(h * 0.6)), fill=BG, anchor="mm")
+        return h
+
     def moon(self, x, y, h=34):
         """Ancient Mind Co mark: a crescent moon over a small flame dot."""
         r = h * 0.42
@@ -288,7 +348,7 @@ class Canvas:
         cta = cta or THEME["cta"]
         y = H - 92
         self.d.line([(self.s(72), self.s(y - 28)), (self.s(W - 72), self.s(y - 28))], fill=self.line, width=self.s(2))
-        lw = (self.moon if THEME.get("logo") == "moon" else self.logo)(72, y - 4, 34)
+        lw = {"moon": self.moon, "badge": self.badge}.get(THEME.get("logo"), self.logo)(72, y - 4, 34)
         bf = font("serif_b", 30) if THEME.get("logo") == "moon" else font("semi", 30)
         self.text(72 + lw + 14, y + 13, THEME["brand"], bf, anchor="lm")
         if THEME.get("by"):
