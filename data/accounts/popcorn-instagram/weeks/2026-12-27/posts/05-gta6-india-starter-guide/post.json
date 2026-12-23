@@ -7,7 +7,7 @@
   "pillar": "list",
   "topic": "gta6-india-starter-guide",
   "title": "Starting GTA VI this New Year? Read this first",
-  "caption": "New Year pe GTA VI start karne ka plan hai? Pehle yeh basics dekh lo. 🎮\n\nConsole: game PlayStation 5 aur Xbox Series X|S par hai. Launch hua tha 19 November 2026 ko.\n\nIndia launch price: Standard Edition Rs 5,999 aur Ultimate Edition Rs 7,499. Yeh launch prices hain, toh kharidne se pehle current price zaroor check karna. 💸\n\nLeads: Lucia aur Jason.\nMap: state of Leonida, jahan apni Vice City hai. 🌴\n\nTum kis console par khel rahe ho? Comment mein batao, aur yeh post us dost ko bhejo jo New Year pe start karne wala hai. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "caption": "New Year par GTA VI start kar rahe ho? Pehle yeh basics dekh lo. 🎮\n\nGame 19 November 2026 ko PlayStation 5 aur Xbox Series X|S par launch hua. Toh pehle apna console check karo.\n\nIndia launch prices:\nStandard Edition: Rs 5,999\nUltimate Edition: Rs 7,499\nYeh launch prices hain, isliye kharidne se pehle current price zaroor check kar lena. 👀\n\nStory mein do leads milenge, Lucia aur Jason. Aur map? State of Leonida, jahan apni Vice City hai. 🌴\n\nTum kaunsa edition loge, Standard ya Ultimate? Comment mein batao, aur us dost ko bhejo jo New Year par start karne wala hai. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
   "hashtags": [
     "#gta6",
     "#gtavi",
@@ -24,21 +24,20 @@
     {
       "t": "hook",
       "eyebrow": "GTA VI · Beginner guide",
-      "title": "New Year pe GTA VI start? [[Pehle yeh padho]]",
-      "sub": "Console, price, characters aur map. Sab simple mein. 🎮",
-      "chip": "Swipe karo"
+      "title": "New Year par GTA VI? [[Pehle yeh padho.]]",
+      "sub": "Console, price, leads aur map. Sab basics yahan."
     },
     {
       "t": "tip",
       "eyebrow": "Supported consoles",
       "num": "01",
-      "title": "Pehle apna [[console check]] karo",
-      "body": "GTA VI PlayStation 5 aur Xbox Series X|S par hai. Launch: 19 November 2026."
+      "title": "[[PS5]] ya [[Xbox Series X|S]]",
+      "body": "GTA VI 19 November 2026 ko inhi consoles par launch hua. Pehle apna console check karo."
     },
     {
       "t": "rows",
       "eyebrow": "India launch prices",
-      "title": "Launch par [[kitne ka tha?]]",
+      "title": "India mein [[launch price]] kya tha?",
       "rows": [
         [
           "Rs 5,999",
@@ -56,18 +55,18 @@
       "eyebrow": "Lead characters",
       "num": "03",
       "title": "Milo [[Lucia aur Jason]] se",
-      "body": "GTA VI ke do lead characters. Poori kahani ke center mein yahi jodi hai. 🔥"
+      "body": "GTA VI ke do lead characters. Story inhi dono ke saath chalegi."
     },
     {
       "t": "tip",
       "eyebrow": "Game ka map",
       "num": "04",
       "title": "Welcome to [[Leonida]]",
-      "body": "Game state of Leonida mein set hai, aur Vice City bhi yahin hai. 🌴"
+      "body": "Game isi state mein set hai, aur Vice City bhi yahin hai. 🌴"
     },
     {
       "t": "cta",
-      "title": "Tum kis [[console]] par kheloge?",
+      "title": "Tum [[kaunsa edition]] loge?",
       "lines": [
         "Comment mein batao",
         "Popcorn Gaming ko follow karo",
@@ -77,17 +76,14 @@
   ],
   "voiceover": "",
   "written_by": "ai",
-  "made_at": "2026-12-23T06:06:16.952888+05:30",
-  "status": "blocked",
+  "made_at": "2026-12-23T06:13:15.815373+05:30",
+  "status": "ready",
   "review": {
-    "at": "2026-12-23T06:06:18.246805+05:30",
-    "passed": false,
-    "problems": [
-      "Figure '999' isn't in the approved facts",
-      "Figure '499' isn't in the approved facts"
-    ],
+    "at": "2026-12-23T06:13:19.479699+05:30",
+    "passed": true,
+    "problems": [],
     "warnings": [],
-    "ai_fact_check": false
+    "ai_fact_check": true
   },
   "approval": null,
   "publish": null,

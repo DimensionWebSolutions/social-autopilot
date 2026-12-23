@@ -1,14 +1,10 @@
 # Week of 2026-12-27: 7 posts
 
-Planned in **ai** mode. Status: 1 blocked, 6 ready
+Planned in **ai** mode. Status: 7 ready
 
 Pillar weights used: news 0.35, myth 0.25, question 0.20, list 0.20
 
 ![contact sheet](contact-sheet.jpg)
-
-## Blocked by the reviewer
-
-- **05 Starting GTA VI this New Year? Read this first**: Figure '999' isn't in the approved facts; Figure '499' isn't in the approved facts
 
 ## Posts
 
@@ -99,19 +95,21 @@ Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaming
 ### 05 · Thu 31 Dec, 19:00 · carousel · list
 
 **Starting GTA VI this New Year? Read this first**  
-Status: blocked · written by: ai · facts: gta6.release, gta6.india_price, gta6.leads
+Status: ready · written by: ai · facts: gta6.release, gta6.india_price, gta6.leads
 
 ```
-New Year pe GTA VI start karne ka plan hai? Pehle yeh basics dekh lo. 🎮
+New Year par GTA VI start kar rahe ho? Pehle yeh basics dekh lo. 🎮
 
-Console: game PlayStation 5 aur Xbox Series X|S par hai. Launch hua tha 19 November 2026 ko.
+Game 19 November 2026 ko PlayStation 5 aur Xbox Series X|S par launch hua. Toh pehle apna console check karo.
 
-India launch price: Standard Edition Rs 5,999 aur Ultimate Edition Rs 7,499. Yeh launch prices hain, toh kharidne se pehle current price zaroor check karna. 💸
+India launch prices:
+Standard Edition: Rs 5,999
+Ultimate Edition: Rs 7,499
+Yeh launch prices hain, isliye kharidne se pehle current price zaroor check kar lena. 👀
 
-Leads: Lucia aur Jason.
-Map: state of Leonida, jahan apni Vice City hai. 🌴
+Story mein do leads milenge, Lucia aur Jason. Aur map? State of Leonida, jahan apni Vice City hai. 🌴
 
-Tum kis console par khel rahe ho? Comment mein batao, aur yeh post us dost ko bhejo jo New Year pe start karne wala hai. 👇
+Tum kaunsa edition loge, Standard ya Ultimate? Comment mein batao, aur us dost ko bhejo jo New Year par start karne wala hai. 👇
 
 Aur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi
 
