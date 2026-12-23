@@ -358,7 +358,7 @@ accounts:
   # 10,000 daily quota units, so about 6 a day per Google project.
   # Shared secrets: YT_CLIENT_ID, YT_CLIENT_SECRET (one Google OAuth client).
   axonscape-youtube:
-    enabled: false          # channel not chosen yet; turn on after verify-youtube passes
+    enabled: false          # new Axonscape channel (his pick, Dec 23); turn on after verify-youtube passes
     platform: youtube
     derive_from: axonscape
     slot_offset_minutes: 120
@@ -366,7 +366,7 @@ accounts:
     secrets: {refresh_token: YT_AXONSCAPE_REFRESH_TOKEN}
     overrides:
       youtube:
-        privacy: public          # "private" to test uploads first
+        privacy: private         # first upload goes up private as a test; switch to public after
         synthetic_media: true    # YouTube's altered or synthetic content label
         category_id: 28          # Science & Technology
         language: en
