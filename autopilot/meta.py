@@ -67,3 +67,35 @@ def check(version="v27.0"):
         pages.append(entry)
     out["pages"] = pages
     return out
+
+
+def profiles(version="v27.0", limit=12):
+    """Read-only look at each Page and its Instagram: profile text and recent
+    post captions, so each brand's style can match what it already posts."""
+    out = []
+    body = _get("me/accounts", {"fields": "id,name,instagram_business_account{id,username}", "limit": "50"}, version)
+    for p in body.get("data", []):
+        tok = page_token(p["id"], version)
+        entry = {"id": p["id"], "name": p.get("name")}
+        try:
+            info = _get(p["id"], {"fields": "about,description,category,website,fan_count,followers_count,link"}, version, tok)
+            entry.update({k: info.get(k) for k in ("about", "description", "category", "website", "fan_count", "followers_count", "link")})
+        except RuntimeError as e:
+            entry["info_error"] = str(e)
+        try:
+            posts = _get(f"{p['id']}/posts", {"fields": "message,created_time", "limit": str(limit)}, version, tok).get("data", [])
+            entry["recent_posts"] = [{"at": x.get("created_time"), "text": (x.get("message") or "")[:400]} for x in posts]
+        except RuntimeError as e:
+            entry["posts_error"] = str(e)
+        ig = p.get("instagram_business_account")
+        if ig:
+            try:
+                igi = _get(ig["id"], {"fields": "username,name,biography,website,followers_count,media_count"}, version, tok)
+                media = _get(f"{ig['id']}/media", {"fields": "caption,media_type,timestamp,like_count,comments_count", "limit": str(limit)}, version, tok).get("data", [])
+                entry["instagram"] = {**igi, "recent": [{"at": m.get("timestamp"), "type": m.get("media_type"),
+                                                          "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                                                          "text": (m.get("caption") or "")[:400]} for m in media]}
+            except RuntimeError as e:
+                entry["instagram_error"] = str(e)
+        out.append(entry)
+    return out

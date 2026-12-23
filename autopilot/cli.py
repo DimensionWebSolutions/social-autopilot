@@ -346,6 +346,13 @@ def cmd_meta_check(settings, args):
     res = meta.check(settings.get("platforms.facebook.api_version") or settings.get("platforms.instagram.api_version", "v27.0"))
     log(json.dumps(res, indent=2))
     (settings.data_dir / "meta_check.json").write_text(json.dumps(res, indent=2) + "\n")
+    if res.get("key_set"):
+        try:
+            prof = meta.profiles(settings.get("platforms.facebook.api_version") or settings.get("platforms.instagram.api_version", "v27.0"))
+            (settings.data_dir / "meta_profiles.json").write_text(json.dumps(prof, indent=2, ensure_ascii=False) + "\n")
+            log(f"Saved profiles for {len(prof)} Pages")
+        except RuntimeError as e:
+            log(f"Couldn't read profiles: {e}")
     return 0 if res.get("key_set") and res.get("pages") else 1
 
 
