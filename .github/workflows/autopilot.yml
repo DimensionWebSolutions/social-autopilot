@@ -31,7 +31,7 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, verify-youtube, meta-check, demo]
+        options: [approve-week, make-week, deploy-pages, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, verify-youtube, meta-check, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
@@ -111,7 +111,8 @@ jobs:
             esac
           fi
           echo "action=$A" >> "$GITHUB_OUTPUT"
-          if [ "$A" = make-week ] || [ "$A" = approve-week ] || [ "$A" = redo-posts ] || [ "$A" = rerender-week ]; then echo "deploy=yes" >> "$GITHUB_OUTPUT"; fi
+          # "true", not "yes": GitHub hides any output equal to a secret's value (AUTOPILOT_LIVE is "yes"), which skipped every deploy
+          if [ "$A" = make-week ] || [ "$A" = approve-week ] || [ "$A" = redo-posts ] || [ "$A" = rerender-week ] || [ "$A" = deploy-pages ]; then echo "deploy=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Make next week
         if: steps.pick.outputs.action == 'make-week'
@@ -266,7 +267,7 @@ jobs:
   # Puts rendered images and videos online, where Instagram downloads them from.
   pages:
     needs: run
-    if: needs.run.outputs.deploy == 'yes'
+    if: needs.run.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
