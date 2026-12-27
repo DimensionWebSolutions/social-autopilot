@@ -62,9 +62,14 @@ env:
   IG_USER_ID: ${{ secrets.IG_USER_ID }}
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   META_SYSTEM_TOKEN: ${{ secrets.META_SYSTEM_TOKEN }}
-  # Every other secret (Threads, YouTube and per-account keys) by name, so a new
-  # account only needs its secret added in GitHub, not a new line here.
-  ALL_SECRETS: ${{ toJSON(secrets) }}
+  # Per-account keys, listed one by one (each new account's secret needs a line here).
+  THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+  THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+  AMC_FB_PAGE_ID: ${{ secrets.AMC_FB_PAGE_ID }}
+  AMC_FB_PAGE_TOKEN: ${{ secrets.AMC_FB_PAGE_TOKEN }}
+  YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+  YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+  YT_AXONSCAPE_REFRESH_TOKEN: ${{ secrets.YT_AXONSCAPE_REFRESH_TOKEN }}
   AUTOPILOT_LIVE: ${{ secrets.AUTOPILOT_LIVE }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
   ALERT_FILE: ${{ github.workspace }}/../alert.md

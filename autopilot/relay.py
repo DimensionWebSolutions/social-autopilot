@@ -23,7 +23,7 @@ import os
 import subprocess
 import sys
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from . import config
 from .store import Store, now, read_json, write_json
@@ -143,6 +143,29 @@ def _autopilot_busy():
     return total > 0
 
 
+def _last_run_blocked():
+    """The newest Social Autopilot run, if it was refused or held by GitHub in the
+    last 15 minutes (for example 'action_required'). Starting the step again would
+    only be refused again, so the relay waits and raises an alert instead."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        return None
+    try:
+        r = subprocess.run(["gh", "api", f"repos/{repo}/actions/workflows/autopilot.yml/runs?per_page=1",
+                            "--jq", ".workflow_runs[0] | [.conclusion // \"\", .created_at] | @tsv"],
+                           capture_output=True, text=True, timeout=60)
+        concl, created = (r.stdout.strip().split("\t") + [""])[:2]
+    except Exception:
+        return None
+    if concl not in ("action_required", "startup_failure"):
+        return None
+    try:
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(created.replace("Z", "+00:00"))).total_seconds()
+    except ValueError:
+        return None
+    return concl if age < 900 else None
+
+
 def tick(max_wait=1800, poll=300, sync=True):
     start = time.monotonic()
     while True:
@@ -153,6 +176,11 @@ def tick(max_wait=1800, poll=300, sync=True):
         step, ev = due_now(settings, t_now)
         left = max_wait - (time.monotonic() - start)
         if step:
+            blocked = _last_run_blocked()
+            if blocked:
+                print(f"relay: GitHub held the last Social Autopilot run ({blocked}); not starting it again", flush=True)
+                time.sleep(max(left, 0))
+                raise SystemExit(f"GitHub is holding Social Autopilot runs ({blocked}); see the Actions tab")
             if _autopilot_busy():
                 if left <= 60:
                     print("relay: a run is still going; the next relay run will pick this up", flush=True)
