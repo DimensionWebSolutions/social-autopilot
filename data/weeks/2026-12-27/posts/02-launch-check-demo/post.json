@@ -7,7 +7,7 @@
   "pillar": "product",
   "topic": "launch-check-demo",
   "title": "Is your app ready to launch? Find out in about 30 seconds.",
-  "caption": "Is your AI-built app ready to launch? You can find out in about 30 seconds. ⏱️\n\nOpen a terminal and run:\nnpx @axonscape/launchpad launch-check\n\nRun this way, the check happens on your own computer and uploads nothing. It's free, and you don't need an account.\n\nEvery finding comes with a fix. You also get one request to copy and paste into the AI tool that built your app. So if you built it by chatting, you can start fixing it the same way.\n\nSave this for launch day, or try it on the project you have open right now.\n\nFree launch check: link in bio",
+  "caption": "Is your AI-built app ready to launch? You can find out in about 30 seconds. ⏱️\n\nOpen a terminal and run:\nnpx @axonscape/launchpad launch-check\n\nRun this way, the check happens on your own computer. It's free, and you don't need an account.\n\nEvery finding comes with a fix. You also get one request to copy and paste into the AI tool that built your app. So if you built it by chatting, you can start fixing it the same way.\n\nSave this for launch day, or try it on the project you have open right now.\n\nFree launch check: link in bio",
   "hashtags": [
     "#lovable",
     "#boltnew",
@@ -45,7 +45,7 @@
         ],
         [
           "check",
-          "Uploads nothing when run with npx"
+          "Runs on your computer with npx"
         ]
       ]
     },
@@ -54,7 +54,7 @@
       "eyebrow": "Step 1",
       "num": "01",
       "title": "Run [[one command]]",
-      "body": "npx @axonscape/launchpad launch-check. It runs on your computer and uploads nothing."
+      "body": "npx @axonscape/launchpad launch-check. It runs on your computer."
     },
     {
       "t": "tip",
@@ -80,7 +80,7 @@
       ]
     }
   ],
-  "voiceover": "Is your app ready to launch? Run one command on your own computer. Nothing gets uploaded. Every finding comes with a fix. Copy one request into your AI tool. It's free, link in bio.",
+  "voiceover": "Is your app ready to launch? Run one command on your own computer. Every finding comes with a fix. Copy one request into your AI tool. It's free, link in bio.",
   "written_by": "ai",
   "made_at": "2026-12-22T16:48:28.785883+05:30",
   "status": "ready",
