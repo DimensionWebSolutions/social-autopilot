@@ -366,6 +366,7 @@ accounts:
     secrets: {refresh_token: YT_AXONSCAPE_REFRESH_TOKEN}
     overrides:
       youtube:
+        channel_id: UCR9mG7_sbtxbY3vf_PR3EeQ   # Axonscape (@axonscape); uploads stop if the key is for any other channel
         privacy: private         # first upload goes up private as a test; switch to public after
         synthetic_media: true    # YouTube's altered or synthetic content label
         category_id: 28          # Science & Technology

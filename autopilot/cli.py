@@ -348,6 +348,9 @@ def cmd_verify_youtube(settings, args):
         return 1
     me = yt.whoami()
     log(f"Key works for the YouTube channel '{me['username']}' ({me['media_count']} videos, id {me.get('id')})")
+    if yt.user_id and me.get("id") != yt.user_id:
+        log(f"Wrong channel: this account expects {yt.user_id}. Make the key again and pick the right channel.")
+        return 1
     return 0
 
 

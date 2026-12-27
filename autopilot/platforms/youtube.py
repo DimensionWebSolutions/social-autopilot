@@ -96,6 +96,7 @@ class YouTube(Platform):
                       "body": meta, "video": media_urls[0]})
         if dry_run:
             return {"media_id": "dry-run", "permalink": None, "calls": calls}
+        self.check_channel()
         video = requests.get(media_urls[0], timeout=120)
         if video.status_code != 200:
             raise YouTubeError(f"Couldn't fetch the video from the media site ({video.status_code})")
@@ -125,6 +126,15 @@ class YouTube(Platform):
         raise YouTubeError(f"Upload failed after retries: {last}")
 
     # ---- reading ----
+    def check_channel(self):
+        """Refuses to go on when the key belongs to another channel than the one in config."""
+        if not self.user_id:
+            return
+        me = self.whoami()
+        if me.get("id") != self.user_id:
+            raise YouTubeError(f"The key is for the channel '{me.get('username')}' ({me.get('id')}), "
+                               f"not the expected channel {self.user_id}. Make the key again and pick the right channel.")
+
     def whoami(self):
         ch = self._get("channels", {"part": "snippet,statistics", "mine": "true"}).get("items", [{}])[0]
         return {"username": ch.get("snippet", {}).get("title"), "media_count": ch.get("statistics", {}).get("videoCount", "?"),
