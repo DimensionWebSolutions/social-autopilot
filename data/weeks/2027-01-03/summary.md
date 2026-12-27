@@ -6,18 +6,6 @@ Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 
 ![contact sheet](contact-sheet.jpg)
 
-## Proposed fact changes (not applied)
-
-- add `pricing.projects`: Hobby covers 1 project, Starter 3, Builder 10 and Studio 30. (The pricing page states a project limit for each plan, and the current plan fact gives only Hobby's.)
-- add `pricing.launchpass`: A Launch pass is $15 once (₹799 in India) for Builder for 30 days, then back to Hobby. It doesn't renew. (This one-time purchase option is on the pricing page but missing from the list.)
-- add `pricing.launchforme`: Launch it for me is $299 flat (₹24,999 in India): Launchpad fixes what must be fixed and takes your app live on accounts you own. Bigger apps get a separate quote, agreed with you first. (This paid service and its flat price are on the pricing page but missing from the list.)
-- add `pricing.refundterms`: Your first payment on a plan, or a Launch pass, is refundable in full within 14 days, as long as nothing has been deployed with it since you paid. (These are the standard refund terms. The current refund fact covers only payments made before 1 February 2027.)
-- add `pricing.cancel`: You can cancel any time from Billing. You go back to Hobby and all your apps keep running, but you can't add another until you're within one project or on a paid plan. (The pricing page says what happens on cancelling, including the limit on adding projects, which the list doesn't cover.)
-- add `monitor.watch`: Launchpad can watch an app that's already live, using its address and GitHub repository: it checks the app every 5 minutes, sends alerts by email, Slack or Discord when it stops answering, and scans its code after every push. Nothing about the app changes. (This is a major feature of the 21 December release, and the current release fact mentions it only in passing.)
-- add `monitor.expiry`: Launchpad warns you 30 and 14 days before your app's certificate or domain runs out. (The changelog states these expiry alerts, and the list doesn't include them.)
-- add `security.fixprs`: Every plan includes fix pull requests for vulnerable packages. Turn them on for a project, and Launchpad opens a pull request when you ask. It never merges: you review it. (The pricing page lists this feature on every plan, and it is missing from the list.)
-- add `study.median`: The median launch score was 80/100 across all 222 apps: 70/100 for Lovable (94 apps) and 85/100 for v0 (116 apps). (The median score is a headline figure of the study and is missing from the list.)
-
 ## Posts
 
 ### 01 · Sun 03 Jan, 10:00 · carousel · education
@@ -47,24 +35,24 @@ Free launch check: link in bio
 
 ### 02 · Sun 03 Jan, 20:30 · reel · product
 
-**Check your app without uploading a thing**  
+**Check your app from your terminal**  
 Status: ready · written by: ai · facts: check.cli, check.free, check.speed
 
 ```
-Want to check your app before launch, but don't want to upload your code anywhere? You don't have to.
+Built an app with AI and getting ready to share it? You can check it right from your terminal. 💻
 
-Open a terminal and type:
+Open your project folder and type:
 npx @axonscape/launchpad launch-check
 
-The launch check runs on your own computer and uploads nothing. Give it about 30 seconds, then you'll see your findings. 💻
+That runs the launch check on your own computer. It takes about 30 seconds, then you can read through the findings.
 
-It's free, and there's no account to create. Just one command, whenever you're ready to run it.
+It's free, and you don't need an account. So you can run it today, even if launch day is still a while off.
 
-Building with Lovable, Bolt, v0, Cursor or Claude Code? Save this for launch day, so the command is handy when you need it.
+Save this post so the command is handy when you need it. 📌
 
 Free launch check: link in bio
 
-#vibecoding #lovable #cursor #claudecode #boltnew #appsecurity #webdev #aicoding #buildinpublic #indiehacker #solofounder #sideproject #appdevelopment
+#lovable #cursor #claudecode #boltnew #vibecoding #webdev #commandline #aicoding #buildinpublic #indiehacker #solofounder #sideproject #appdevelopment
 ```
 
 ### 03 · Mon 04 Jan, 10:00 · single · proof

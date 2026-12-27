@@ -6,16 +6,16 @@
   "format": "reel",
   "pillar": "product",
   "topic": "local-cli-check",
-  "title": "Check your app without uploading a thing",
-  "caption": "Want to check your app before launch, but don't want to upload your code anywhere? You don't have to.\n\nOpen a terminal and type:\nnpx @axonscape/launchpad launch-check\n\nThe launch check runs on your own computer and uploads nothing. Give it about 30 seconds, then you'll see your findings. 💻\n\nIt's free, and there's no account to create. Just one command, whenever you're ready to run it.\n\nBuilding with Lovable, Bolt, v0, Cursor or Claude Code? Save this for launch day, so the command is handy when you need it.\n\nFree launch check: link in bio",
+  "title": "Check your app from your terminal",
+  "caption": "Built an app with AI and getting ready to share it? You can check it right from your terminal. 💻\n\nOpen your project folder and type:\nnpx @axonscape/launchpad launch-check\n\nThat runs the launch check on your own computer. It takes about 30 seconds, then you can read through the findings.\n\nIt's free, and you don't need an account. So you can run it today, even if launch day is still a while off.\n\nSave this post so the command is handy when you need it. 📌\n\nFree launch check: link in bio",
   "hashtags": [
-    "#vibecoding",
     "#lovable",
     "#cursor",
     "#claudecode",
     "#boltnew",
-    "#appsecurity",
+    "#vibecoding",
     "#webdev",
+    "#commandline",
     "#aicoding",
     "#buildinpublic",
     "#indiehacker",
@@ -32,39 +32,58 @@
     {
       "t": "hook",
       "eyebrow": "Launch check",
-      "title": "Check your app [[without uploading]] a thing",
-      "sub": "One command in your terminal."
+      "title": "Check your app from [[your terminal]]",
+      "sub": "One command. About 30 seconds."
     },
     {
       "t": "tip",
       "eyebrow": "Type this",
       "num": "01",
-      "title": "Runs on [[your computer]]",
-      "body": "npx @axonscape/launchpad launch-check"
+      "title": "npx @axonscape/launchpad [[launch-check]]",
+      "body": "It runs on your own computer."
     },
     {
       "t": "stat",
-      "eyebrow": "Your code stays put",
-      "big": "0",
-      "label": "files [[uploaded]]",
-      "note": "The check takes about 30 seconds."
+      "eyebrow": "Time it takes",
+      "big": "30 sec",
+      "label": "is about all [[it takes]]",
+      "note": "Then read through your findings."
+    },
+    {
+      "t": "hook",
+      "eyebrow": "What it costs",
+      "title": "Free, with [[no account]]",
+      "items": [
+        [
+          "check",
+          "Free to run"
+        ],
+        [
+          "check",
+          "No account needed"
+        ],
+        [
+          "check",
+          "Runs on your own computer"
+        ]
+      ]
     },
     {
       "t": "cta",
-      "title": "Free launch check: [[link in bio]]",
+      "title": "Run your [[free launch check]]",
       "lines": [
-        "Free, no account",
-        "Runs on your computer",
-        "Uploads nothing"
+        "About 30 seconds",
+        "No account",
+        "Link in bio"
       ]
     }
   ],
-  "voiceover": "Want to check your app without uploading it? Open a terminal and run one command. It runs on your computer, uploads nothing, and takes about thirty seconds. It's free, with no account. Link in bio.",
+  "voiceover": "Built an app with AI? Open your terminal and run one command. The launch check runs on your own computer and takes about 30 seconds. It's free, with no account needed. Try it before you launch. Link in bio.",
   "written_by": "ai",
-  "made_at": "2026-12-27T18:43:10.534027+05:30",
+  "made_at": "2026-12-27T20:19:12.976407+05:30",
   "status": "ready",
   "review": {
-    "at": "2026-12-27T18:43:14.483025+05:30",
+    "at": "2026-12-27T20:19:19.586486+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],
@@ -77,11 +96,12 @@
     "slide-1.jpg",
     "slide-2.jpg",
     "slide-3.jpg",
-    "slide-4.jpg"
+    "slide-4.jpg",
+    "slide-5.jpg"
   ],
   "fit_ok": true,
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "video_seconds": 13.2,
+  "video_seconds": 16.4,
   "voiceover_used": false
 }
