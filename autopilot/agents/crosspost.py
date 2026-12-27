@@ -100,7 +100,7 @@ def run(settings, week, log=print):
             "id": sp["id"], "week": week, "n": sp["n"], "when": when.isoformat(), "format": sp["format"],
             "pillar": sp.get("pillar"), "topic": sp.get("topic"), "title": sp["title"],
             "caption": threads_text(sp["caption"], url) if settings.platform == "threads"
-                       else sp["caption"].replace("link in bio", url and f"link: {url}" or "link in bio"),
+                       else sp["caption"].replace("link in bio", url or "link in bio"),
             "hashtags": [] if settings.platform == "threads" else sp.get("hashtags", [])[: int(settings.get("max_hashtags", 3))],
             "fact_ids": sp.get("fact_ids", []), "slides": [], "files": files[:20],
             "video": sp.get("video"), "cover": sp.get("cover"),
