@@ -1,0 +1,75 @@
+{
+  "id": "14-plans-and-pricing",
+  "week": "2027-01-03",
+  "n": 14,
+  "when": "2027-01-09T20:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "plans-and-pricing",
+  "title": "Your first project is free",
+  "caption": "Your first project on Launchpad is free. 👋\n\nThat's the Hobby plan: one project, no monthly price. If you need a bigger plan, here's what each one costs:\n\nStarter: $6 a month\nBuilder: $15 a month\nStudio: $45 a month\n\nBuilding from India? Starter is ₹299, Builder is ₹799 and Studio is ₹2,499 a month.\n\nChanged your mind after paying? Payments made before 1 February 2027 are refundable within 14 days, for any reason.\n\nNot ready to pick a plan? Start by checking the app you've already built. You don't need an account.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#saaspricing",
+    "#indiehackers",
+    "#buildinpublic",
+    "#vibecoding",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "pricing.plans",
+    "pricing.refund",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "Launchpad pricing",
+      "title": "Your first project is [[free]]",
+      "rows": [
+        [
+          "Free",
+          "Hobby, for one project"
+        ],
+        [
+          "$6",
+          "Starter, per month"
+        ],
+        [
+          "$15",
+          "Builder, per month"
+        ],
+        [
+          "$45",
+          "Studio, per month"
+        ]
+      ],
+      "note": "India prices and refund details in the caption."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:43:38.379458+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:39.333461+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

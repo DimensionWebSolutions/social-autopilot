@@ -1,0 +1,78 @@
+{
+  "id": "07-committed-env-files",
+  "week": "2027-01-03",
+  "n": 7,
+  "when": "2027-01-06T10:00:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "committed-env-files",
+  "title": "5% had a .env file they must fix",
+  "caption": "Quick one for today: open your repo and look for a file called .env 👀\n\nWe ran our launch check on 222 public AI-built apps on 19 December 2026. 5% had a .env file committed that must be fixed. Another 16% had one worth fixing.\n\nSo take a minute and look through your own repo. Start with the file list, then check inside the folders too.\n\nFound one with a real key in it? Deleting the key from your code isn't enough. Git keeps history, so it can still be found in earlier commits. Revoke the key and replace it.\n\nNo .env in there? Nice, one less thing on your launch list.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#envfile",
+    "#github",
+    "#git",
+    "#appsecurity",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.env",
+    "study.method",
+    "general.git",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "your-app / main",
+      "title": "5% had a [[.env file]] they must fix",
+      "rows": [
+        [
+          "src/",
+          "Your app's code"
+        ],
+        [
+          ".env",
+          "[[Committed.]] Look here first."
+        ],
+        [
+          "package.json",
+          "Your dependencies"
+        ],
+        [
+          "README.md",
+          "Your project notes"
+        ]
+      ],
+      "note": "Launchpad study of 222 public AI-built apps, 19 December 2026"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:12.341587+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:20.127607+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

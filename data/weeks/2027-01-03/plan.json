@@ -1,0 +1,228 @@
+{
+  "week": "2027-01-03",
+  "made_at": "2026-12-27T18:41:16.703455+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "education": 0.35,
+    "proof": 0.25,
+    "product": 0.3,
+    "relatable": 0.1
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2027-01-03T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "education",
+      "topic": "email-records-spf-dkim-dmarc",
+      "title": "3 email records to check before you launch",
+      "angle": "Checklist carousel: one slide each for SPF, DKIM and DMARC as names to look for in your DNS setup. Then show that the launch check flags missing ones and gives a fix for each finding. Close with a prompt to save the post.",
+      "fact_ids": [
+        "check.flags",
+        "check.fixes"
+      ],
+      "source": "ai",
+      "why": "Opens the week with a saveable checklist on a topic not covered in recent weeks."
+    },
+    {
+      "n": 2,
+      "when": "2027-01-03T20:30:00+05:30",
+      "format": "reel",
+      "pillar": "product",
+      "topic": "local-cli-check",
+      "title": "Check your app without uploading a thing",
+      "angle": "Screen-recorded reel: open a terminal, type npx @axonscape/launchpad launch-check, and show the findings appear. On-screen text covers the three points: runs on your computer, uploads nothing, free with no account.",
+      "fact_ids": [
+        "check.cli",
+        "check.free",
+        "check.speed"
+      ],
+      "source": "ai",
+      "why": "A single command suits a short reel, and it answers the privacy worry about sharing code. It focuses on the local command rather than repeating the general demo."
+    },
+    {
+      "n": 3,
+      "when": "2027-01-04T10:00:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "launch-ready-21-percent",
+      "title": "Only 21% were launch-ready",
+      "angle": "Big-number graphic: 21% of 222 public AI-built apps scored 90 or more. The caption gives the study date and method, notes that a public repo isn't always a launched app, and asks followers what score they would expect.",
+      "fact_ids": [
+        "study.ready",
+        "study.method",
+        "study.caveat"
+      ],
+      "source": "ai",
+      "why": "One clear number works well as a single, and the question invites comments. It takes one specific result instead of repeating the study overview."
+    },
+    {
+      "n": 4,
+      "when": "2027-01-04T20:30:00+05:30",
+      "format": "single",
+      "pillar": "education",
+      "topic": "ai-keys-in-browser-code",
+      "title": "Is your AI API key in your browser code?",
+      "angle": "Question-led single with a simple mock code snippet and a fake key highlighted. Explain that the launch check flags AI API keys in browser code, and that the finding comes with a fix and a request to paste into your AI tool.",
+      "fact_ids": [
+        "check.flags",
+        "check.fixes"
+      ],
+      "source": "ai",
+      "why": "A direct question makes builders check their own app. The browser angle is distinct from the recent post on keys in git history."
+    },
+    {
+      "n": 5,
+      "when": "2027-01-05T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "proof",
+      "topic": "study-results-by-tool",
+      "title": "Lovable 39%, v0 5%: how to read these numbers",
+      "angle": "Data carousel: start with the share of apps in each group that had something to fix before launch, then the 22% overall figure, then the method. Give a full slide to the limits: Bolt's sample was too small to compare, and the check reads code only. Don't rank the tools or guess at causes.",
+      "fact_ids": [
+        "study.bytool",
+        "study.mustfix",
+        "study.method",
+        "study.caveat"
+      ],
+      "source": "ai",
+      "why": "The tool comparison is likely to interest people who use these builders, and a carousel leaves room for the context it needs."
+    },
+    {
+      "n": 6,
+      "when": "2027-01-05T20:30:00+05:30",
+      "format": "single",
+      "pillar": "product",
+      "topic": "scan-every-production-push",
+      "title": "You pushed to production. The scan is already on it.",
+      "angle": "Simple two-step graphic: import a project and a security scan runs, then push to the production branch and it runs again. The caption stresses that checking continues after the first import.",
+      "fact_ids": [
+        "check.scans"
+      ],
+      "source": "ai",
+      "why": "Shows ongoing value beyond the one-off check, in a message short enough for a single."
+    },
+    {
+      "n": 7,
+      "when": "2027-01-06T10:00:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "committed-env-files",
+      "title": "5% had a .env file they must fix",
+      "angle": "Stat graphic styled as a repo file list with .env highlighted. The caption adds that 16% more had one worth fixing, cites the 222-app study, and asks readers to look through their own repo today.",
+      "fact_ids": [
+        "study.env",
+        "study.method"
+      ],
+      "source": "ai",
+      "why": "Pairs a concrete finding with a quick action, and focuses on the file rather than git history."
+    },
+    {
+      "n": 8,
+      "when": "2027-01-06T20:30:00+05:30",
+      "format": "carousel",
+      "pillar": "education",
+      "topic": "what-code-checks-miss",
+      "title": "What a code check can't see",
+      "angle": "Two-column carousel. 'Seen in code' covers committed secret keys, AI keys in browser code and file-name capitals that break builds. 'Not seen' covers settings made in a provider dashboard. End with a reminder to review dashboard settings yourself.",
+      "fact_ids": [
+        "study.caveat",
+        "check.flags",
+        "general.case"
+      ],
+      "source": "ai",
+      "why": "Being open about limits builds trust and gives followers a useful way to read any score."
+    },
+    {
+      "n": 9,
+      "when": "2027-01-07T10:00:00+05:30",
+      "format": "reel",
+      "pillar": "education",
+      "topic": "missing-production-env-vars",
+      "title": "The variable you forgot to add to production",
+      "angle": "Short reel: a builder ticks off a launch list, then stops at 'production environment variables'. Cut to the launch check flagging a missing one, then to the fix and the request to paste into the AI tool.",
+      "fact_ids": [
+        "check.flags",
+        "check.fixes"
+      ],
+      "source": "ai",
+      "why": "A small story with a pause and a fix suits a reel, and the topic is new to the feed."
+    },
+    {
+      "n": 10,
+      "when": "2027-01-07T20:30:00+05:30",
+      "format": "single",
+      "pillar": "proof",
+      "topic": "tables-without-rls",
+      "title": "7% had tables without Row Level Security",
+      "angle": "Minimal graphic of a database table with an open padlock and the 7% figure. The caption cites the 222-app study, notes that dashboard settings aren't visible to the check, and suggests confirming Row Level Security on each of your tables.",
+      "fact_ids": [
+        "study.rls",
+        "study.method",
+        "study.caveat"
+      ],
+      "source": "ai",
+      "why": "A specific security number with a clear next step, kept separate from the recent post on open database policies."
+    },
+    {
+      "n": 11,
+      "when": "2027-01-08T10:00:00+05:30",
+      "format": "carousel",
+      "pillar": "product",
+      "topic": "what-launchpad-sets-up",
+      "title": "8 launch pieces, connected for you",
+      "angle": "Visual carousel walking through hosting, database, sign-in, email, storage, bot protection, DNS and SSL. The final slides explain that they are set up on accounts you own, and that providers bill you directly with no Launchpad markup.",
+      "fact_ids": [
+        "deploy.services",
+        "deploy.eight",
+        "deploy.nomarkup"
+      ],
+      "source": "ai",
+      "why": "Gives the week one full explanation of the core product, in a format with room for the whole list."
+    },
+    {
+      "n": 12,
+      "when": "2027-01-08T20:30:00+05:30",
+      "format": "single",
+      "pillar": "education",
+      "topic": "ai-agent-access-limits",
+      "title": "Before you give an AI agent access, ask 2 things",
+      "angle": "Text-led single with two questions: can it read my secret values, and can it delete anything? The caption uses Launchpad's MCP connection as the example: agents see variable names, not values, and have no tool that deletes anything.",
+      "fact_ids": [
+        "security.mcp"
+      ],
+      "source": "ai",
+      "why": "Teaches two questions people can reuse with any tool, with Launchpad as a concrete example."
+    },
+    {
+      "n": 13,
+      "when": "2027-01-09T10:00:00+05:30",
+      "format": "single",
+      "pillar": "relatable",
+      "topic": "one-more-prompt",
+      "title": "\"One more prompt, then I'll launch\"",
+      "angle": "Light meme-style single: a chat window with the same promise repeated at 9 pm, 11 pm and 2 am. The caption gently suggests spending about 30 seconds on a free launch check instead, and asks followers to tag a friend who does this.",
+      "fact_ids": [
+        "check.speed",
+        "check.free"
+      ],
+      "source": "ai",
+      "why": "A weekend change of tone that is easy to share and still leads to the free check."
+    },
+    {
+      "n": 14,
+      "when": "2027-01-09T20:30:00+05:30",
+      "format": "single",
+      "pillar": "product",
+      "topic": "plans-and-pricing",
+      "title": "Your first project is $0",
+      "angle": "Clean price card: Hobby free for one project, Starter $6, Builder $15 and Studio $45 a month. The caption adds the India prices and the 14-day refund for payments made before 1 February 2027.",
+      "fact_ids": [
+        "pricing.plans",
+        "pricing.refund"
+      ],
+      "source": "ai",
+      "why": "Ends the week with a clear next step for people who have seen the earlier posts and want to know the cost."
+    }
+  ]
+}

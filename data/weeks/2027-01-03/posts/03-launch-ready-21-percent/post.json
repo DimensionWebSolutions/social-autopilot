@@ -1,0 +1,60 @@
+{
+  "id": "03-launch-ready-21-percent",
+  "week": "2027-01-03",
+  "n": 3,
+  "when": "2027-01-04T10:00:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "launch-ready-21-percent",
+  "title": "Only 21% were launch-ready",
+  "caption": "We checked 222 public AI-built apps. 21% were launch-ready, scoring 90 or more. 📊\n\nHere's how we did it. On 19 December 2026, we ran Launchpad's launch check on 222 public AI-built apps, all updated since 20 October 2026.\n\nTwo things to keep in mind. A public repo isn't always a launched app, so some of these may never have been meant to go live. And the check reads code only, so it can't see settings made in a dashboard.\n\nSo treat the number as a snapshot of public code, not a grade for everyone building with AI tools.\n\nNow your turn. What score would you expect your app to get? Drop your guess in the comments, then see how close you were. 👇\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#aibuiltapps",
+    "#vibecoding",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#launchday",
+    "#indiehackers",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.ready",
+    "study.method",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "Study · 19 December 2026",
+      "big": "21%",
+      "label": "of 222 public AI-built apps were [[launch-ready]]",
+      "note": "Launch-ready means a score of 90 or more. A public repo isn't always a launched app."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:41:41.672502+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:15.271453+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

@@ -96,5 +96,103 @@
     "topic": "example-score-35",
     "pillar": "proof",
     "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "01-email-records-spf-dkim-dmarc",
+    "topic": "email-records-spf-dkim-dmarc",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "02-local-cli-check",
+    "topic": "local-cli-check",
+    "pillar": "product",
+    "format": "reel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "03-launch-ready-21-percent",
+    "topic": "launch-ready-21-percent",
+    "pillar": "proof",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "04-ai-keys-in-browser-code",
+    "topic": "ai-keys-in-browser-code",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "05-study-results-by-tool",
+    "topic": "study-results-by-tool",
+    "pillar": "proof",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "06-scan-every-production-push",
+    "topic": "scan-every-production-push",
+    "pillar": "product",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "07-committed-env-files",
+    "topic": "committed-env-files",
+    "pillar": "proof",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "08-what-code-checks-miss",
+    "topic": "what-code-checks-miss",
+    "pillar": "education",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "09-missing-production-env-vars",
+    "topic": "missing-production-env-vars",
+    "pillar": "education",
+    "format": "reel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "10-tables-without-rls",
+    "topic": "tables-without-rls",
+    "pillar": "proof",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "11-what-launchpad-sets-up",
+    "topic": "what-launchpad-sets-up",
+    "pillar": "product",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "12-ai-agent-access-limits",
+    "topic": "ai-agent-access-limits",
+    "pillar": "education",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "13-one-more-prompt",
+    "topic": "one-more-prompt",
+    "pillar": "relatable",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "14-plans-and-pricing",
+    "topic": "plans-and-pricing",
+    "pillar": "product",
+    "format": "single"
   }
 ]

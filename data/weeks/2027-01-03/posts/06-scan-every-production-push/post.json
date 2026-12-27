@@ -1,0 +1,68 @@
+{
+  "id": "06-scan-every-production-push",
+  "week": "2027-01-03",
+  "n": 6,
+  "when": "2027-01-05T20:30:00+05:30",
+  "format": "single",
+  "pillar": "product",
+  "topic": "scan-every-production-push",
+  "title": "You pushed to production. The scan is already on it.",
+  "caption": "You import your project. A security scan runs. Good start.\n\nThen you keep building. A new feature on Tuesday, a quick fix on Thursday, a prompt that touched more files than you expected. The code you scanned on day one isn't the code you have now.\n\nSo Launchpad doesn't stop at the first import. Every push to your production branch gets a security scan too. 🔁\n\nThere's no extra step to remember. Push like you normally do, and the scan runs after it.\n\nNot on Launchpad yet? You can start by checking the app you have today.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#appsecurity",
+    "#securityscan",
+    "#github",
+    "#devsecops",
+    "#aicoding",
+    "#shipping",
+    "#saas",
+    "#vibecoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.scans",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Security scans",
+      "title": "You pushed to production. [[The scan]] is already on it.",
+      "sub": "Checking continues after the first import.",
+      "items": [
+        [
+          "check",
+          "Import a project: a security scan runs"
+        ],
+        [
+          "check",
+          "Push to your production branch: it runs again"
+        ]
+      ],
+      "chip": "After every production push"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:01.423890+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:19.331666+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

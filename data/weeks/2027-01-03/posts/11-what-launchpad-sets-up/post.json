@@ -1,0 +1,148 @@
+{
+  "id": "11-what-launchpad-sets-up",
+  "week": "2027-01-03",
+  "n": 11,
+  "when": "2027-01-08T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "product",
+  "topic": "what-launchpad-sets-up",
+  "title": "8 launch pieces, connected for you",
+  "caption": "Your AI tool built the app. Going live takes a few more pieces. 🧩\n\nEight of them, to be exact:\n\n• Hosting\n• Database\n• Sign-in\n• Email\n• Storage\n• Bot protection\n• DNS\n• SSL\n\nYou could stitch those together yourself. Or Launchpad can set them up and connect them for you.\n\nTwo things we care about here:\n\nThe accounts are yours. Everything is set up on accounts you own.\n\nThe bills are yours too. Providers charge you directly at their own prices, and Launchpad adds no markup.\n\nSave this list for your next launch.\n\nWant to see where your app stands first? Free launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#cursor",
+    "#claudecode",
+    "#deployment",
+    "#saas",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "deploy.services",
+    "deploy.eight",
+    "deploy.nomarkup"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Going live",
+      "title": "8 launch pieces, [[connected for you]]",
+      "sub": "Take your AI-built app live without stitching together eight services.",
+      "items": [
+        [
+          "check",
+          "Set up for you"
+        ],
+        [
+          "check",
+          "On accounts you own"
+        ],
+        [
+          "check",
+          "No Launchpad markup"
+        ]
+      ],
+      "footer": "Swipe for all eight →"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Pieces 1 to 4",
+      "title": "The [[core]] of your app",
+      "rows": [
+        [
+          "Hosting",
+          "Where your app runs"
+        ],
+        [
+          "Database",
+          "Where your data lives"
+        ],
+        [
+          "Sign-in",
+          "How people log in"
+        ],
+        [
+          "Email",
+          "How your app sends messages"
+        ]
+      ]
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Pieces 5 to 8",
+      "title": "The parts [[around it]]",
+      "rows": [
+        [
+          "Storage",
+          "A home for files and uploads"
+        ],
+        [
+          "Bot check",
+          "Bot protection for your app"
+        ],
+        [
+          "DNS",
+          "Points your domain to your app"
+        ],
+        [
+          "SSL",
+          "Encrypts visits to your app"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Your accounts",
+      "num": "",
+      "title": "Set up on [[accounts you own]]",
+      "body": "Launchpad sets up all eight pieces on your own accounts, then connects them for you."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Your bills",
+      "num": "",
+      "title": "Providers [[bill you directly]]",
+      "body": "You pay each provider at their own prices. Launchpad adds no markup."
+    },
+    {
+      "t": "cta",
+      "title": "Ready to [[go live?]]",
+      "lines": [
+        "Eight pieces, connected for you",
+        "On accounts you own, with no markup",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:45.593420+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:23.465252+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

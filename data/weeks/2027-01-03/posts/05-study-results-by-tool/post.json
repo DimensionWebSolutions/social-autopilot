@@ -1,0 +1,135 @@
+{
+  "id": "05-study-results-by-tool",
+  "week": "2027-01-03",
+  "n": 5,
+  "when": "2027-01-05T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "proof",
+  "topic": "study-results-by-tool",
+  "title": "Lovable 39%, v0 5%: how to read these numbers",
+  "caption": "Lovable 39%, v0 5%. Those are the shares of apps in each group with something to fix before launch. 📊\n\nPlease don't read them as a ranking. Across all the apps we checked, the figure was 22%.\n\nHow we got there: on 19 December 2026, Launchpad ran its launch check on 222 public AI-built apps, all updated since 20 October 2026.\n\nWhat the numbers can't tell you:\n\n• Bolt's sample was too small to compare\n• A public repo isn't always a launched app\n• The check reads code only, so settings made in a dashboard aren't seen\n\nThe study doesn't say why the groups differ, so we won't guess. It also can't tell you about your own app. For that, check your own code.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#v0",
+    "#boltnew",
+    "#aiapps",
+    "#buildinpublic",
+    "#webdev",
+    "#saas",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.bytool",
+    "study.mustfix",
+    "study.method",
+    "study.caveat"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launchpad study · Dec 2026",
+      "title": "Lovable 39%, v0 5%: [[how to read]] these numbers",
+      "sub": "What they show, and what they don't.",
+      "footer": "Swipe for the data →"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "By tool",
+      "title": "Had something to fix [[before launch]]",
+      "rows": [
+        [
+          "39%",
+          "Lovable apps"
+        ],
+        [
+          "5%",
+          "v0 apps"
+        ]
+      ],
+      "note": "Share of apps in each group. This isn't a ranking of the tools."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "All apps in the study",
+      "big": "22%",
+      "label": "had at least one thing to fix [[before launch.]]"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "The method",
+      "title": "How we [[got the numbers]]",
+      "rows": [
+        [
+          "222",
+          "Public AI-built apps checked"
+        ],
+        [
+          "20 Oct 2026",
+          "All updated since this date"
+        ],
+        [
+          "19 Dec 2026",
+          "The day the study ran"
+        ]
+      ],
+      "note": "Every app went through the Launchpad launch check."
+    },
+    {
+      "t": "rows",
+      "eyebrow": "The limits",
+      "title": "What these numbers [[can't tell you]]",
+      "rows": [
+        [
+          "Bolt",
+          "Sample too small to compare"
+        ],
+        [
+          "Code only",
+          "Dashboard settings aren't seen"
+        ],
+        [
+          "Public repo",
+          "Not always a launched app"
+        ]
+      ],
+      "note": "The study doesn't explain why the groups differ."
+    },
+    {
+      "t": "cta",
+      "title": "Now check [[your own app]]",
+      "lines": [
+        "A group figure can't describe your app",
+        "See what the check finds in your code",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:41:56.377819+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:17.735562+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

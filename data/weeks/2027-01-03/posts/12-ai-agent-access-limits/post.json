@@ -1,0 +1,68 @@
+{
+  "id": "12-ai-agent-access-limits",
+  "week": "2027-01-03",
+  "n": 12,
+  "when": "2027-01-08T20:30:00+05:30",
+  "format": "single",
+  "pillar": "education",
+  "topic": "ai-agent-access-limits",
+  "title": "Before you give an AI agent access, ask 2 things",
+  "caption": "Connecting an AI agent to your tools is handy. Before you do, ask two quick questions. 🔑\n\n1. Can it read my secret values?\nAn agent often needs to know that a variable exists. That doesn't mean it needs to see what's inside.\n\n2. Can it delete anything?\nLook at the list of tools it gets. If there's a delete tool in there, decide if you're happy with that first.\n\nHere's how we answered both for Launchpad's MCP connection. Agents see variable names, not values. And they have no tool that deletes anything.\n\nAsk the same two things about any connection you set up. If the answer isn't clear, check the docs before you say yes.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#mcp",
+    "#aiagents",
+    "#claudecode",
+    "#cursor",
+    "#appsecurity",
+    "#buildwithai",
+    "#developertools",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "security.mcp",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "AI agent access",
+      "title": "Before you give an AI agent access, [[ask 2 things]]",
+      "rows": [
+        [
+          "1",
+          "Can it read my [[secret values?]]"
+        ],
+        [
+          "2",
+          "Can it [[delete anything?]]"
+        ]
+      ],
+      "note": "On Launchpad's MCP connection: names, not values. No delete tool."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:50.903177+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:24.317361+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

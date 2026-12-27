@@ -1,0 +1,102 @@
+{
+  "id": "01-email-records-spf-dkim-dmarc",
+  "week": "2027-01-03",
+  "n": 1,
+  "when": "2027-01-03T10:00:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "email-records-spf-dkim-dmarc",
+  "title": "3 email records to check before you launch",
+  "caption": "Launching an app that sends email? Add three names to your pre-launch list. 📋\n\nOpen your DNS setup and look for:\n\n• SPF\n• DKIM\n• DMARC\n\nFound all three? Tick them off. Can't find one? Write down which, so you know what to fix.\n\nYou don't have to spot the gaps by eye. The Launchpad launch check flags missing SPF, DKIM and DMARC records. Every finding comes with a fix, plus one request to paste into the AI tool that built your app.\n\nSave this post so the list is handy on launch day.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#emailsetup",
+    "#dns",
+    "#spf",
+    "#dkim",
+    "#dmarc",
+    "#lovable",
+    "#boltnew",
+    "#buildinpublic",
+    "#vibecoding",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.flags",
+    "check.fixes",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Pre-launch checklist",
+      "title": "[[3 email records]] to check before you launch",
+      "sub": "Three names to look for in your DNS setup.",
+      "footer": "Swipe for the checklist →"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Email records",
+      "title": "Look for [[SPF]]",
+      "num": "01",
+      "body": "Open your DNS setup and find the SPF record. There? Tick it off. Missing? Note it down."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Email records",
+      "title": "Look for [[DKIM]]",
+      "num": "02",
+      "body": "Stay in the same DNS setup. DKIM is the second name on your list."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Email records",
+      "title": "Then look for [[DMARC]]",
+      "num": "03",
+      "body": "Last one. Once you've found DMARC too, all three names are ticked off."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Launch check",
+      "title": "Missing one? [[Get the fix.]]",
+      "num": "",
+      "body": "The launch check flags missing SPF, DKIM and DMARC records. Every finding comes with a fix."
+    },
+    {
+      "t": "cta",
+      "title": "[[Save this]] for launch day",
+      "lines": [
+        "Look for SPF, DKIM and DMARC",
+        "Get a fix for every finding",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:41:27.521235+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:02.618600+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

@@ -1,0 +1,129 @@
+{
+  "id": "08-what-code-checks-miss",
+  "week": "2027-01-03",
+  "n": 8,
+  "when": "2027-01-06T20:30:00+05:30",
+  "format": "carousel",
+  "pillar": "education",
+  "topic": "what-code-checks-miss",
+  "title": "What a code check can't see",
+  "caption": "A code check is useful. It just can't see everything. 👀\n\nOur launch check reads code only. So it can flag things like:\n\n• Secret keys committed to your repo\n• AI API keys sitting in browser code\n• Capital letters in file names that break builds\n\nThat last one is sneaky. Mac and Windows ignore capitals in file names, but Linux build servers don't. So it can work on your laptop and still fail to build.\n\nWhat it doesn't see: settings you made in a provider's dashboard. If a setting isn't in your code, the check can't tell you whether it's right.\n\nSo do both. Run the check on your code, then open each provider dashboard and review the settings yourself.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#lovable",
+    "#boltnew",
+    "#v0",
+    "#cursor",
+    "#claudecode",
+    "#appsecurity",
+    "#webdev",
+    "#saas",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.caveat",
+    "check.flags",
+    "general.case"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Know the limits",
+      "title": "What a code check [[can't see]]",
+      "sub": "Our launch check reads code only. Here's where that line falls.",
+      "items": [
+        [
+          "check",
+          "Seen: what's in your code"
+        ],
+        [
+          "x",
+          "Not seen: dashboard settings"
+        ]
+      ],
+      "footer": "Swipe to compare →"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Side by side",
+      "title": "Seen in code vs [[not seen]]",
+      "rows": [
+        [
+          "Seen",
+          "Secret keys committed to the repo"
+        ],
+        [
+          "Seen",
+          "AI API keys in browser code"
+        ],
+        [
+          "Seen",
+          "File-name capitals that break builds"
+        ],
+        [
+          "Not seen",
+          "Settings made in a provider dashboard"
+        ]
+      ],
+      "note": "The launch check reads code only."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Seen in code",
+      "num": "01",
+      "title": "Keys in the [[wrong place]]",
+      "body": "The check flags secret keys committed to your repo and AI API keys in browser code."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Seen in code",
+      "num": "02",
+      "title": "Capitals that [[break builds]]",
+      "body": "Mac and Windows ignore capital letters in file names. Linux build servers don't."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Not seen",
+      "num": "03",
+      "title": "Settings in a [[dashboard]]",
+      "body": "If you set it in a provider's dashboard and it isn't in your code, the check can't see it."
+    },
+    {
+      "t": "cta",
+      "title": "Check the code. Then [[review your dashboards.]]",
+      "lines": [
+        "Run the launch check on your code",
+        "Review dashboard settings yourself",
+        "Free launch check: link in bio"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:19.240764+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:21.220850+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "fit_ok": true
+}

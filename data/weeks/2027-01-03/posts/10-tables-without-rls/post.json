@@ -1,0 +1,61 @@
+{
+  "id": "10-tables-without-rls",
+  "week": "2027-01-03",
+  "n": 10,
+  "when": "2027-01-07T20:30:00+05:30",
+  "format": "single",
+  "pillar": "proof",
+  "topic": "tables-without-rls",
+  "title": "7% had tables without Row Level Security",
+  "caption": "7% of the AI-built apps we checked had tables without Row Level Security. 🔓\n\nThat's from our study on 19 December 2026. We ran our launch check on 222 public AI-built apps, all updated since 20 October 2026.\n\nTwo honest caveats. A public repo isn't always a launched app. And the check reads code only, so settings made in a dashboard aren't seen. Some of those tables may be covered in a place we couldn't look.\n\nThat's why it's worth confirming yours directly. Open your database dashboard, go through your tables one by one, and make sure Row Level Security is on for each. Don't stop at the first few.\n\nWant to see what your code shows? Free launch check: link in bio",
+  "hashtags": [
+    "#rowlevelsecurity",
+    "#supabase",
+    "#postgres",
+    "#database",
+    "#appsecurity",
+    "#lovable",
+    "#cursor",
+    "#vibecoding",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "study.rls",
+    "study.method",
+    "study.caveat",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "222 public AI-built apps",
+      "big": "7%",
+      "label": "had tables without [[Row Level Security]]",
+      "note": "Code only. Dashboard settings aren't seen, so confirm each table."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:42:38.627297+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:22.688421+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

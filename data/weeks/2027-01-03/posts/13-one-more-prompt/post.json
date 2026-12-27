@@ -1,0 +1,69 @@
+{
+  "id": "13-one-more-prompt",
+  "week": "2027-01-03",
+  "n": 13,
+  "when": "2027-01-09T10:00:00+05:30",
+  "format": "single",
+  "pillar": "relatable",
+  "topic": "one-more-prompt",
+  "title": "\"One more prompt, then I'll launch\"",
+  "caption": "Nine pm: one more prompt, then I'll launch.\nEleven pm: okay, one more prompt, then I'll launch.\nTwo am: you know how this goes. 😅\n\nWe've all been there. The button is almost the right shade. The spacing is almost right. And the app is still sitting on your laptop.\n\nSo here's a gentle swap for tonight. Before the next prompt, run a launch check. It takes about 30 seconds, it's free, and you don't need an account.\n\nThen fix what matters, or go to bed. Both are good choices.\n\nTag the friend who's been \"one prompt away\" all week. They'll know why. 💬\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#vibecoding",
+    "#buildinpublic",
+    "#indiehackers",
+    "#sideproject",
+    "#lovable",
+    "#cursor",
+    "#developerhumor",
+    "#aicoding",
+    "#indiehacker",
+    "#solofounder",
+    "#webdev",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.speed",
+    "check.free"
+  ],
+  "slides": [
+    {
+      "t": "rows",
+      "eyebrow": "You, chatting with your AI tool",
+      "title": "\"One more prompt, [[then I'll launch]]\"",
+      "rows": [
+        [
+          "Nine pm",
+          "\"One more prompt, then I'll launch.\""
+        ],
+        [
+          "Eleven pm",
+          "\"Okay, one more prompt, [[then I'll launch.]]\""
+        ],
+        [
+          "Two am",
+          "\"Last one. [[Then I'll launch.]]\""
+        ]
+      ],
+      "note": "Or try a free launch check. It takes about 30 seconds."
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:43:30.948585+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:31.947834+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

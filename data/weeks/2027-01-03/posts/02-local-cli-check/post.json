@@ -1,0 +1,87 @@
+{
+  "id": "02-local-cli-check",
+  "week": "2027-01-03",
+  "n": 2,
+  "when": "2027-01-03T20:30:00+05:30",
+  "format": "reel",
+  "pillar": "product",
+  "topic": "local-cli-check",
+  "title": "Check your app without uploading a thing",
+  "caption": "Want to check your app before launch, but don't want to upload your code anywhere? You don't have to.\n\nOpen a terminal and type:\nnpx @axonscape/launchpad launch-check\n\nThe launch check runs on your own computer and uploads nothing. Give it about 30 seconds, then you'll see your findings. 💻\n\nIt's free, and there's no account to create. Just one command, whenever you're ready to run it.\n\nBuilding with Lovable, Bolt, v0, Cursor or Claude Code? Save this for launch day, so the command is handy when you need it.\n\nFree launch check: link in bio",
+  "hashtags": [
+    "#vibecoding",
+    "#lovable",
+    "#cursor",
+    "#claudecode",
+    "#boltnew",
+    "#appsecurity",
+    "#webdev",
+    "#aicoding",
+    "#buildinpublic",
+    "#indiehacker",
+    "#solofounder",
+    "#sideproject",
+    "#appdevelopment"
+  ],
+  "fact_ids": [
+    "check.cli",
+    "check.free",
+    "check.speed"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Launch check",
+      "title": "Check your app [[without uploading]] a thing",
+      "sub": "One command in your terminal."
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Type this",
+      "num": "01",
+      "title": "Runs on [[your computer]]",
+      "body": "npx @axonscape/launchpad launch-check"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Your code stays put",
+      "big": "0",
+      "label": "files [[uploaded]]",
+      "note": "The check takes about 30 seconds."
+    },
+    {
+      "t": "cta",
+      "title": "Free launch check: [[link in bio]]",
+      "lines": [
+        "Free, no account",
+        "Runs on your computer",
+        "Uploads nothing"
+      ]
+    }
+  ],
+  "voiceover": "Want to check your app without uploading it? Open a terminal and run one command. It runs on your computer, uploads nothing, and takes about thirty seconds. It's free, with no account. Link in bio.",
+  "written_by": "ai",
+  "made_at": "2026-12-27T18:43:10.534027+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2026-12-27T18:43:14.483025+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 13.2,
+  "voiceover_used": false
+}
