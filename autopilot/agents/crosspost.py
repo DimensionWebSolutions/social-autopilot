@@ -89,6 +89,8 @@ def run(settings, week, log=print):
         sp = src_store.load_post(spd)
         if sp.get("status") not in ("ready", "approved", "posted"):
             continue
+        if sp.get("no_crosspost"):
+            continue  # kept to its own account (for example, claims not confirmed for a Short)
         if settings.platform == "youtube" and sp.get("format") != "reel":
             continue  # only Reels become YouTube Shorts
         pd = store.week_dir(week) / "posts" / sp["id"]
