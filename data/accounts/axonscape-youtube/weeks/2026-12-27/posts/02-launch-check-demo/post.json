@@ -46,7 +46,12 @@
     "by": "owner (chat: Post at 10 PM, private test Short)",
     "at": "2026-12-27T20:19:19+05:30"
   },
-  "publish": null,
+  "publish": {
+    "at": "2026-12-27T22:04:07.259660+05:30",
+    "media_id": "ZZwZVJ0uiDA",
+    "permalink": "https://youtube.com/shorts/ZZwZVJ0uiDA"
+  },
   "insights": null,
-  "status": "approved"
+  "status": "posted",
+  "attempts": 1
 }
