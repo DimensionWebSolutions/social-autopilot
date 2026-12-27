@@ -83,7 +83,7 @@
   "voiceover": "Is your app ready to launch? Run one command on your own computer. Every finding comes with a fix. Copy one request into your AI tool. It's free, link in bio.",
   "written_by": "ai",
   "made_at": "2026-12-22T16:48:28.785883+05:30",
-  "status": "approved",
+  "status": "posted",
   "review": {
     "at": "2026-12-22T16:57:11.000437+05:30",
     "passed": true,
@@ -96,7 +96,11 @@
     "at": "2026-12-27T20:19:19+05:30",
     "note": "corrected caption, slides and video"
   },
-  "publish": null,
+  "publish": {
+    "at": "2026-12-27T22:00:37.506814+05:30",
+    "media_id": "18135105805892740",
+    "permalink": "https://www.instagram.com/reel/DhdXHpSppR0/"
+  },
   "insights": null,
   "files": [
     "slide-1.jpg",
@@ -109,5 +113,6 @@
   "video": "reel.mp4",
   "cover": "cover.jpg",
   "video_seconds": 16.4,
-  "voiceover_used": false
+  "voiceover_used": false,
+  "attempts": 1
 }
