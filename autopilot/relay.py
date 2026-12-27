@@ -91,7 +91,9 @@ def events(settings, t_now=None):
     # make-week: after Sunday 18:00, if the following week doesn't exist yet on some account
     last_sun = _last_weekly(t_now, *MAKE_WEEK_AT)
     target = (last_sun.date() + timedelta(days=7)).isoformat()
-    if all(Store(a).post_dirs(target) for a in accounts):
+    def made(a):  # a copy account with nothing to copy that week still has its plan.json
+        return Store(a).post_dirs(target) or (Store(a).week_dir(target) / "plan.json").exists()
+    if all(made(a) for a in accounts):
         out["make-week"] = last_sun + timedelta(days=7)
     else:
         out["make-week"] = last_sun

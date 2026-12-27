@@ -97,6 +97,7 @@ class YouTube(Platform):
         if dry_run:
             return {"media_id": "dry-run", "permalink": None, "calls": calls}
         self.check_channel()
+        self.live_fact_check(post)
         video = requests.get(media_urls[0], timeout=120)
         if video.status_code != 200:
             raise YouTubeError(f"Couldn't fetch the video from the media site ({video.status_code})")
@@ -124,6 +125,46 @@ class YouTube(Platform):
                 raise YouTubeError(f"YouTube refused the video: {up.text[:300]}")
             last = f"HTTP {up.status_code}"
         raise YouTubeError(f"Upload failed after retries: {last}")
+
+    def live_fact_check(self, post):
+        """The owner's rule: no Short without checking the actual facts. Before each upload,
+        reads the brand's public pages today and has Claude list any claim in the Short that
+        they don't support. Any unsupported claim, unreadable page or missing AI key stops it."""
+        if not self.s.get("youtube.live_fact_check", True):
+            return
+        from ..agents.research import page_text
+        from ..agents.reviewer import slide_text
+        from ..llm import LLM, LLMUnavailable
+        urls = self.s.get("youtube.fact_sources") or self.s.get("research.sources") or []
+        if not urls:
+            raise YouTubeError("No public pages listed to check the Short's facts against")
+        pages = []
+        for u in urls:
+            try:
+                pages.append(f"--- {u} ---\n{page_text(u)}")
+            except Exception as e:  # any page we can't read means we can't check
+                raise YouTubeError(f"Couldn't read {u} to check the Short's facts ({e}); not uploading")
+        llm = LLM(self.s)
+        if not llm.available:
+            raise YouTubeError("No AI key to check the Short's facts against the live site; not uploading")
+        text = (f"Title: {post.get('yt_title') or post['title']}\n\nDescription:\n{post['caption']}\n\n"
+                f"Text in the video:\n{slide_text(post.get('slides') or [], skip_quotes=True)}\n\n"
+                f"Voiceover script (may be unused):\n{post.get('voiceover', '')}")
+        schema = {"type": "object", "properties": {"unsupported_claims": {"type": "array", "items": {"type": "string"}}},
+                  "required": ["unsupported_claims"], "additionalProperties": False}
+        try:
+            out = llm.json("You fact-check a YouTube Short for a software brand against the brand's own public web pages, "
+                           "as they read today. Be strict: a product claim, feature, command, number, price or promise "
+                           "counts as supported only if these pages state it. Ignore style, opinions and calls to action.",
+                           "Public pages, read today:\n" + "\n\n".join(pages) + "\n\nShort:\n" + text +
+                           "\n\nList every claim in the Short that the pages don't support. Empty list if all are supported.",
+                           schema, max_tokens=4000)
+        except (LLMUnavailable, Exception) as e:
+            raise YouTubeError(f"Couldn't check the Short's facts ({e}); not uploading")
+        bad = out.get("unsupported_claims") or []
+        post["live_fact_check"] = {"pages": urls, "unsupported": bad}
+        if bad:
+            raise YouTubeError("Facts not confirmed on the live site, so no Short: " + "; ".join(bad[:5]))
 
     # ---- reading ----
     def check_channel(self):

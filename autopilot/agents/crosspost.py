@@ -104,7 +104,8 @@ def run(settings, week, log=print):
             "caption": threads_text(sp["caption"], url) if settings.platform == "threads"
                        else sp["caption"].replace("link in bio", url or "link in bio"),
             "hashtags": [] if settings.platform == "threads" else sp.get("hashtags", [])[: int(settings.get("max_hashtags", 3))],
-            "fact_ids": sp.get("fact_ids", []), "slides": [], "files": files[:20],
+            "fact_ids": sp.get("fact_ids", []), "slides": sp.get("slides", []) if settings.platform == "youtube" else [],
+            "voiceover": sp.get("voiceover", ""), "files": files[:20],
             "video": sp.get("video"), "cover": sp.get("cover"),
             "media_rel": f"{src.media_prefix()}weeks/{week}/posts/{sp['id']}/",
             "derived_from": {"account": src_name, "post": sp["id"]},
@@ -114,7 +115,10 @@ def run(settings, week, log=print):
         problems = review(settings, post, facts)
         post["review"] = {"at": now(settings).isoformat(), "passed": not problems, "problems": problems, "warnings": []}
         auto = settings.get("approval", "manual") == "auto"
-        post["status"] = "blocked" if problems else ("approved" if auto else "ready")
+        follows = settings.get("approval") == "follow" and sp.get("status") in ("approved", "posted")
+        post["status"] = "blocked" if problems else ("approved" if (auto or follows) else "ready")
+        if follows and not problems:
+            post["approval"] = {"by": f"follows {src_name} approval", "at": now(settings).isoformat()}
         pd.mkdir(parents=True, exist_ok=True)
         write_json(pd / "post.json", post)
         made += 1

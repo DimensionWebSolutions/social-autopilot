@@ -110,6 +110,12 @@ class ReliabilityTest(unittest.TestCase):
             if p["status"] == "ready":
                 p["status"] = "approved"
                 self.store.save_post(d, p)
+        # enabled copy accounts (YouTube Shorts) get their week too, as make-week would do
+        from autopilot.agents import crosspost
+        for name in config.account_names(self.s.raw):
+            a = config.load(data_dir=self.tmp, account=name)
+            if a.get("derive_from"):
+                crosspost.run(a, self.week, log=lambda *_: None)
 
     def tearDown(self):
         shutil.rmtree(self.tmp)

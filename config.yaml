@@ -358,16 +358,22 @@ accounts:
   # 10,000 daily quota units, so about 6 a day per Google project.
   # Shared secrets: YT_CLIENT_ID, YT_CLIENT_SECRET (one Google OAuth client).
   axonscape-youtube:
-    enabled: false          # new Axonscape channel (his pick, Dec 23); turn on after verify-youtube passes
+    enabled: true           # his yes Dec 27 ("Shorts public"): Reels from weeks he approves from now on
     platform: youtube
     derive_from: axonscape
     slot_offset_minutes: 120
-    approval: manual
+    approval: follow        # a Short is approved when its Axonscape Reel's week is approved
     secrets: {refresh_token: YT_AXONSCAPE_REFRESH_TOKEN}
     overrides:
       youtube:
         channel_id: UCR9mG7_sbtxbY3vf_PR3EeQ   # Axonscape (@axonscape); uploads stop if the key is for any other channel
-        privacy: private         # first upload goes up private as a test; switch to public after
+        privacy: public          # his pick Dec 27 after the private test Short worked
+        live_fact_check: true    # his rule: no Short without checking the actual facts (live site, before each upload)
+        fact_sources:
+          - https://launchpad.axonscape.com
+          - https://launchpad.axonscape.com/pricing
+          - https://launchpad.axonscape.com/changelog
+          - https://launchpad.axonscape.com/report
         synthetic_media: true    # YouTube's altered or synthetic content label
         category_id: 28          # Science & Technology
         language: en

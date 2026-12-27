@@ -53,7 +53,8 @@ def finish_week(settings, week, research_out=None):
 
 def cmd_week(settings, args):
     week = args.week or planner.next_week_start(settings).isoformat()
-    if getattr(args, "if_missing", False) and Store(settings).post_dirs(week):
+    if getattr(args, "if_missing", False) and (Store(settings).post_dirs(week)
+                                                or (settings.get("derive_from") and (Store(settings).week_dir(week) / "plan.json").exists())):
         log(f"[{settings.account}] The week of {week} already exists; not making it again. Use redo-posts to change posts.")
         return week
     log(f"== [{settings.account}] Week of {week} ==")
@@ -89,6 +90,30 @@ def cmd_approve(settings, args):
     write_json(store.week_dir(week) / "approval.json", {"week": week, "by": args.by, "at": now(settings).isoformat(), "posts": n})
     finish_week(settings, week)
     log(f"Approved {n} posts for the week of {week} (by {args.by}). Blocked posts stay blocked.")
+    approve_followers(settings, week, args.by)
+
+
+def approve_followers(settings, week, by):
+    """Accounts that copy this one with approval: follow (YouTube Shorts) take the same approval:
+    their copies are made if missing, and copies of approved posts are approved too."""
+    from .agents import crosspost
+    for name in config.account_names(settings.raw):
+        acct = config.load(data_dir=settings.data_dir, account=name, now=settings.now_override)
+        if acct.get("derive_from") != settings.account or acct.get("approval") != "follow":
+            continue
+        crosspost.run(acct, week, log=log)
+        src, dst = Store(settings), Store(acct)
+        approved = {src.load_post(pd)["id"]
+                    for pd in src.post_dirs(week) if src.load_post(pd)["status"] in ("approved", "posted")}
+        m = 0
+        for pd in dst.post_dirs(week):
+            post = dst.load_post(pd)
+            if post["status"] == "ready" and post["id"] in approved:
+                post["status"] = "approved"
+                post["approval"] = {"by": f"{by} (follows {settings.account})", "at": now(settings).isoformat()}
+                dst.save_post(pd, post)
+                m += 1
+        log(f"  {name}: {m} copies approved with the week of {week}")
 
 
 def cmd_publish(settings, args):
