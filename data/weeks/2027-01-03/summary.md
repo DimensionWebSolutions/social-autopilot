@@ -1,6 +1,6 @@
 # Week of 2027-01-03: 14 posts
 
-Planned in **ai** mode. Status: 14 ready
+Planned in **ai** mode. Status: 14 approved
 
 Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 
@@ -11,7 +11,7 @@ Pillar weights used: education 0.35, proof 0.25, product 0.30, relatable 0.10
 ### 01 · Sun 03 Jan, 10:00 · carousel · education
 
 **3 email records to check before you launch**  
-Status: ready · written by: ai · facts: check.flags, check.fixes, check.free
+Status: approved · written by: ai · facts: check.flags, check.fixes, check.free
 
 ```
 Launching an app that sends email? Add three names to your pre-launch list. 📋
@@ -36,7 +36,7 @@ Free launch check: link in bio
 ### 02 · Sun 03 Jan, 20:30 · reel · product
 
 **Check your app from your terminal**  
-Status: ready · written by: ai · facts: check.cli, check.free, check.speed
+Status: approved · written by: ai · facts: check.cli, check.free, check.speed
 
 ```
 Built an app with AI and getting ready to share it? You can check it right from your terminal. 💻
@@ -58,7 +58,7 @@ Free launch check: link in bio
 ### 03 · Mon 04 Jan, 10:00 · single · proof
 
 **Only 21% were launch-ready**  
-Status: ready · written by: ai · facts: study.ready, study.method, study.caveat, check.free
+Status: approved · written by: ai · facts: study.ready, study.method, study.caveat, check.free
 
 ```
 We checked 222 public AI-built apps. 21% were launch-ready, scoring 90 or more. 📊
@@ -79,7 +79,7 @@ Free launch check: link in bio
 ### 04 · Mon 04 Jan, 20:30 · single · education
 
 **Is your AI API key in your browser code?**  
-Status: ready · written by: ai · facts: check.flags, check.fixes, check.free
+Status: approved · written by: ai · facts: check.flags, check.fixes, check.free
 
 ```
 Quick question: do you know where your AI API key lives? 🔑
@@ -102,7 +102,7 @@ Free launch check: link in bio
 ### 05 · Tue 05 Jan, 10:00 · carousel · proof
 
 **Lovable 39%, v0 5%: how to read these numbers**  
-Status: ready · written by: ai · facts: study.bytool, study.mustfix, study.method, study.caveat
+Status: approved · written by: ai · facts: study.bytool, study.mustfix, study.method, study.caveat
 
 ```
 Lovable 39%, v0 5%. Those are the shares of apps in each group with something to fix before launch. 📊
@@ -127,7 +127,7 @@ Free launch check: link in bio
 ### 06 · Tue 05 Jan, 20:30 · single · product
 
 **You pushed to production. The scan is already on it.**  
-Status: ready · written by: ai · facts: check.scans, check.free
+Status: approved · written by: ai · facts: check.scans, check.free
 
 ```
 You import your project. A security scan runs. Good start.
@@ -148,7 +148,7 @@ Free launch check: link in bio
 ### 07 · Wed 06 Jan, 10:00 · single · proof
 
 **5% had a .env file they must fix**  
-Status: ready · written by: ai · facts: study.env, study.method, general.git, check.free
+Status: approved · written by: ai · facts: study.env, study.method, general.git, check.free
 
 ```
 Quick one for today: open your repo and look for a file called .env 👀
@@ -169,7 +169,7 @@ Free launch check: link in bio
 ### 08 · Wed 06 Jan, 20:30 · carousel · education
 
 **What a code check can't see**  
-Status: ready · written by: ai · facts: study.caveat, check.flags, general.case
+Status: approved · written by: ai · facts: study.caveat, check.flags, general.case
 
 ```
 A code check is useful. It just can't see everything. 👀
@@ -194,7 +194,7 @@ Free launch check: link in bio
 ### 09 · Thu 07 Jan, 10:00 · reel · education
 
 **The variable you forgot to add to production**  
-Status: ready · written by: ai · facts: check.flags, check.fixes, check.free
+Status: approved · written by: ai · facts: check.flags, check.fixes, check.free
 
 ```
 Sign-in works. Mobile layout looks good. Then you reach "production environment variables" on your launch list, and you stop. Did you add them all? 🤔
@@ -213,7 +213,7 @@ Free launch check: link in bio
 ### 10 · Thu 07 Jan, 20:30 · single · proof
 
 **7% had tables without Row Level Security**  
-Status: ready · written by: ai · facts: study.rls, study.method, study.caveat, check.free
+Status: approved · written by: ai · facts: study.rls, study.method, study.caveat, check.free
 
 ```
 7% of the AI-built apps we checked had tables without Row Level Security. 🔓
@@ -232,7 +232,7 @@ Want to see what your code shows? Free launch check: link in bio
 ### 11 · Fri 08 Jan, 10:00 · carousel · product
 
 **8 launch pieces, connected for you**  
-Status: ready · written by: ai · facts: deploy.services, deploy.nomarkup
+Status: approved · written by: ai · facts: deploy.services, deploy.nomarkup
 
 ```
 Your AI tool built the app. Going live takes a few more pieces. 🧩
@@ -266,7 +266,7 @@ Want to see where your app stands first? Free launch check: link in bio
 ### 12 · Fri 08 Jan, 20:30 · single · education
 
 **Before you give an AI agent access, ask 2 things**  
-Status: ready · written by: ai · facts: security.mcp, check.free
+Status: approved · written by: ai · facts: security.mcp, check.free
 
 ```
 Connecting an AI agent to your tools is handy. Before you do, ask two quick questions. 🔑
@@ -289,7 +289,7 @@ Free launch check: link in bio
 ### 13 · Sat 09 Jan, 10:00 · single · relatable
 
 **"One more prompt, then I'll launch"**  
-Status: ready · written by: ai · facts: check.speed, check.free
+Status: approved · written by: ai · facts: check.speed, check.free
 
 ```
 Nine pm: one more prompt, then I'll launch.
@@ -312,7 +312,7 @@ Free launch check: link in bio
 ### 14 · Sat 09 Jan, 20:30 · single · product
 
 **Your first project is free**  
-Status: ready · written by: ai · facts: pricing.plans, pricing.refund, check.free
+Status: approved · written by: ai · facts: pricing.plans, pricing.refund, check.free
 
 ```
 Your first project on Launchpad is free. 👋
