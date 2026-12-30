@@ -7,7 +7,7 @@
   "pillar": "product",
   "topic": "what-launchpad-sets-up",
   "title": "8 launch pieces, connected for you",
-  "caption": "Your AI tool built the app. Going live takes a few more pieces. 🧩\n\nEight of them, to be exact:\n\n• Hosting\n• Database\n• Sign-in\n• Email\n• Storage\n• Bot protection\n• DNS\n• SSL\n\nYou could stitch those together yourself. Or Launchpad can set them up and connect them for you.\n\nTwo things we care about here:\n\nThe accounts are yours. Everything is set up on accounts you own.\n\nThe bills are yours too. Providers charge you directly at their own prices, and Launchpad adds no markup.\n\nSave this list for your next launch.\n\nWant to see where your app stands first? Free launch check: link in bio",
+  "caption": "Your AI tool built the app. Going live takes a few more pieces. 🧩\n\nEight of them, to be exact:\n\n• Hosting\n• Database\n• Sign-in\n• Email\n• Storage\n• Bot protection\n• DNS\n• Payments\n\nYou could stitch those together yourself. Or Launchpad can set them up and connect them for you.\n\nTwo things we care about here:\n\nThe accounts are yours. Everything is set up on accounts you own.\n\nThe bills are yours too. Providers charge you directly at their own prices, and Launchpad adds no markup.\n\nSave this list for your next launch.\n\nWant to see where your app stands first? Free launch check: link in bio",
   "hashtags": [
     "#lovable",
     "#boltnew",
@@ -27,7 +27,6 @@
   ],
   "fact_ids": [
     "deploy.services",
-    "deploy.eight",
     "deploy.nomarkup"
   ],
   "slides": [
@@ -93,8 +92,8 @@
           "Points your domain to your app"
         ],
         [
-          "SSL",
-          "Encrypts visits to your app"
+          "Payments",
+          "Take payments in your own account"
         ]
       ]
     },

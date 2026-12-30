@@ -42,8 +42,8 @@ facts:
       database policies that let anyone change data, missing production environment variables,
       404s on page refresh, build failures from capital letters in file names, and missing
       SPF, DKIM and DMARC email records.
-    source: launchpad.axonscape.com
-    checked: 2026-12-19
+    source: launchpad.axonscape.com/fix ("The free launch check finds all of them") and its fix pages
+    checked: 2026-12-30
   - id: check.example
     text: An example app scored 35/100 with 3 things to fix before launch.
     source: launchpad.axonscape.com
@@ -64,10 +64,10 @@ facts:
     checked: 2026-12-19
   - id: deploy.services
     text: >-
-      Launchpad sets up hosting, a database, sign-in, email, storage, bot protection,
-      DNS and SSL on accounts you own, and connects them for you.
-    source: launchpad.axonscape.com
-    checked: 2026-12-19
+      Launchpad sets up hosting, a database, sign-in, email, file storage, payments,
+      bot protection and DNS on accounts you own, and connects them for you.
+    source: launchpad.axonscape.com/docs, /deploy, /changelog (9 Oct 2026)
+    checked: 2026-12-30
   - id: deploy.own
     text: Your app runs on your own accounts, so leaving Launchpad doesn't stop your app.
     source: launchpad.axonscape.com
@@ -101,9 +101,12 @@ facts:
     source: launchpad.axonscape.com
     checked: 2026-12-19
   - id: security.mcp
-    text: AI agents connected over MCP see variable names, not values, and have no tool that deletes anything.
-    source: launchpad.axonscape.com
-    checked: 2026-12-19
+    text: >-
+      AI tools you connect never see your secret keys. They connect over MCP only once you say yes,
+      and you see what they may do first. Access ends when you press Disconnect under
+      Account → AI tools, or after 90 days.
+    source: launchpad.axonscape.com, /docs/security
+    checked: 2026-12-30
 
   # --- Pricing (changed on 21 Dec 2026) ---
   - id: pricing.plans

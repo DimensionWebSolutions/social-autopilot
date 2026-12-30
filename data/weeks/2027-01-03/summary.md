@@ -232,7 +232,7 @@ Want to see what your code shows? Free launch check: link in bio
 ### 11 · Fri 08 Jan, 10:00 · carousel · product
 
 **8 launch pieces, connected for you**  
-Status: ready · written by: ai · facts: deploy.services, deploy.eight, deploy.nomarkup
+Status: ready · written by: ai · facts: deploy.services, deploy.nomarkup
 
 ```
 Your AI tool built the app. Going live takes a few more pieces. 🧩
@@ -246,7 +246,7 @@ Eight of them, to be exact:
 • Storage
 • Bot protection
 • DNS
-• SSL
+• Payments
 
 You could stitch those together yourself. Or Launchpad can set them up and connect them for you.
 
@@ -271,13 +271,13 @@ Status: ready · written by: ai · facts: security.mcp, check.free
 ```
 Connecting an AI agent to your tools is handy. Before you do, ask two quick questions. 🔑
 
-1. Can it read my secret values?
-An agent often needs to know that a variable exists. That doesn't mean it needs to see what's inside.
+1. Can it see my secret keys?
+An agent often needs to work with your app's settings. That doesn't mean it needs to see the keys inside them.
 
-2. Can it delete anything?
-Look at the list of tools it gets. If there's a delete tool in there, decide if you're happy with that first.
+2. Can I take access back?
+Find out where you'd switch it off, and whether access ends on its own.
 
-Here's how we answered both for Launchpad's MCP connection. Agents see variable names, not values. And they have no tool that deletes anything.
+Here's how it works on Launchpad. AI tools you connect never see your secret keys. They connect over MCP only once you say yes, and you see what they may do first. To end access, press Disconnect under Account → AI tools. Otherwise it ends after 90 days.
 
 Ask the same two things about any connection you set up. If the answer isn't clear, check the docs before you say yes.
 

@@ -7,7 +7,7 @@
   "pillar": "education",
   "topic": "ai-agent-access-limits",
   "title": "Before you give an AI agent access, ask 2 things",
-  "caption": "Connecting an AI agent to your tools is handy. Before you do, ask two quick questions. 🔑\n\n1. Can it read my secret values?\nAn agent often needs to know that a variable exists. That doesn't mean it needs to see what's inside.\n\n2. Can it delete anything?\nLook at the list of tools it gets. If there's a delete tool in there, decide if you're happy with that first.\n\nHere's how we answered both for Launchpad's MCP connection. Agents see variable names, not values. And they have no tool that deletes anything.\n\nAsk the same two things about any connection you set up. If the answer isn't clear, check the docs before you say yes.\n\nFree launch check: link in bio",
+  "caption": "Connecting an AI agent to your tools is handy. Before you do, ask two quick questions. 🔑\n\n1. Can it see my secret keys?\nAn agent often needs to work with your app's settings. That doesn't mean it needs to see the keys inside them.\n\n2. Can I take access back?\nFind out where you'd switch it off, and whether access ends on its own.\n\nHere's how it works on Launchpad. AI tools you connect never see your secret keys. They connect over MCP only once you say yes, and you see what they may do first. To end access, press Disconnect under Account → AI tools. Otherwise it ends after 90 days.\n\nAsk the same two things about any connection you set up. If the answer isn't clear, check the docs before you say yes.\n\nFree launch check: link in bio",
   "hashtags": [
     "#mcp",
     "#aiagents",
@@ -37,14 +37,14 @@
       "rows": [
         [
           "1",
-          "Can it read my [[secret values?]]"
+          "Can it see my [[secret keys?]]"
         ],
         [
           "2",
-          "Can it [[delete anything?]]"
+          "Can I [[take access back?]]"
         ]
       ],
-      "note": "On Launchpad's MCP connection: names, not values. No delete tool."
+      "note": "On Launchpad: AI tools never see your secret keys. Disconnect anytime, or access ends after 90 days."
     }
   ],
   "voiceover": "",
