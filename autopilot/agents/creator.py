@@ -138,7 +138,8 @@ def design(settings, post, post_dir, log):
     post["fit_ok"] = fit
     if post["format"] == "reel":
         vo = voiceover_mp3(settings, post.get("voiceover", ""), post_dir / "voice.mp3", log)
-        video, cover, secs = make_reel(imgs, post_dir / "reel.mp4", voice_mp3=vo)
+        video, cover, secs = make_reel(imgs, post_dir / "reel.mp4", voice_mp3=vo,
+                                          bgm_style=settings.get("render.bgm_style", "pulse"), bgm_seed=post["id"])
         post["video"] = video.name
         post["cover"] = cover.name
         post["video_seconds"] = round(secs, 1)

@@ -77,6 +77,11 @@ voice:
   elevenlabs_voice_id: ""
   elevenlabs_model: eleven_multilingual_v2
 
+render:
+  # Background music on every Reel and Short (his rule, 30 Dec 2026; he picked tech pulse).
+  # Composed in code (autopilot/render/bgm.py): pulse, pop or lofi. Empty = silent.
+  bgm_style: pulse
+
 research:
   # Public pages the research agent reads each week to refresh facts.yaml.
   sources:

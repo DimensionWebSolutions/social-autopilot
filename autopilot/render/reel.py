@@ -18,7 +18,7 @@ def to_vertical(img):
     return frame
 
 
-def make_reel(slide_imgs, out_path, seconds_per_slide=3.2, voice_mp3=None):
+def make_reel(slide_imgs, out_path, seconds_per_slide=3.2, voice_mp3=None, bgm_style="pulse", bgm_seed=None):
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg is not installed")
     out_path = Path(out_path)
@@ -50,12 +50,24 @@ def make_reel(slide_imgs, out_path, seconds_per_slide=3.2, voice_mp3=None):
             last = nxt
             offset += dur
         total = dur * len(frames) + fade
-        if voice_mp3:
+        music = None
+        if bgm_style:  # owner's rule: no silent Reels or Shorts (music composed in code, see bgm.py)
+            from .bgm import write_wav
+            music = write_wav(td / "bgm.wav", total + 0.1, seed=bgm_seed or out_path.parent.name, style=bgm_style)
+        n = len(frames)
+        if voice_mp3 and music:  # voice on top, music ducked well under it
+            inputs += ["-i", str(voice_mp3), "-i", str(music)]
+            filt.append(f"[{n}:a]apad[vo];[{n + 1}:a]volume=0.35[mu];[vo][mu]amix=inputs=2:duration=longest:normalize=0[aout]")
+            audio = ["-map", "[aout]", "-c:a", "aac", "-b:a", "192k"]
+        elif voice_mp3:
             inputs += ["-i", str(voice_mp3)]
-            audio = ["-map", f"{len(frames)}:a", "-c:a", "aac", "-b:a", "160k", "-af", "apad"]
+            audio = ["-map", f"{n}:a", "-c:a", "aac", "-b:a", "160k", "-af", "apad"]
+        elif music:
+            inputs += ["-i", str(music)]
+            audio = ["-map", f"{n}:a", "-c:a", "aac", "-b:a", "192k"]
         else:  # silent track: some players and Instagram prefer a video with audio
             inputs += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
-            audio = ["-map", f"{len(frames)}:a", "-c:a", "aac", "-b:a", "96k"]
+            audio = ["-map", f"{n}:a", "-c:a", "aac", "-b:a", "96k"]
         cmd = (["ffmpeg", "-y", "-loglevel", "error"] + inputs +
                ["-filter_complex", ";".join(filt), "-map", f"[{last}]"] + audio +
                ["-t", f"{total:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
