@@ -2,7 +2,7 @@
   "id": "15-happy-new-year-2027",
   "week": "2026-12-27",
   "n": 15,
-  "when": "2027-01-01T01:30:00+05:30",
+  "when": "2027-01-01T02:50:00+05:30",
   "format": "reel",
   "pillar": "community",
   "topic": "new-year-2027",
@@ -58,8 +58,11 @@
       "no product claims"
     ]
   },
-  "status": "ready",
-  "approval": null,
+  "status": "approved",
+  "approval": {
+    "by": "owner (chat: Post both now)",
+    "at": "2027-01-01T02:49:53+05:30"
+  },
   "publish": null,
   "insights": null,
   "yt_title": "Happy New Year 2027 from Axonscape",
