@@ -128,7 +128,7 @@ def design(settings, post, post_dir, log):
     slides = post["slides"]
     imgs, files, fit = [], [], True
     for i, s in enumerate(slides, 1):
-        img, ok = render_slide(s, i, len(slides))
+        img, ok = render_slide(s, i, len(slides), video=post["format"] == "reel")
         fit = fit and ok
         name = f"slide-{i}.jpg"
         img.convert("RGB").save(post_dir / name, "JPEG", quality=92, optimize=True)  # Instagram takes JPEG only

@@ -189,15 +189,15 @@ TEMPLATES = {"hook": t_hook, "stat": t_stat, "myth": t_myth, "tip": t_tip, "rows
              "quote": t_quote}
 
 
-def render_slide(spec, index=1, total=1):
-    """Returns (PIL image, fit_ok)."""
+def render_slide(spec, index=1, total=1, video=False):
+    """Returns (PIL image, fit_ok). video=True leaves out carousel labels (1/3, swipe) for Reels and Shorts."""
     kind = spec.get("t")
     if kind not in TEMPLATES:
         raise ValueError(f"Unknown slide template: {kind!r}")
     c = Canvas(spec.get("theme", "light"))
-    n = (index, total) if total > 1 else None
+    n = (index, total) if total > 1 and not video else None
     ok = TEMPLATES[kind](c, spec, n)
-    if total > 1 and index == 1:
+    if total > 1 and index == 1 and not video:
         c.footer(spec.get("footer", "Swipe →"))
     else:
         c.footer(spec.get("footer"))
