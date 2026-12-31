@@ -58,12 +58,16 @@
       "no product claims"
     ]
   },
-  "status": "approved",
+  "status": "posted",
   "approval": {
     "by": "owner (chat: Post both now)",
     "at": "2027-01-01T02:49:53+05:30"
   },
-  "publish": null,
+  "publish": {
+    "at": "2027-01-01T02:53:02.626438+05:30",
+    "media_id": "WfuHKOHJR3M",
+    "permalink": "https://youtube.com/shorts/WfuHKOHJR3M"
+  },
   "insights": null,
   "yt_title": "Happy New Year 2027 from Axonscape",
   "media_rel": "weeks/2026-12-27/posts/15-happy-new-year-2027/",
@@ -71,5 +75,15 @@
     "account": "axonscape",
     "post": "15-happy-new-year-2027"
   },
-  "max_hashtags": 6
+  "max_hashtags": 6,
+  "attempts": 1,
+  "live_fact_check": {
+    "pages": [
+      "https://launchpad.axonscape.com",
+      "https://launchpad.axonscape.com/pricing",
+      "https://launchpad.axonscape.com/changelog",
+      "https://launchpad.axonscape.com/report"
+    ],
+    "unsupported": []
+  }
 }
