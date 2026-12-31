@@ -44,7 +44,7 @@
   "voiceover": "",
   "written_by": "ai",
   "made_at": "2026-12-22T16:49:25.024901+05:30",
-  "status": "approved",
+  "status": "posted",
   "review": {
     "at": "2026-12-22T16:57:26.560035+05:30",
     "passed": true,
@@ -56,10 +56,15 @@
     "by": "DimensionWebSolutions",
     "at": "2026-12-22T17:10:27.913415+05:30"
   },
-  "publish": null,
+  "publish": {
+    "at": "2026-12-31T20:30:46.010020+05:30",
+    "media_id": "18118816223148459",
+    "permalink": "https://www.instagram.com/p/DhngAnjjZz5/"
+  },
   "insights": null,
   "files": [
     "slide-1.jpg"
   ],
-  "fit_ok": true
+  "fit_ok": true,
+  "attempts": 1
 }
