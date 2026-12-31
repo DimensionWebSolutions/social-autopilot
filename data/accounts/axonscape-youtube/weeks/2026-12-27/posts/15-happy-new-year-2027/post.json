@@ -1,0 +1,72 @@
+{
+  "id": "15-happy-new-year-2027",
+  "week": "2026-12-27",
+  "n": 15,
+  "when": "2027-01-01T01:30:00+05:30",
+  "format": "reel",
+  "pillar": "community",
+  "topic": "new-year-2027",
+  "title": "Happy New Year 2027 from Axonscape",
+  "caption": "Happy New Year from all of us at Axonscape. Here's to the apps you'll ship in 2027, and thanks for building with us.\n\nFree launch check: launchpad.axonscape.com",
+  "hashtags": [
+    "#HappyNewYear",
+    "#NewYear2027",
+    "#Axonscape",
+    "#BuildInPublic",
+    "#VibeCoding",
+    "#IndieHacker"
+  ],
+  "fact_ids": [],
+  "slides": [
+    {
+      "t": "stat",
+      "eyebrow": "New year",
+      "big": "2027",
+      "label": "Happy [[New Year]]",
+      "note": "From all of us at Axonscape."
+    },
+    {
+      "t": "hook",
+      "eyebrow": "To every builder",
+      "title": "Here's to the apps you'll [[ship this year]]",
+      "sub": "Thanks for building with us."
+    },
+    {
+      "t": "hook",
+      "eyebrow": "Happy 2027",
+      "title": "Build it. Check it. [[Launch it.]]",
+      "sub": "Happy New Year from Axonscape."
+    }
+  ],
+  "voiceover": "",
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 9.4,
+  "written_by": "claude (owner's ask: happy new year post to both)",
+  "made_at": "2027-01-01T01:08:40.679670+05:30",
+  "review": {
+    "at": "2027-01-01T01:08:40.679670+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [
+      "no product claims"
+    ]
+  },
+  "status": "ready",
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "yt_title": "Happy New Year 2027 from Axonscape",
+  "media_rel": "weeks/2026-12-27/posts/15-happy-new-year-2027/",
+  "derived_from": {
+    "account": "axonscape",
+    "post": "15-happy-new-year-2027"
+  },
+  "max_hashtags": 6
+}
