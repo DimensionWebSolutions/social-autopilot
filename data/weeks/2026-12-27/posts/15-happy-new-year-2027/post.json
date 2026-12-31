@@ -59,11 +59,16 @@
       "no product claims"
     ]
   },
-  "status": "approved",
+  "status": "posted",
   "approval": {
     "by": "owner (chat: Post both now)",
     "at": "2027-01-01T02:49:53+05:30"
   },
-  "publish": null,
-  "insights": null
+  "publish": {
+    "at": "2027-01-01T02:51:21.818400+05:30",
+    "media_id": "18130713707304875",
+    "permalink": "https://www.instagram.com/reel/DhoLkjmhPxm/"
+  },
+  "insights": null,
+  "attempts": 1
 }
