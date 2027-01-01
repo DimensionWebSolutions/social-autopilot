@@ -259,7 +259,7 @@ def cmd_status(settings, args):
 def cmd_check_setup(settings, args):
     problems = get_platform(settings).check_ready()
     if not settings.secret("ANTHROPIC_API_KEY"):
-        problems.append("ANTHROPIC_API_KEY not set: agents will reuse the offline content bank instead of writing new posts")
+        log("ANTHROPIC_API_KEY not set: new weeks come from the content bank or are written in chat; Shorts use the no-AI fact check")
     if settings.get("voice.elevenlabs_voice_id") and not settings.secret("ELEVENLABS_API_KEY"):
         problems.append("ELEVENLABS_API_KEY not set: Reels will have no voiceover")
     for k, v in settings.live_lock_report().items():
@@ -364,6 +364,22 @@ def cmd_demo(settings, args):
     log(f"\nDemo finished. Look in {out}/weeks/{week}/ (summary.md, contact-sheet.jpg, posts/).")
 
 
+def cmd_fact_check(settings, args):
+    """Runs the live fact check on a week's approved Shorts without uploading anything."""
+    yt, store, held = get_platform(settings), Store(settings), 0
+    for pd in store.post_dirs(args.week):
+        post = store.load_post(pd)
+        if post.get("status") != "approved":
+            continue
+        try:
+            yt.live_fact_check(post)
+            log(f"PASS {post['id']}: " + "; ".join((post.get("live_fact_check") or {}).get("notes", [])))
+        except Exception as e:
+            held += 1
+            log(f"HOLD {post['id']}: {e}")
+    return 1 if held else 0
+
+
 def cmd_verify_youtube(settings, args):
     """Checks a YouTube account's key and shows its channel. Uploads nothing."""
     yt = get_platform(settings)
@@ -417,6 +433,7 @@ def main(argv=None):
     sub.add_parser("verify-instagram")
     sub.add_parser("meta-check")
     sub.add_parser("verify-youtube")
+    fc = sub.add_parser("fact-check"); fc.add_argument("--week", required=True)
     pn = sub.add_parser("publish-now"); pn.add_argument("--post", required=True)
     rr = sub.add_parser("rerender"); rr.add_argument("--week", required=True)
     r = sub.add_parser("redo"); r.add_argument("--week", required=True); r.add_argument("--posts", required=True); r.add_argument("--note")
@@ -427,7 +444,7 @@ def main(argv=None):
     cmds = {"week": cmd_week, "approve": cmd_approve, "publish": cmd_publish, "learn": cmd_learn,
             "status": cmd_status, "check-setup": cmd_check_setup, "demo": cmd_demo,
             "refresh-token": cmd_refresh_token, "verify-instagram": cmd_verify_instagram, "redo": cmd_redo,
-            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "meta-check": cmd_meta_check, "verify-youtube": cmd_verify_youtube,
+            "publish-now": cmd_publish_now, "rerender": cmd_rerender, "health": cmd_health, "meta-check": cmd_meta_check, "verify-youtube": cmd_verify_youtube, "fact-check": cmd_fact_check,
             "research": lambda s, a: research.run(s, log=log)}
     # These run for every enabled account unless --account names one.
     per_account = {"week", "publish", "learn", "health", "status"}

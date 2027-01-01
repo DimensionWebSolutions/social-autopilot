@@ -395,13 +395,14 @@ accounts:
         channel_id: UCR9mG7_sbtxbY3vf_PR3EeQ   # Axonscape (@axonscape); uploads stop if the key is for any other channel
         privacy: public          # his pick Dec 27 after the private test Short worked
         live_fact_check: true    # his rule: no Short without checking the actual facts (live site, before each upload)
+        fact_check: rules        # his "Go ahead" Jan 1: no-AI check (autopilot/rulecheck.py); failing Shorts are held
         fact_sources:
           - https://launchpad.axonscape.com
           - https://launchpad.axonscape.com/pricing
           - https://launchpad.axonscape.com/changelog
           - https://launchpad.axonscape.com/report
         synthetic_media: true    # YouTube's altered or synthetic content label
-        rule_check:              # test build of the no-AI check (autopilot/rulecheck.py); not used by uploads yet
+        rule_check:              # settings for the no-AI check (autopilot/rulecheck.py)
           blocked_claims:        # claims Launchpad's site contradicts or never makes (past misses and corrections)
             - "uploads? nothing"
             - "never leaves your (computer|machine|laptop)"

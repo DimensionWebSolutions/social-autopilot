@@ -191,7 +191,11 @@ def run(settings, week, log=print):
     hist = read_json(store.history_file, []) or []
     made = []
     for item in plan["items"]:
-        pd, post = make_one(settings, store, facts, item, llm, lib, week, log)
+        try:
+            pd, post = make_one(settings, store, facts, item, llm, lib, week, log)
+        except LLMUnavailable as e:
+            log(f"  creator: post {item['n']:02d} not made ({e})")
+            continue
         made.append(post)
         hist.append({"week": week, "post": post["id"], "topic": post["topic"], "pillar": post["pillar"],
                      "format": post["format"]})

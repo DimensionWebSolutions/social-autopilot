@@ -135,6 +135,19 @@ class YouTube(Platform):
         from ..agents.research import page_text
         from ..agents.reviewer import slide_text
         from ..llm import LLM, LLMUnavailable
+        if self.s.get("youtube.fact_check", "ai") == "rules":
+            # No AI: claims must come from approved, fresh facts, and their figures and commands
+            # must still be on the live pages. Anything else, or any error, holds the Short.
+            from ..facts import Facts
+            from ..rulecheck import check_short
+            try:
+                r = check_short(self.s, post, Facts(self.s.path(self.s.get("brand.facts_file"))), page_text)
+            except Exception as e:
+                raise YouTubeError(f"Couldn't check the Short's facts ({e}); not uploading")
+            post["live_fact_check"] = {"mode": "rules", "problems": r["problems"], "notes": r["notes"]}
+            if not r["ok"]:
+                raise YouTubeError("Facts not confirmed on the live site, so no Short: " + "; ".join(r["problems"][:5]))
+            return
         urls = self.s.get("youtube.fact_sources") or self.s.get("research.sources") or []
         if not urls:
             raise YouTubeError("No public pages listed to check the Short's facts against")

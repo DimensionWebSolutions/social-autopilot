@@ -31,7 +31,7 @@ on:
       action:
         description: "What to run"
         type: choice
-        options: [approve-week, make-week, deploy-pages, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, verify-youtube, meta-check, demo]
+        options: [approve-week, make-week, deploy-pages, redo-posts, rerender-week, publish-now, publish, learn, health, check-setup, verify-instagram, verify-youtube, fact-check-shorts, meta-check, demo]
         default: approve-week
       week:
         description: "Week start date (YYYY-MM-DD, a Sunday). Needed for approve-week and redo-posts."
@@ -184,6 +184,10 @@ jobs:
       - name: Check a YouTube channel's key (uploads nothing)
         if: steps.pick.outputs.action == 'verify-youtube'
         run: python -m autopilot --account "${ACCOUNT:-axonscape-youtube}" verify-youtube
+
+      - name: Fact-check a week's approved Shorts (uploads nothing)
+        if: steps.pick.outputs.action == 'fact-check-shorts'
+        run: python -m autopilot --account "${ACCOUNT:-axonscape-youtube}" fact-check --week "${{ github.event.inputs.week }}"
 
       - name: Check the permanent Meta key (posts nothing)
         if: steps.pick.outputs.action == 'meta-check'
