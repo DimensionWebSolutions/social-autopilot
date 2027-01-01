@@ -209,7 +209,7 @@ accounts:
         allowed_domains: [youtube.com]
       schedule:
         slots: ["19:00"]
-        formats: {single: 5, carousel: 2}
+        formats: {reel: 4, carousel: 2, single: 1}   # Reels also go to YouTube as Shorts (with tech pulse music)
         pillars: {news: 0.35, myth: 0.25, question: 0.2, list: 0.2}
         repeat_after_weeks: 2
       research:
@@ -221,8 +221,29 @@ accounts:
     page_id: "103542261954827"          # Popcorn Gaming
     derive_from: popcorn-instagram
     slot_offset_minutes: 30
-    approval: manual
+    approval: follow        # approved together with the Instagram week
     overrides: *popcorn
+
+  popcorn-youtube:
+    enabled: false          # switch on after Dimension adds the Popcorn Gaming channel key and approves a week
+    platform: youtube
+    derive_from: popcorn-instagram
+    slot_offset_minutes: 60
+    approval: follow        # a Short is approved when its Instagram Reel's week is approved
+    secrets: {refresh_token: YT_POPCORN_REFRESH_TOKEN}
+    overrides:
+      <<: *popcorn
+      youtube:
+        channel_id: UCBO2J5DDc8V1GwE0AyvPw7w   # Popcorn Gaming (@popcorngaminghindi); uploads stop if the key is for any other channel
+        privacy: public
+        live_fact_check: true    # his rule: no Short without checking the actual facts
+        fact_sources:
+          - https://www.gizbot.com/gaming/news/gta-6-2026-year-in-review-biggest-moments-sales-game-awards-130347.html
+          - https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680
+          - https://www.rockstargames.com/newswire
+        synthetic_media: true
+        category_id: 20          # Gaming
+        language: hi
 
   genz-instagram:
     enabled: false
