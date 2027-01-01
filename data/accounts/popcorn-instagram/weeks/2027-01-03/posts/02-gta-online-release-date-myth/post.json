@@ -1,0 +1,76 @@
+{
+  "id": "02-gta-online-release-date-myth",
+  "week": "2027-01-03",
+  "n": 2,
+  "when": "2027-01-04T19:00:00+05:30",
+  "format": "reel",
+  "pillar": "myth",
+  "topic": "gta-online-release-date-myth",
+  "title": "GTA Online on GTA VI has a date? Not yet",
+  "caption": "GTA VI ke GTA Online ki date dekhi kahin? Ruko, scroll mat karo! 🛑\n\nSeedhi baat: Rockstar ne GTA VI par GTA Online ki koi date announce nahi ki hai. Toh jo bhi date groups, reels ya comments mein ghoom rahi hai, usse unconfirmed hi samjho. 👀\n\nHype humein bhi hai, crew ke saath online utarne ka wait hum bhi kar rahe hain 🎮 Par fake date share karke doston ko confuse kyun karna?\n\nBas ek simple habit bana lo: share karne se pehle Rockstar ke official channels check karo. Wahan nahi hai, toh confirmed nahi hai. ✅\n\nAur us dost ko tag karo jo har date ko sach maan leta hai 😂\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTAOnline",
+    "#GamingIndia",
+    "#gta6",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.online"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "GTA VI MYTH CHECK",
+      "title": "Seen a [[GTA Online date]] for GTA VI? Stop scrolling.",
+      "sub": "Share karne se pehle yeh dekh lo 👀"
+    },
+    {
+      "t": "myth",
+      "myth": "GTA VI ke GTA Online ki date aa gayi hai",
+      "fact": "Rockstar ne abhi tak [[koi date announce]] nahi ki"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "SIMPLE HABIT",
+      "num": "",
+      "title": "Pehle [[official check]], phir share",
+      "body": "Date dikhi? Rockstar ke official channels dekho. Wahan nahi hai, toh unconfirmed samjho."
+    },
+    {
+      "t": "cta",
+      "title": "Sahi GTA 6 updates? [[Follow karo]] 🎮",
+      "lines": [
+        "Popcorn Gaming ko follow karo",
+        "YouTube: @popcorngaminghindi",
+        "Date share karne wale dost ko bhejo 😂"
+      ]
+    }
+  ],
+  "voiceover": "GTA VI ke GTA Online ki date dekhi? Ruko! Rockstar ne koi date announce nahi ki. Har viral date unconfirmed hai. Share se pehle official channels check karo. Popcorn Gaming ko follow karo!",
+  "written_by": "ai",
+  "made_at": "2027-01-01T14:16:24.024232+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:17:23.893824+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 13.2,
+  "voiceover_used": false
+}

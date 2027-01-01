@@ -1,0 +1,95 @@
+{
+  "id": "06-gta6-ps4-xbox-one-myth",
+  "week": "2027-01-03",
+  "n": 6,
+  "when": "2027-01-08T19:00:00+05:30",
+  "format": "reel",
+  "pillar": "myth",
+  "topic": "gta6-ps4-xbox-one-myth",
+  "title": "Can your PS4 or Xbox One run GTA VI?",
+  "caption": "PS4 ya Xbox One hai aur GTA VI khelne ka plan bana rahe ho? Ruko dost, pehle yeh check kar lo 🎮\n\nMyth: GTA VI purane console par bhi chal jayega.\nFact: GTA VI 19 November 2026 ko PS5 aur Xbox Series X|S par launch hua hai. PS4 aur Xbox One is list mein nahi hain.\n\nPurana console hai toh koi tension nahi, uski yaadein aur uska pyaar apni jagah hai ❤️ Bas game buy karne se pehle apne console ka exact model dekh lo, taaki paisa galat jagah na lage.\n\nAap abhi kis console par khelte ho? Comments mein batao, aur yeh reel us dost ko bhejo jo GTA VI lene wala hai 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#GTAVI",
+    "#GTA6",
+    "#PS5",
+    "#XboxSeriesX",
+    "#gta6",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.release"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "GTA VI Myth Check",
+      "title": "PS4 ya Xbox One par [[GTA VI]] chalega?",
+      "sub": "Buy karne se pehle yeh dekh lo 👀"
+    },
+    {
+      "t": "myth",
+      "myth": "Purane console par bhi GTA VI chal jayega.",
+      "fact": "Not on this one, dost. GTA VI PS5 aur Xbox Series X|S par launch hua hai."
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Console check",
+      "title": "Aapka console [[list mein]] hai?",
+      "rows": [
+        [
+          "PS5",
+          "Haan, [[GTA VI]] hai ✅"
+        ],
+        [
+          "Series X|S",
+          "Haan, [[GTA VI]] hai ✅"
+        ],
+        [
+          "PS4",
+          "Not on this one"
+        ],
+        [
+          "Xbox One",
+          "Not on this one"
+        ]
+      ],
+      "note": "Launch: 19 November 2026"
+    },
+    {
+      "t": "tip",
+      "eyebrow": "Buy karne se pehle",
+      "num": "01",
+      "title": "Apna [[exact model]] check karo",
+      "body": "Console ya box par naam dekho. Xbox One aur Xbox Series X|S alag consoles hain."
+    },
+    {
+      "t": "cta",
+      "title": "Aap kis [[console]] par khelte ho?",
+      "lines": [
+        "Comment mein batao 👇",
+        "GTA VI lene wale dost ko bhejo",
+        "Popcorn Gaming ko follow karo 🍿"
+      ]
+    }
+  ],
+  "voiceover": "PS4 ya Xbox One par GTA VI chalega? Not on this one, dost. Game PS5 aur Xbox Series X aur S par launch hua hai. Buy karne se pehle apna exact console model check karo. Follow Popcorn Gaming!",
+  "written_by": "ai",
+  "made_at": "2027-01-01T14:17:02.149257+05:30",
+  "status": "made",
+  "review": null,
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true,
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "video_seconds": 16.4,
+  "voiceover_used": false
+}

@@ -1,0 +1,48 @@
+{
+  "id": "03-lucia-or-jason",
+  "week": "2027-01-03",
+  "n": 3,
+  "when": "2027-01-05T19:00:00+05:30",
+  "format": "single",
+  "pillar": "question",
+  "topic": "lucia-or-jason",
+  "title": "Team Lucia or Team Jason?",
+  "caption": "Leonida mein aapka swagat hai! 🌴\n\nYahi hai GTA VI ki duniya, aur Vice City bhi isi state mein hai. Is kahani ke do lead characters hain: Lucia aur Jason.\n\nAb asli sawaal, jo har gaming group mein behas shuru kar de: tum kiski side ho? 👀\n\n💗 Team Lucia\n💙 Team Jason\n\nRule simple hai: ek side chuno aur comment mein ek line mein reason do. \"Dono\" bolna allowed nahi hai! 😄\n\nBas ek request: comments spoiler-free rakhna. Kai dost abhi story khel rahe honge, unka maza kharab mat karna. 🙏\n\nApne gaming partner ko tag karo aur dekho woh kiski team mein hai. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#vicecity",
+    "#gamingindia",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.leads"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Apni side chuno",
+      "title": "Team [[Lucia]] or Team [[Jason]]?",
+      "sub": "Ek line mein reason batao. No spoilers!",
+      "chip": "Comment karo 👇"
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2027-01-01T14:16:32.747676+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:17:24.995542+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg"
+  ],
+  "fit_ok": true
+}

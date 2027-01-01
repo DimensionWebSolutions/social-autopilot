@@ -1,0 +1,75 @@
+{
+  "id": "05-gta6-india-edition-prices",
+  "week": "2027-01-03",
+  "n": 5,
+  "when": "2027-01-07T19:00:00+05:30",
+  "format": "carousel",
+  "pillar": "news",
+  "topic": "gta6-india-edition-prices",
+  "title": "Rs 5,999 ya Rs 7,499? GTA 6 ke India launch prices",
+  "caption": "Rs 5,999 ya Rs 7,499? GTA 6 ka asli pehla mission yahi tha. 😅\n\nIndia mein launch prices ye the:\n🎮 Standard Edition: Rs 5,999\n🔥 Ultimate Edition: Rs 7,499\n\nMatlab dono ke beech seedha Rs 1,500 ka gap.\n\nEk baat dhyaan rakhna: ye launch prices hain. Abhi ka price alag ho sakta hai, toh buy karne se pehle store par current price zaroor check kar lena. ✅\n\nAb sach sach batao, tumne kaunsa edition liya? Standard ya Ultimate? Aur agar abhi tak nahi liya, toh kaunsa loge? Comment mein likho. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6india",
+    "#indiangamers",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.india_price"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "GTA 6 · India launch prices",
+      "title": "[[Rs 5,999]] ya [[Rs 7,499?]]",
+      "sub": "Standard ya Ultimate? Swipe karo aur dekho."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Standard Edition",
+      "big": "Rs 5,999",
+      "label": "India ka [[launch price]]",
+      "note": "Buy karne se pehle current price check karo."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Ultimate Edition",
+      "big": "Rs 7,499",
+      "label": "India ka [[launch price]]",
+      "note": "Buy karne se pehle current price check karo."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Dono ka gap",
+      "big": "Rs 1,500",
+      "label": "Standard aur Ultimate ke beech ka [[farak]]",
+      "note": "Launch prices ke hisaab se. Current price store par dekho."
+    },
+    {
+      "t": "cta",
+      "title": "Tumne [[kaunsa edition]] liya?",
+      "lines": [
+        "Comment karo: Standard ya Ultimate",
+        "GTA 6 updates ke liye follow karo",
+        "YouTube: @popcorngaminghindi"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2027-01-01T14:16:49.556096+05:30",
+  "status": "made",
+  "review": null,
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg"
+  ],
+  "fit_ok": true
+}

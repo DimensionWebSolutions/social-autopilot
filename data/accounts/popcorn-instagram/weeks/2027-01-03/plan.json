@@ -1,0 +1,114 @@
+{
+  "week": "2027-01-03",
+  "made_at": "2027-01-01T14:16:08.917141+05:30",
+  "mode": "ai",
+  "pillar_weights": {
+    "news": 0.35,
+    "myth": 0.25,
+    "question": 0.2,
+    "list": 0.2
+  },
+  "items": [
+    {
+      "n": 1,
+      "when": "2027-01-03T19:00:00+05:30",
+      "format": "carousel",
+      "pillar": "list",
+      "topic": "gta6-by-the-numbers",
+      "title": "GTA VI in 5 numbers",
+      "angle": "Swipeable countdown with one big number per slide: 99 (Metacritic score), 19 (November launch date), 2 (console families: PS5 and Xbox Series X|S), 2 (leads: Lucia and Jason), 1 (state: Leonida, home to Vice City). The last slide asks followers to save it and share it with their squad. Use original text-led graphics only.",
+      "fact_ids": [
+        "gta6.metacritic",
+        "gta6.release",
+        "gta6.leads"
+      ],
+      "source": "ai",
+      "why": "A quick, saveable Sunday carousel. It leaves out sales, price and Game of the Year so the later posts stay fresh, and the number format sets it apart from the earlier 2026 recap."
+    },
+    {
+      "n": 2,
+      "when": "2027-01-04T19:00:00+05:30",
+      "format": "reel",
+      "pillar": "myth",
+      "topic": "gta-online-release-date-myth",
+      "title": "GTA Online on GTA VI has a date? Not yet",
+      "angle": "Open with 'Seen a GTA Online date for GTA VI? Stop scrolling.' Then give the correction: Rockstar has not announced one, so treat any date doing the rounds as unconfirmed. Close with a simple habit: check Rockstar's official channels before sharing. Do not repeat any specific rumoured date.",
+      "fact_ids": [
+        "gta6.online"
+      ],
+      "source": "ai",
+      "why": "Clears up a likely point of confusion in a short reel, and takes a fact-check angle instead of repeating the earlier Online wishlist."
+    },
+    {
+      "n": 3,
+      "when": "2027-01-05T19:00:00+05:30",
+      "format": "single",
+      "pillar": "question",
+      "topic": "lucia-or-jason",
+      "title": "Team Lucia or Team Jason?",
+      "angle": "Single split-colour graphic with the two names and no game art. The caption sets the scene in Leonida, home to Vice City, then asks fans to pick a side and give their reason in one line, spoiler-free.",
+      "fact_ids": [
+        "gta6.leads"
+      ],
+      "source": "ai",
+      "why": "A two-way choice is easy to answer, so it suits a single image and invites comments. It focuses on fan preference, not the recent Best Performance topic."
+    },
+    {
+      "n": 4,
+      "when": "2027-01-06T19:00:00+05:30",
+      "format": "reel",
+      "pillar": "news",
+      "topic": "gta6-first-day-sales",
+      "title": "$3.79 billion. In one day.",
+      "angle": "Open on the number alone, pause, then reveal that it is GTA VI's first-day retail sales. Explain clearly that the figure comes from Take-Two and covers retail sales, not profit. End by asking viewers whether they bought it on day one.",
+      "fact_ids": [
+        "gta6.sales"
+      ],
+      "source": "ai",
+      "why": "The biggest number in the approved facts makes a strong midweek reel hook, and the sales versus profit point adds a useful explanation."
+    },
+    {
+      "n": 5,
+      "when": "2027-01-07T19:00:00+05:30",
+      "format": "carousel",
+      "pillar": "news",
+      "topic": "gta6-india-edition-prices",
+      "title": "Rs 5,999 or Rs 7,499: GTA VI's India launch prices",
+      "angle": "Carousel: slide 1 poses the choice, slide 2 shows Standard at Rs 5,999, slide 3 shows Ultimate at Rs 7,499, slide 4 highlights the Rs 1,500 gap, and slide 5 asks which one followers chose. Label these as launch prices, tell buyers to check the current price, and make no claims about edition contents.",
+      "fact_ids": [
+        "gta6.india_price"
+      ],
+      "source": "ai",
+      "why": "Gives the Indian audience a local, practical post. It focuses on one price comparison, so it does not repeat the broader India starter guide."
+    },
+    {
+      "n": 6,
+      "when": "2027-01-08T19:00:00+05:30",
+      "format": "reel",
+      "pillar": "myth",
+      "topic": "gta6-ps4-xbox-one-myth",
+      "title": "Can your PS4 or Xbox One run GTA VI?",
+      "angle": "Myth-versus-fact reel: a hopeful player reaches for an old console, then a 'Not on this one' text card appears. Explain that GTA VI launched on PS5 and Xbox Series X|S, so check your exact console model before buying. Keep the tone friendly, with no mocking of older-console owners.",
+      "fact_ids": [
+        "gta6.release"
+      ],
+      "source": "ai",
+      "why": "Could save viewers from a costly wrong purchase, and covers a platform mix-up not addressed by the recent APK and PC posts."
+    },
+    {
+      "n": 7,
+      "when": "2027-01-09T19:00:00+05:30",
+      "format": "reel",
+      "pillar": "news",
+      "topic": "gta6-game-of-the-year",
+      "title": "GTA VI is the Game of the Year",
+      "angle": "High-energy awards-style reel: a drumroll, an original 'Game of the Year' text reveal, then the key detail that GTA VI won at The Game Awards on 10 December 2026, just three weeks after its 19 November launch. End with 'Deserved? Tell us in the comments.' Use no show footage or Rockstar art.",
+      "fact_ids": [
+        "gta6.goty",
+        "gta6.release"
+      ],
+      "source": "ai",
+      "why": "Ends the week on a celebratory weekend reel. The launch-to-trophy timeline gives December's win a fresh angle and leaves room for debate."
+    }
+  ]
+}

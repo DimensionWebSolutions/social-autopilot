@@ -1,0 +1,99 @@
+{
+  "id": "01-gta6-by-the-numbers",
+  "week": "2027-01-03",
+  "n": 1,
+  "when": "2027-01-03T19:00:00+05:30",
+  "format": "carousel",
+  "pillar": "list",
+  "topic": "gta6-by-the-numbers",
+  "title": "GTA VI in 5 numbers",
+  "caption": "GTA VI ko samjho sirf 5 numbers mein! 🔥\n\n99: Metacritic score, Ocarina of Time ke saath tie, site ka sabse top.\n19: November 2026 ki woh date jab game launch hua.\n2: console families, PS5 aur Xbox Series X|S.\n2: lead characters, Lucia aur Jason.\n1: state, Leonida, jahan hai apna Vice City. 🌴\n\nInmein se tumhara favourite number kaunsa hai? Comment mein batao. 👇\n\nPost ko save karo aur apne gaming squad ke saath share karo. 🎮\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#vicecity",
+    "#rockstargames",
+    "#popcorngaming"
+  ],
+  "fact_ids": [
+    "gta6.metacritic",
+    "gta6.release",
+    "gta6.leads"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "GTA VI · Countdown",
+      "title": "GTA VI in [[5 numbers]]",
+      "sub": "Swipe karo, har slide pe ek bada number. 🔥"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Metacritic score",
+      "big": "99",
+      "label": "Site ka [[sabse top]] score",
+      "note": "Ocarina of Time ke saath tie."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Launch date",
+      "big": "19",
+      "label": "[[November 2026]] ko game launch hua",
+      "note": "Yeh date yaad rahegi, bhai!"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Console families",
+      "big": "2",
+      "label": "[[PS5]] aur [[Xbox Series X|S]]",
+      "note": "Tum kis team mein ho?"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Lead characters",
+      "big": "2",
+      "label": "[[Lucia]] aur [[Jason]]",
+      "note": "Tumhara favourite kaun hai?"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "State",
+      "big": "1",
+      "label": "[[Leonida]], jahan hai Vice City",
+      "note": "Welcome to Vice City! 🌴"
+    },
+    {
+      "t": "cta",
+      "title": "Save karo, [[squad ko share]] karo!",
+      "lines": [
+        "Favourite number comment karo",
+        "Popcorn Gaming ko follow karo",
+        "YouTube: @popcorngaminghindi"
+      ]
+    }
+  ],
+  "voiceover": "",
+  "written_by": "ai",
+  "made_at": "2027-01-01T14:16:15.732674+05:30",
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:17:20.181306+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": true
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "fit_ok": true
+}

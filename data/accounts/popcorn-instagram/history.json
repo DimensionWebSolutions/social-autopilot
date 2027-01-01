@@ -47,5 +47,54 @@
     "topic": "gta6-metacritic-99",
     "pillar": "news",
     "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "01-gta6-by-the-numbers",
+    "topic": "gta6-by-the-numbers",
+    "pillar": "list",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "02-gta-online-release-date-myth",
+    "topic": "gta-online-release-date-myth",
+    "pillar": "myth",
+    "format": "reel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "03-lucia-or-jason",
+    "topic": "lucia-or-jason",
+    "pillar": "question",
+    "format": "single"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "04-gta6-first-day-sales",
+    "topic": "gta6-first-day-sales",
+    "pillar": "news",
+    "format": "reel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "05-gta6-india-edition-prices",
+    "topic": "gta6-india-edition-prices",
+    "pillar": "news",
+    "format": "carousel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "06-gta6-ps4-xbox-one-myth",
+    "topic": "gta6-ps4-xbox-one-myth",
+    "pillar": "myth",
+    "format": "reel"
+  },
+  {
+    "week": "2027-01-03",
+    "post": "07-gta6-game-of-the-year",
+    "topic": "gta6-game-of-the-year",
+    "pillar": "news",
+    "format": "reel"
   }
 ]
