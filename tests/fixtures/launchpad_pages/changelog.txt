@@ -1,0 +1,6 @@
+Changelog. What's new in Launchpad.
+21 December 2026. New, lower prices: Starter at $6 a month for 3 apps (₹299 in India), Builder at $15 a month for 10 apps (₹799) and Studio at $45 a month for 30 apps (₹2,499). Hobby stays free for one app.
+12 December 2026. The launch check takes the app's folder or a .zip of any size. Security scans now also run when a project is imported and after every push to its production branch.
+17 November 2026. Corrected: the launch check said Launchpad sets security headers on your app. It doesn't; the new fix page says how to add them yourself.
+26 October 2026. The home page ... shows the real output of the check and of launchpad plan.
+25 October 2026. The CLI and the MCP server are on npm under the MIT licence: npx @axonscape/launchpad launch-check runs the launch check on your computer. Lovable's 2026 apps (TanStack Start) deploy on Vercel. The launch check finds what breaks deploys, and each finding comes with a request to paste into the AI tool that built the app.

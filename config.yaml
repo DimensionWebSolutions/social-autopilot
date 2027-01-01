@@ -401,5 +401,12 @@ accounts:
           - https://launchpad.axonscape.com/changelog
           - https://launchpad.axonscape.com/report
         synthetic_media: true    # YouTube's altered or synthetic content label
+        rule_check:              # test build of the no-AI check (autopilot/rulecheck.py); not used by uploads yet
+          blocked_claims:        # claims Launchpad's site contradicts or never makes (past misses and corrections)
+            - "uploads? nothing"
+            - "never leaves your (computer|machine|laptop)"
+            - "(sets?|adds?|turns? on) (up )?(your |the )?security headers"
+            - "\\bSSL\\b"
+            - "guarantee"
         category_id: 28          # Science & Technology
         language: en

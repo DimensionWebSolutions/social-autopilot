@@ -1,0 +1,3 @@
+Fixes. It worked in the AI tool. Then you deployed it.
+What breaks when an app built with Lovable, Bolt, v0, Replit or Cursor goes live, and how to fix each one: in plain words, with a request to paste back into the tool that wrote the code. The free launch check finds all of them in your app at once.
+Blank page in production: missing environment variables. Pages show 404 when refreshed or opened directly. "Could not resolve" on deploy, but it works on my computer: usually it's capital letters. .env file and API keys committed to GitHub. OpenAI or Anthropic API key exposed in the browser. Supabase tables without Row Level Security are public. Your app's emails go to spam (SPF, DKIM and DMARC). No security headers.
