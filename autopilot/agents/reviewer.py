@@ -23,7 +23,7 @@ from ..facts import Facts
 from ..llm import LLM, LLMUnavailable
 from ..store import Store, now, read_json
 
-NUM_RE = re.compile(r"(?:[$₹]\s?\d[\d,]*(?:\.\d+)?)|(?:\d[\d,]*(?:\.\d+)?\s?%)|(?:\b\d{2,}[\d,]*(?:\.\d+)?\b)")
+NUM_RE = re.compile(r"(?:[$₹]\s?\d[\d,]*(?:\.\d+)?)|(?:\d[\d,]*(?:\.\d+)?\s?%)|(?:\b\d{2,}[\d,]*(?:\.\d+)?\b)|(?:\b\d\.\d+\b)")
 SECRET_RE = re.compile(r"(sk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{20,}|EAA[A-Za-z0-9]{20,}|IGQ[A-Za-z0-9_-]{20,})")
 URL_RE = re.compile(r"(?:https?://)?(?:[a-z0-9-]+\.)+(?:com|io|app|dev|net|org|co|ai)(?:/\S*)?", re.I)
 YEAR_RE = re.compile(r"^20[2-3]\d$")
@@ -174,9 +174,12 @@ def run(settings, week, log=print):
         problems, warnings, ai_used = check(settings, facts, post, pd, llm)
         if problems and llm.available and by_n.get(post["n"]):
             log(f"  reviewer: post {post['n']:02d} blocked, asking the creator for one rewrite")
-            pd, post = creator.make_one(settings, store, facts, by_n[post["n"]], llm, creator.library(settings),
-                                        week, log, fix_notes=problems)
-            problems, warnings, ai_used = check(settings, facts, post, pd, llm)
+            try:
+                pd, post = creator.make_one(settings, store, facts, by_n[post["n"]], llm, creator.library(settings),
+                                            week, log, fix_notes=problems)
+                problems, warnings, ai_used = check(settings, facts, post, pd, llm)
+            except LLMUnavailable as e:
+                log(f"  reviewer: rewrite of post {post['n']:02d} not possible ({e})")
         post["review"] = {"at": now(settings).isoformat(), "passed": not problems, "problems": problems,
                           "warnings": warnings, "ai_fact_check": ai_used}
         if problems:

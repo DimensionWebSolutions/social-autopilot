@@ -117,7 +117,7 @@ jobs:
 
       - name: Make next week
         if: steps.pick.outputs.action == 'make-week'
-        run: python -m autopilot ${ACCOUNT:+--account "$ACCOUNT"} week --if-missing | tee run.log
+        run: set -o pipefail; python -m autopilot ${ACCOUNT:+--account "$ACCOUNT"} week --if-missing | tee run.log   # pipefail: a crash must fail the step and open an alert
 
       - name: Rewrite chosen posts
         if: steps.pick.outputs.action == 'redo-posts'

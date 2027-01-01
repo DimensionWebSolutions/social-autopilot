@@ -1,0 +1,73 @@
+{
+  "id": "04-gta6-first-day-sales",
+  "week": "2027-01-03",
+  "n": 4,
+  "when": "2027-01-06T20:00:00+05:30",
+  "format": "reel",
+  "pillar": "news",
+  "topic": "gta6-first-day-sales",
+  "title": "$3.79 billion. In one day.",
+  "caption": "$3.79 billion. Ek din mein. 🤯\n\nYeh hai GTA VI ki first-day retail sales, aur yeh figure khud Take-Two ne bataya hai.\n\nLekin ek baat clear kar lete hain, doston: yeh retail sales hai, profit nahi. Matlab pehle din game ki kitne ki bikri hui, woh number. Company ne kitna kamaya, woh alag cheez hai aur yeh figure woh nahi batata.\n\nToh agli baar koi dost bole \"GTA 6 ne ek din mein itna profit kar liya\", usko yeh reel bhej dena 😄\n\nAb tumhari baari 🎮 Kya tumne GTA VI day one pe liya tha, ya abhi bhi wait kar rahe ho? Comments mein \"DAY ONE\" ya \"WAITING\" likho!\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#RockstarGames"
+  ],
+  "fact_ids": [
+    "gta6.sales"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Ek din. Ek number.",
+      "title": "[[$3.79 billion.]] In one day."
+    },
+    {
+      "t": "stat",
+      "eyebrow": "GTA VI ka day one",
+      "big": "$3.79B",
+      "label": "GTA VI ki [[first-day retail sales]] 🤯",
+      "note": "Source: Take-Two, via gizbot.com"
+    },
+    {
+      "t": "myth",
+      "myth": "GTA VI ne ek din mein $3.79 billion ka profit kamaya.",
+      "fact": "Yeh [[retail sales]] hai, profit nahi. Figure Take-Two ne bataya hai."
+    },
+    {
+      "t": "cta",
+      "title": "Tumne [[day one]] pe liya tha?",
+      "lines": [
+        "Comment karo: DAY ONE ya WAITING",
+        "Apne gaming gang ko share karo",
+        "Follow karo Popcorn Gaming 🍿"
+      ]
+    }
+  ],
+  "voiceover": "3.79 billion dollars. Ek din mein. Yeh hai GTA VI ki first-day retail sales! Number Take-Two ka hai, aur yeh sales hai, profit nahi. Tumne day one pe liya tha? Comment karo!",
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "media_rel": "accounts/popcorn-instagram/weeks/2027-01-03/posts/04-gta6-first-day-sales/",
+  "derived_from": {
+    "account": "popcorn-instagram",
+    "post": "04-gta6-first-day-sales"
+  },
+  "written_by": "crosspost",
+  "made_at": "2027-01-01T14:20:43.921692+05:30",
+  "review": {
+    "at": "2027-01-01T14:20:43.921795+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

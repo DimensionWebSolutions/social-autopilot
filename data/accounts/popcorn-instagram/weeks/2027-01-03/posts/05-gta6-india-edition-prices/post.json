@@ -7,7 +7,7 @@
   "pillar": "news",
   "topic": "gta6-india-edition-prices",
   "title": "Rs 5,999 ya Rs 7,499? GTA 6 ke India launch prices",
-  "caption": "Rs 5,999 ya Rs 7,499? GTA 6 ka asli pehla mission yahi tha. 😅\n\nIndia mein launch prices ye the:\n🎮 Standard Edition: Rs 5,999\n🔥 Ultimate Edition: Rs 7,499\n\nMatlab dono ke beech seedha Rs 1,500 ka gap.\n\nEk baat dhyaan rakhna: ye launch prices hain. Abhi ka price alag ho sakta hai, toh buy karne se pehle store par current price zaroor check kar lena. ✅\n\nAb sach sach batao, tumne kaunsa edition liya? Standard ya Ultimate? Aur agar abhi tak nahi liya, toh kaunsa loge? Comment mein likho. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "caption": "Rs 5,999 ya Rs 7,499? GTA 6 ka asli pehla mission yahi tha. 😅\n\nIndia mein launch prices ye the:\n🎮 Standard Edition: Rs 5,999\n🔥 Ultimate Edition: Rs 7,499\n\nEk baat dhyaan rakhna: ye launch prices hain. Abhi ka price alag ho sakta hai, toh buy karne se pehle store par current price zaroor check kar lena. ✅\n\nAb sach sach batao, tumne kaunsa edition liya? Standard ya Ultimate? Aur agar abhi tak nahi liya, toh kaunsa loge? Comment mein likho. 👇\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
   "hashtags": [
     "#gta6",
     "#gtavi",
@@ -40,13 +40,6 @@
       "note": "Buy karne se pehle current price check karo."
     },
     {
-      "t": "stat",
-      "eyebrow": "Dono ka gap",
-      "big": "Rs 1,500",
-      "label": "Standard aur Ultimate ke beech ka [[farak]]",
-      "note": "Launch prices ke hisaab se. Current price store par dekho."
-    },
-    {
       "t": "cta",
       "title": "Tumne [[kaunsa edition]] liya?",
       "lines": [
@@ -59,8 +52,14 @@
   "voiceover": "",
   "written_by": "ai",
   "made_at": "2027-01-01T14:16:49.556096+05:30",
-  "status": "made",
-  "review": null,
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:20:29.635465+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
   "approval": null,
   "publish": null,
   "insights": null,
@@ -68,8 +67,7 @@
     "slide-1.jpg",
     "slide-2.jpg",
     "slide-3.jpg",
-    "slide-4.jpg",
-    "slide-5.jpg"
+    "slide-4.jpg"
   ],
   "fit_ok": true
 }

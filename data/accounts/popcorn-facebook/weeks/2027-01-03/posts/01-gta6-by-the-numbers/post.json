@@ -1,0 +1,51 @@
+{
+  "id": "01-gta6-by-the-numbers",
+  "week": "2027-01-03",
+  "n": 1,
+  "when": "2027-01-03T19:30:00+05:30",
+  "format": "carousel",
+  "pillar": "list",
+  "topic": "gta6-by-the-numbers",
+  "title": "GTA VI in 5 numbers",
+  "caption": "GTA VI ko samjho sirf 5 numbers mein! 🔥\n\n99: Metacritic score, Ocarina of Time ke saath tie, site ka sabse top.\n19: November 2026 ki woh date jab game launch hua.\n2: console families, PS5 aur Xbox Series X|S.\n2: lead characters, Lucia aur Jason.\n1: state, Leonida, jahan hai apna Vice City. 🌴\n\nInmein se tumhara favourite number kaunsa hai? Comment mein batao. 👇\n\nPost ko save karo aur apne gaming squad ke saath share karo. 🎮\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#vicecity"
+  ],
+  "fact_ids": [
+    "gta6.metacritic",
+    "gta6.release",
+    "gta6.leads"
+  ],
+  "slides": [],
+  "voiceover": "",
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg",
+    "slide-7.jpg"
+  ],
+  "video": null,
+  "cover": null,
+  "media_rel": "accounts/popcorn-instagram/weeks/2027-01-03/posts/01-gta6-by-the-numbers/",
+  "derived_from": {
+    "account": "popcorn-instagram",
+    "post": "01-gta6-by-the-numbers"
+  },
+  "written_by": "crosspost",
+  "made_at": "2027-01-01T14:20:43.607174+05:30",
+  "review": {
+    "at": "2027-01-01T14:20:43.607277+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

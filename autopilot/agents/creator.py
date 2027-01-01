@@ -162,7 +162,9 @@ def make_one(settings, store, facts, item, llm, lib, week, log, fix_notes=None):
         except LLMUnavailable as e:
             log(f"  creator: AI writing failed for post {item['n']} ({e}); using the content bank")
     if content is None:
-        src = lib.get(item["topic"]) or next(p for p in lib.values() if p["format"] == item["format"])
+        src = lib.get(item["topic"]) or next((p for p in lib.values() if p["format"] == item["format"]), None)
+        if src is None:  # no AI and nothing in the content bank for this format: keep the last draft, reviewer blocks it
+            raise LLMUnavailable(f"AI writing is unavailable and the content bank has no {item['format']} post")
         content = {"title": src["title"], "caption": src["caption"], "hashtags": src["hashtags"],
                    "fact_ids": src["facts"], "slides": src["slides"], "voiceover": src.get("voiceover", "")}
     post = {

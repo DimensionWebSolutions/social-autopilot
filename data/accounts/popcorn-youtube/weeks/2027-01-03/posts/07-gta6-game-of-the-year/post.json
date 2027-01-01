@@ -1,0 +1,85 @@
+{
+  "id": "07-gta6-game-of-the-year",
+  "week": "2027-01-03",
+  "n": 7,
+  "when": "2027-01-09T20:00:00+05:30",
+  "format": "reel",
+  "pillar": "news",
+  "topic": "gta6-game-of-the-year",
+  "title": "GTA VI is the Game of the Year",
+  "caption": "Drumroll please... 🥁\n\nAur Game of the Year ka award jaata hai... GTA VI ko! 🏆🔥\n\n10 December 2026 ko The Game Awards mein GTA VI ne Game of the Year jeet liya. Aur timing dekho bhai: game 19 November 2026 ko PS5 aur Xbox Series X|S par launch hua tha. Matlab launch ke sirf teen hafte baad seedha sabse bada sawaal settle! 😮‍💨\n\nAb asli jury ki baari hai, yaani aap log. 👇\n\nKya GTA VI ye award deserve karta tha? Ya aapka Game of the Year koi aur hai? Comments mein apna vote daalo, aur reason bhi batana. Har opinion welcome hai, bas ladai pyaar se karna 😄\n\nUs dost ko bhi tag karo jiske saath ye debate raat bhar chalegi 🎮\n\nAur GTA 6 updates ke liye Popcorn Gaming ko follow karo. YouTube: @popcorngaminghindi",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GameOfTheYear"
+  ],
+  "fact_ids": [
+    "gta6.goty",
+    "gta6.release"
+  ],
+  "slides": [
+    {
+      "t": "hook",
+      "eyebrow": "Drumroll please 🥁",
+      "title": "Aur [[Game of the Year]] hai...",
+      "sub": "Saans rok ke rakho, doston!"
+    },
+    {
+      "t": "stat",
+      "eyebrow": "Game of the Year",
+      "big": "GTA VI",
+      "label": "[[Winner]] at The Game Awards 🏆",
+      "note": "10 December 2026"
+    },
+    {
+      "t": "rows",
+      "eyebrow": "Timeline dekho",
+      "title": "Launch se trophy: bas [[3 hafte]]",
+      "rows": [
+        [
+          "19 Nov 2026",
+          "Launch on PS5 aur Xbox Series X|S"
+        ],
+        [
+          "10 Dec 2026",
+          "Game of the Year jeeta"
+        ]
+      ]
+    },
+    {
+      "t": "cta",
+      "title": "[[Deserved?]] Tell us in the comments",
+      "lines": [
+        "Apna vote comments mein daalo 👇",
+        "Gamer dost ko tag karo",
+        "Follow karo Popcorn Gaming"
+      ]
+    }
+  ],
+  "voiceover": "Drumroll please! Game of the Year hai... GTA VI! Das December ko The Game Awards mein jeeta, launch ke sirf teen hafte baad. Deserved? Tell us in the comments!",
+  "files": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg"
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "media_rel": "accounts/popcorn-instagram/weeks/2027-01-03/posts/07-gta6-game-of-the-year/",
+  "derived_from": {
+    "account": "popcorn-instagram",
+    "post": "07-gta6-game-of-the-year"
+  },
+  "written_by": "crosspost",
+  "made_at": "2027-01-01T14:20:43.922520+05:30",
+  "review": {
+    "at": "2027-01-01T14:20:43.922646+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": []
+  },
+  "approval": null,
+  "publish": null,
+  "insights": null,
+  "status": "ready"
+}

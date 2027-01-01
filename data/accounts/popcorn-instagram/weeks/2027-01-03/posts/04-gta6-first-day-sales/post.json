@@ -50,8 +50,14 @@
   "voiceover": "3.79 billion dollars. Ek din mein. Yeh hai GTA VI ki first-day retail sales! Number Take-Two ka hai, aur yeh sales hai, profit nahi. Tumne day one pe liya tha? Comment karo!",
   "written_by": "ai",
   "made_at": "2027-01-01T14:16:39.572487+05:30",
-  "status": "made",
-  "review": null,
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:20:29.634387+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
   "approval": null,
   "publish": null,
   "insights": null,

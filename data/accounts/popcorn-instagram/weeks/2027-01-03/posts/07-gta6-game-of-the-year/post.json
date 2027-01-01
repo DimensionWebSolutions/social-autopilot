@@ -62,8 +62,14 @@
   "voiceover": "Drumroll please! Game of the Year hai... GTA VI! Das December ko The Game Awards mein jeeta, launch ke sirf teen hafte baad. Deserved? Tell us in the comments!",
   "written_by": "ai",
   "made_at": "2027-01-01T14:17:13.889572+05:30",
-  "status": "made",
-  "review": null,
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:20:29.637634+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
   "approval": null,
   "publish": null,
   "insights": null,

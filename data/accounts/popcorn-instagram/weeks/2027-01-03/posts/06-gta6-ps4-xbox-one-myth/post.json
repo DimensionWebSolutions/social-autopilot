@@ -75,8 +75,14 @@
   "voiceover": "PS4 ya Xbox One par GTA VI chalega? Not on this one, dost. Game PS5 aur Xbox Series X aur S par launch hua hai. Buy karne se pehle apna exact console model check karo. Follow Popcorn Gaming!",
   "written_by": "ai",
   "made_at": "2027-01-01T14:17:02.149257+05:30",
-  "status": "made",
-  "review": null,
+  "status": "ready",
+  "review": {
+    "at": "2027-01-01T14:20:29.636505+05:30",
+    "passed": true,
+    "problems": [],
+    "warnings": [],
+    "ai_fact_check": false
+  },
   "approval": null,
   "publish": null,
   "insights": null,

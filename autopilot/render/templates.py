@@ -189,11 +189,26 @@ TEMPLATES = {"hook": t_hook, "stat": t_stat, "myth": t_myth, "tip": t_tip, "rows
              "quote": t_quote}
 
 
+import re as _re
+_EMOJI = _re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]")
+
+
+def _no_emoji(x):
+    if isinstance(x, str):
+        return _re.sub(r"\s{2,}", " ", _EMOJI.sub("", x)).strip()
+    if isinstance(x, list):
+        return [_no_emoji(v) for v in x]
+    if isinstance(x, dict):
+        return {k: _no_emoji(v) for k, v in x.items()}
+    return x
+
+
 def render_slide(spec, index=1, total=1, video=False):
     """Returns (PIL image, fit_ok). video=True leaves out carousel labels (1/3, swipe) for Reels and Shorts."""
     kind = spec.get("t")
     if kind not in TEMPLATES:
         raise ValueError(f"Unknown slide template: {kind!r}")
+    spec = _no_emoji(spec)  # the slide fonts have no emoji, which would show as empty boxes
     c = Canvas(spec.get("theme", "light"))
     n = (index, total) if total > 1 and not video else None
     ok = TEMPLATES[kind](c, spec, n)

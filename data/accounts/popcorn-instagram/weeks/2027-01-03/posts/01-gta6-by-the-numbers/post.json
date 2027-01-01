@@ -77,11 +77,11 @@
   "made_at": "2027-01-01T14:16:15.732674+05:30",
   "status": "ready",
   "review": {
-    "at": "2027-01-01T14:17:20.181306+05:30",
+    "at": "2027-01-01T14:20:29.631117+05:30",
     "passed": true,
     "problems": [],
     "warnings": [],
-    "ai_fact_check": true
+    "ai_fact_check": false
   },
   "approval": null,
   "publish": null,
