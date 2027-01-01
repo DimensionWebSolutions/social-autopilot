@@ -95,7 +95,21 @@
     "by": "DimensionWebSolutions (follows axonscape)",
     "at": "2026-12-30T21:00:55.004614+05:30"
   },
-  "publish": null,
+  "publish": {
+    "at": "2027-01-01T16:52:43.773259+05:30",
+    "media_id": "hiuSPsAhSr4",
+    "permalink": "https://youtube.com/shorts/hiuSPsAhSr4"
+  },
   "insights": null,
-  "status": "approved"
+  "status": "posted",
+  "attempts": 1,
+  "live_fact_check": {
+    "mode": "rules",
+    "problems": [],
+    "notes": [
+      "check.cli: read https://launchpad.axonscape.com/changelog",
+      "check.free: read https://launchpad.axonscape.com",
+      "check.speed: read https://launchpad.axonscape.com"
+    ]
+  }
 }
